@@ -76,7 +76,7 @@ install_to() {
   for skill_dir in "$SKILL_SRC"/*/; do
     local name
     name="$(basename "$skill_dir")"
-    [ -f "$skill_dir/SKILL.md"] || continue
+    [ -f "$skill_dir/SKILL.md" ] || continue
     local staged="$STAGING/$name/SKILL.md"
     mkdir -p "$(dirname "$staged")"
     cp "$skill_dir/SKILL.md" "$staged"
@@ -123,7 +123,7 @@ if [ "${1:-}" = "uninstall" ]; then
   done
   rm -rf "$STAGING"
   log "Uninstall selesai."
-  install 0
+  exit 0
 fi
 
 case "${1:-}" in
