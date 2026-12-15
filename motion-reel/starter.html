@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Motion Reel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>:root{--bg:#07070b;--ink:#f4efe6;--acc:#ff3d5a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;overflow:hidden}
+#app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#stage{position:relative;display:grid;place-items:center;min-height:0;padding:8px}
+canvas{width:100%;height:100%;object-fit:contain;background:#000;cursor:pointer;border-radius:10px}
+#ov{position:absolute;inset:8px;display:grid;place-items:center;background:rgba(5,5,7,.72);border-radius:10px;cursor:pointer;font:700 1rem "JetBrains Mono",monospace;letter-spacing:.12em}
+#ov[hidden]{display:none}
+#bar{display:flex;align-items:center;gap:10px;padding:8px 12px 12px}
+#bar button{border:1px solid #2a2a33;background:#0f0f15;color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .78rem "JetBrains Mono",monospace;letter-spacing:.06em;cursor:pointer}
+#bar button:hover{border-color:var(--acc)}
+#scrub{flex:1;min-width:0;accent-color:var(--acc)}
+#tc{font:500 .78rem "JetBrains Mono",monospace;min-width:5.2em;text-align:right;opacity:.8}
+@media (max-width:560px){#bar{flex-wrap:wrap}#scrub{order:5;flex:1 1 100%}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage"><canvas id="c" width="1920" height="1080" aria-label="Motion reel"></canvas><div id="ov">▶ PUTAR REEL</div></div>
+  <div id="bar"><button id="play">▶ Putar</button><button id="mute">🔊</button><button id="exp">⬇ WebM</button><input id="scrub" type="range" min="0" max="15" step="0.01" value="0" aria-label="Linimasa"><span id="tc">00:00</span></div>
+</div>
+<script>'use strict';
+
+const W = 1920, H = 1080, DUR = 16, BPM = 120, BEAT = 60 / BPM, TAU = Math.PI * 2;
+const NAME = 'NAMA KAMU', ROLE = 'MOTION DESIGNER';
+const C = { ink: '#0b0b10', cream: '#f4efe6', red: '#ff3d5a', yel: '#ffd23f', cyan: '#3dd6ff', vio: '#7c4dff' };
+const PAL = [C.red, C.yel, C.cyan, C.vio, C.cream];
+const DISPLAY = '"Anton","Archivo Black",Impact,"Arial Black",sans-serif';
+const MONO = '"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace';
+
+const cv = document.getElementById('c'), x = cv.getContext('2d');
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => cl((t - a) / (b - a));
+const E = {
+  out: (t) => 1 - Math.pow(1 - t, 4),
+  io: (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
+  expo: (t) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t)),
+  back: (t) => { const c = 1.70158; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); },
+  elastic: (t) => (t <= 0 ? 0 : t >= 1 ? 1 : Math.pow(2, -10 * t) * Math.sin((t * 10 - .75) * TAU / 3) + 1),
+};
+const rnd = (i) => { const s = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return s - Math.floor(s); };
+const beatPulse = (t) => Math.exp(-((t / BEAT) % 1) * 3.2);
+const fill = (c) => { x.fillStyle = c; x.fillRect(0, 0, W, H); };
+const circ = (cx, cy, r) => { x.beginPath(); x.arc(cx, cy, Math.max(0, r), 0, TAU); };
+function rrect(a, b, w, h, r) { x.beginPath(); if (x.roundRect) x.roundRect(a, b, w, h, Math.max(0, Math.min(r, w / 2, h / 2))); else x.rect(a, b, w, h); }
+
+function letters(str, cx, cy, size, fam, maxW, fn, track = 0) {
+  let sz = size; x.font = `${sz}px ${fam}`;
+  let ch = [...str], ws = ch.map((c) => x.measureText(c).width), tot = ws.reduce((a, b) => a + b, 0) + track * (ch.length - 1);
+  if (tot > maxW) { const k = maxW / tot; sz *= k; x.font = `${sz}px ${fam}`; ws = ws.map((w) => w * k); tot = maxW; }
+  x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+  let px = cx - tot / 2; ch.forEach((c, i) => { fn(c, px + ws[i] / 2, cy, i, sz); px += ws[i] + track; });
+  return tot;
+}
+const grain = document.createElement('canvas'); grain.width = grain.height = 256;
+{ const g = grain.getContext('2d'), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = rnd(i) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } g.putImageData(d, 0, 0); }
+const grainPat = x.createPattern(grain, 'repeat');
+
+function sceneType(u) {
+  fill(C.cream);
+  const bands = [[C.ink, C.cream], [C.red, C.cream], [C.yel, C.ink]], words = ['MOTION', 'TYPE', 'RHYTHM'];
+  words.forEach((w, j) => {
+    const y0 = 150 + j * 270, bw = W * E.out(seg(u, .1 + j * .25, .6 + j * .25));
+    if (bw < 1) return;
+    x.fillStyle = bands[j][0]; x.fillRect(j % 2 ? W - bw : 0, y0, bw, 240);
+    x.save(); x.beginPath(); x.rect(0, y0, W, 240); x.clip(); x.fillStyle = bands[j][1];
+    letters(w, W / 2, y0 + 205, 260, DISPLAY, 1500, (c, px, py, i) => {
+      const q = seg(u, .45 + j * .25 + i * .04, .9 + j * .25 + i * .04);
+      x.save(); x.translate(px, py + (1 - E.back(q)) * 300); x.rotate((1 - E.out(q)) * .5 * (i % 2 ? 1 : -1)); x.fillText(c, 0, 0); x.restore();
+    });
+    x.restore();
+  });
+}
+function sceneShapes(u) {
+  fill(C.ink);
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 16; c++) {
+    const px = c * 120 + 60, py = r * 120 + 60, d = Math.hypot(px - W / 2, py - H / 2);
+    const ap = E.elastic(seg(u, d / 1700, d / 1700 + .6)), q = u * 1.1 - d / 800, w = .5 + .5 * Math.sin(q * 5.2);
+    const sz = 100 * ap * (.35 + .65 * w) * (1 + .12 * beatPulse(u));
+    x.save(); x.translate(px, py); x.rotate(Math.floor(q * 1.3) * Math.PI / 2 + E.io(q * 1.3 % 1) * Math.PI / 2); x.fillStyle = PAL[(r + c + Math.floor(q * 1.3) + 50) % 5];
+    rrect(-sz / 2, -sz / 2, sz, sz, sz * .5 * (.5 + .5 * Math.sin(q * 3.4))); x.fill(); x.restore();
+  }
+}
+function sceneSpiral(u) {
+  const g = x.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, 900); g.addColorStop(0, '#241a52'); g.addColorStop(1, '#07060f'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const n = 520;
+  for (let i = 0; i < n; i++) {
+    const f = i / n, p = seg(u, f * .8, f * .8 + .5), a = i * 2.39996 + u * .5, r = Math.sqrt(i) * 24 * E.out(p) * (1 + .06 * Math.sin(u * 4 - i * .03));
+    x.fillStyle = `hsl(${(i * .6 + u * 70 + 250) % 360},90%,${58 + 18 * f}%)`; circ(W / 2 + Math.cos(a) * r, H / 2 + Math.sin(a) * r, (2 + 10 * f) * E.elastic(p)); x.fill();
+  }
+  letters('MATEMATIKA, TAPI SIHIR.', W / 2, H - 120, 54, MONO, 1300, (c, px, py, i) => { x.globalAlpha = seg(u, .8 + i * .03, 1 + i * .03); x.fillStyle = C.cream; x.fillText(c, px, py); x.globalAlpha = 1; });
+}
+function sceneEnd(u) {
+  fill(C.red);
+  for (let i = 0; i < 6; i++) { const p = (u * .45 + i / 6) % 1; x.strokeStyle = `rgba(244,239,230,${.4 * (1 - p)})`; x.lineWidth = 2 + 12 * (1 - p); circ(W / 2, H / 2, 70 + p * 1000); x.stroke(); }
+  x.save(); x.beginPath(); x.rect(0, 250, W, 330); x.clip(); x.fillStyle = C.ink;
+  letters(NAME, W / 2, 520, 300, DISPLAY, 1500, (c, px, py, i) => x.fillText(c, px, py + (1 - E.elastic(seg(u, .15 + i * .06, .75 + i * .06))) * 360));
+  x.restore();
+  x.fillStyle = C.ink; x.fillRect(W / 2 - 520 * E.out(seg(u, .8, 1.2)), 610, 1040 * E.out(seg(u, .8, 1.2)), 12);
+  letters(ROLE, W / 2, 700, 46, MONO, 900, (c, px, py, i) => { if (u > 1 + i * .04) x.fillText(c, px, py); }, 6);
+  const p = E.elastic(seg(u, 1.6, 2.1)); x.save(); x.translate(W / 2, 830); x.scale(p, p); rrect(-260, -42, 520, 84, 42); x.fillStyle = C.ink; x.fill(); x.fillStyle = C.yel; x.font = `700 28px ${MONO}`; x.textAlign = 'center'; x.fillText('TERSEDIA UNTUK PROYEK →', 0, 10); x.restore();
+}
+
+const SC = [[0, 'TIPE KINETIK', sceneType], [8, 'SISTEM BENTUK', sceneShapes], [16, 'GENERATIF', sceneSpiral], [24, 'END CARD', sceneEnd]].map(([b, n, f]) => ({ t: b * BEAT, n, f }));
+
+function wipe(t) {
+  for (let b = 1; b < SC.length; b++) {
+    const d = t - SC[b].t; if (d < -.3 || d > .3) continue;
+    for (let k = 0; k < 5; k++) {
+      const a = W * E.io(seg(d, .02 + k * .025, .2 + k * .025)), e = W * E.io(seg(d, -.3 + k * .025, -.12 + k * .025)); if (e - a < 1) continue;
+      x.fillStyle = PAL[(k + b) % 5]; x.beginPath(); x.moveTo(a, k * 216); x.lineTo(e + 90, k * 216); x.lineTo(e, k * 216 + 216); x.lineTo(a - 90, k * 216 + 216); x.closePath(); x.fill();
+    }
+  }
+}
+function hud(t, i) {
+  const f = (n) => String(Math.floor(n)).padStart(2, '0');
+  x.save(); x.globalCompositeOperation = 'difference'; x.fillStyle = x.strokeStyle = '#fff'; x.font = `700 22px ${MONO}`; x.textBaseline = 'alphabetic';
+  x.textAlign = 'left'; x.fillText(`${NAME} — REEL`, 48, 62); x.fillText(`${f(i + 1)}/${f(SC.length)}  ${SC[i].n}`, 48, H - 70);
+  x.textAlign = 'right'; x.fillText(`00:${f(t)}:${f(t % 1 * 30)}`, W - 48, 62);
+  for (let k = 0; k < SC.length; k++) { const a = SC[k].t, b = SC[k + 1] ? SC[k + 1].t : DUR, w = (W - 96) / SC.length; x.globalAlpha = .3; x.fillRect(48 + k * w, H - 52, w - 8, 5); x.globalAlpha = 1; x.fillRect(48 + k * w, H - 52, (w - 8) * seg(t, a, b), 5); }
+  x.restore();
+}
+function render(t) {
+  t = cl(t, 0, DUR); let i = SC.length - 1; while (i > 0 && t < SC[i].t) i--;
+  const s = SC[i], len = (SC[i + 1] ? SC[i + 1].t : DUR) - s.t;
+  x.save(); x.textAlign = 'center'; x.textBaseline = 'alphabetic'; s.f(t - s.t, len, t); x.restore();
+  wipe(t);
+  const fr = Math.floor(t * 24); x.save(); x.globalAlpha = .06; x.translate(rnd(fr) * 256, rnd(fr + 9) * 256); x.fillStyle = grainPat; x.fillRect(-256, -256, W + 256, H + 256); x.restore();
+  const v = x.createRadialGradient(W / 2, H / 2, H * .45, W / 2, H / 2, H * .95); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.45)'); x.fillStyle = v; x.fillRect(0, 0, W, H);
+  hud(t, i);
+}
+
+let AC = null, master = null, spk = null, dest = null, muted = false, live = [];
+function initAudio() {
+  if (AC) return; AC = new (window.AudioContext || window.webkitAudioContext)();
+  master = AC.createGain(); master.gain.value = .8; spk = AC.createGain(); dest = AC.createMediaStreamDestination();
+  master.connect(dest); master.connect(spk); spk.connect(AC.destination);
+}
+function kick(at) { const o = AC.createOscillator(), g = AC.createGain(); o.frequency.setValueAtTime(150, at); o.frequency.exponentialRampToValueAtTime(42, at + .12); g.gain.setValueAtTime(1, at); g.gain.exponentialRampToValueAtTime(.001, at + .28); o.connect(g); g.connect(master); o.start(at); o.stop(at + .3); live.push(o); }
+function hat(at) { const len = AC.sampleRate * .05, buf = AC.createBuffer(1, len, AC.sampleRate), d = buf.getChannelData(0); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len); const s = AC.createBufferSource(), f = AC.createBiquadFilter(), g = AC.createGain(); s.buffer = buf; f.type = 'highpass'; f.frequency.value = 7000; g.gain.value = .25; s.connect(f); f.connect(g); g.connect(master); s.start(at); live.push(s); }
+function startAudio(from) { initAudio(); AC.resume(); const base = AC.currentTime + .05 - from; for (let b = Math.ceil(from / BEAT); b * BEAT < DUR; b++) { kick(base + b * BEAT); hat(base + b * BEAT + BEAT / 2); } }
+function stopAudio() { live.forEach((n) => { try { n.stop(); } catch (e) {   } }); live = []; }
+
+const $ = (id) => document.getElementById(id), ov = $('ov'), scrub = $('scrub'), tc = $('tc');
+scrub.max = DUR;
+let playing = false, cur = 0, t0 = 0, rec = null;
+const clock = () => performance.now() / 1000;
+const ui = () => { scrub.value = cur; tc.textContent = '00:' + String(Math.floor(cur)).padStart(2, '0'); $('play').textContent = playing ? '❚❚ Jeda' : '▶ Putar'; };
+function play() { if (cur >= DUR) cur = 0; ov.hidden = true; playing = true; t0 = clock() - cur; startAudio(cur); loop(); ui(); }
+function pause() { playing = false; stopAudio(); ui(); }
+function loop() {
+  if (!playing) return; cur = clock() - t0;
+  if (cur >= DUR) { cur = DUR; render(DUR); pause(); if (rec) { const r = rec; rec = null; setTimeout(() => r.stop(), 250); } else { ov.hidden = false; ov.textContent = '↺ ULANGI REEL'; } return; }
+  render(cur); ui(); requestAnimationFrame(loop);
+}
+async function exportWebm() {
+  if (rec || !window.MediaRecorder) { if (!window.MediaRecorder) alert('Browser ini belum mendukung MediaRecorder.'); return; }
+  pause(); initAudio(); await AC.resume(); cur = 0;
+  const stream = new MediaStream([...cv.captureStream(60).getVideoTracks(), ...dest.stream.getAudioTracks()]);
+  const mime = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'].find((m) => MediaRecorder.isTypeSupported(m)), chunks = [];
+  rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 12e6 });
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  rec.onstop = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(chunks, { type: 'video/webm' })); a.download = 'motion-reel.webm'; a.click(); $('exp').textContent = '⬇ WebM'; };
+  $('exp').textContent = '● Merekam…'; rec.start(); play();
+}
+$('play').onclick = () => (playing ? pause() : play()); ov.onclick = play; cv.onclick = () => (playing ? pause() : play());
+$('mute').onclick = () => { muted = !muted; $('mute').textContent = muted ? '🔇' : '🔊'; if (spk) spk.gain.value = muted ? 0 : 1; };
+$('exp').onclick = exportWebm;
+scrub.oninput = () => { if (playing) pause(); cur = +scrub.value; render(cur); ui(); };
+addEventListener('keydown', (e) => { if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); } });
+
+render(0); ui();
+Promise.all(['400 100px Anton', '700 20px "JetBrains Mono"'].map((f) => document.fonts.load(f))).catch(() => {}).then(() => render(cur));
+document.fonts.ready.then(() => render(cur));
+</script>
+</body>
+</html>

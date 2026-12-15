@@ -1,0 +1,101 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lyric Code — LITE v2</title>
+<style>html,body{margin:0;background:#000;color:#ddd;font-family:system-ui;height:100%}#w{display:grid;place-items:center;height:100%}canvas{height:min(100vh,177vw);aspect-ratio:9/16;background:#000}
+#ui{position:fixed;left:8px;top:8px;display:flex;gap:6px;flex-wrap:wrap}#ui button,#ui label{background:#1b1b1f;color:#fff;border:1px solid #333;border-radius:8px;padding:8px 12px;font-size:13px;cursor:pointer}body.cap #ui{display:none}</style>
+<div id="w"><canvas id="c" width="1080" height="1920"></canvas></div>
+<div id="ui"><label>Audio<input id="f" type="file" accept="audio/*" hidden></label><button id="p">Putar</button><button id="r">Rekam WebM</button></div>
+<script>
+/* ===== DATA (ganti sesuai lagu): kata PERSIS lirik, urut kiri→kanan; waktu dalam detik =====
+   LINES: {i:indent, n?:"teks pil Error Lens", w:[[teks,kelas,t0,t1,hero?],...]}. Baris `export async function …{` dan `}` dibuat otomatis. */
+const K={kw:"#c586c0",kwB:"#569cd6",fn:"#dcdcaa",obj:"#9cdcfe",str:"#ce9178",strG:"#fbbf24",strGold:"#fbbf24",strGreen:"#86efac",num:"#b5cea8",p:"#d4d4d4",br:"#ffd700",brGold:"#ffd700",brViolet:"#c084fc",ty:"#4ec9b0",teal:"#2dd4bf",orange:"#fb923c",danger:"#f87171",cm:"#6a9955"};
+/*DATA:START*/
+const META={title:"judul_lagu.ts",brand:"artis.ts",fn:"iconicPhrase",dur:14};
+const LINES=[
+ {i:2,w:[["i",'obj',1.0,1.3],[".",'p',1.3,1.4],["dontWanna",'fn',1.5,1.9],["(",'br',1.9,2.0],['"tiptoe"','str',2.0,2.8,1],[");",'br',2.8,2.9]]},
+ {i:2,w:[["const ",'kw',3.2,3.4],["love",'obj',3.4,3.7],[" = ",'p',3.7,3.8],["await ",'kw',3.8,4.1],["waitFor",'fn',4.1,4.5],["(",'br',4.5,4.6],['"you"','strG',4.6,5.4,1.4],[");",'br',5.4,5.5]],n:"love: Promise<heart>"},
+ {i:2,w:[["if ",'kw',6.0,6.2],["(",'brViolet',6.2,6.3],["night",'obj',6.3,6.7],[" && ",'kw',6.7,6.9],["quiet",'obj',6.9,7.3],[") {",'brViolet',7.3,7.4]]},
+ {i:4,w:[["return ",'kw',7.6,7.9],['"stay"','strGreen',7.9,8.8,1.5],[";",'p',8.8,8.9]]},
+ {i:2,w:[["}",'brViolet',9.2,9.3]]},
+];
+/*DATA:END*/
+const W=1080,H=1920,cv=document.getElementById('c'),g=cv.getContext('2d'),MONO="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace",UI="system-ui,'Segoe UI',sans-serif";
+const BR=META.brand.replace(/\.ts$/,''),HEAD='export async function '+META.fn+'() {',L0=LINES[0].w[0][2],LE=LINES[LINES.length-1].w.slice(-1)[0][3];
+const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3),io=x=>(x=Math.min(1,Math.max(0,x)))<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,lerp=(a,b,t)=>a+(b-a)*t;
+const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r)};
+/* ---- tata letak: ukur baris terpanjang supaya tidak terpotong ---- */
+const WX=40,WY=190,WW=W-80,WH=1540,GUT=126,MM=86,CODEX=WX+56+GUT,TY=WY+64,TOP=TY+58+110,PY=WY+WH-300;
+const rows=[{i:0,w:[[HEAD,'kwB',Math.max(.1,L0-.9),L0-.15]]},...LINES,{i:0,w:[["}",'kwB',LE+.1,LE+.3]]}];
+const LH=Math.min(84,Math.floor((PY-TOP-30)/rows.length)),maxCh=Math.max(...rows.map(L=>L.i+L.w.reduce((s,t)=>s+t[0].length,0)));
+const FS=Math.max(30,Math.min(46,Math.floor((WW-56-GUT-MM-60)/(maxCh*.6)))),CW=FS*.6;
+rows.forEach((L,n)=>{L.y=TOP+n*LH;L.a=L.w[0][2];L.b=L.w[L.w.length-1][3];L.cx=CODEX+L.i*CW+L.w.reduce((s,t)=>s+t[0].length,0)*CW/2});
+const DIVE=META.dur-3.6;
+/* ---- kamera: satu shot per baris, tidak loop mekanis ---- */
+function cam(t){let k=0;rows.forEach((L,n)=>{if(t>=L.a-.3)k=n});
+ const shot=n=>{const L=rows[n],h=(n*7919)%5,hero=L.w.some(x=>x[4]),span=(CODEX-WX)+(L.i+L.w.reduce((a,x)=>a+x[0].length,0))*CW+120,fit=(W-90)/span,s=Math.min(1.2+.06*h+(hero?.2:0),Math.max(.95,fit));
+  return{x:Math.min(WX+WW/2+120,Math.max(WX+WW/2-120,lerp(WX+WW/2,L.cx,.6)))-(s>1.3?0:0),y:L.y-FS*.2,s,r:((n%3)-1)*.026+(h-2)*.004}};
+ let c=shot(k);if(k>0){const p=shot(k-1),u=io((t-(rows[k].a-.3))/.75);c={x:lerp(p.x,c.x,u),y:lerp(p.y,c.y,u),s:lerp(p.s,c.s,u),r:lerp(p.r,c.r,u)};
+  const gap=rows[k].a-rows[k-1].b,v=(t-rows[k-1].b)/gap;if(gap>1.3&&v>0&&v<1){const w=Math.pow(Math.sin(Math.PI*v),2);c={x:lerp(c.x,WX+WW/2,w),y:lerp(c.y,WY+WH*.45,w),s:lerp(c.s,.9,w),r:c.r*(1-w)}}}
+ else{const u=io(t/Math.max(.5,rows[0].a-.3));c={x:lerp(W/2,c.x,u),y:lerp(H/2-90,c.y,u),s:lerp(.98,c.s,u),r:c.r*u}}
+ c.s+=.02*Math.sin(t*.9);c.r+=.006*Math.sin(t*.7);
+ if(t>=DIVE-.6){const u=io((t-DIVE+.6)/1.1);c={x:lerp(c.x,WX+WW*.40,u),y:lerp(c.y,PY+110,u),s:lerp(c.s,1.38,u),r:lerp(c.r,0,u)}}
+ return c}
+function draw(t){
+ g.setTransform(1,0,0,1,0,0);g.fillStyle="#000";g.fillRect(0,0,W,H);g.textBaseline="alphabetic";
+ const c=cam(t);g.save();g.translate(W/2,H*.45);g.rotate(c.r);g.scale(c.s,c.s);g.translate(-c.x,-c.y);
+ g.save();g.shadowColor="rgba(0,122,204,.30)";g.shadowBlur=70;g.fillStyle="#030406";rr(WX,WY,WW,WH,30);g.fill();g.restore();
+ g.save();rr(WX,WY,WW,WH,30);g.clip();g.fillStyle="#030406";g.fillRect(WX,WY,WW,WH);
+ /* title bar */
+ g.fillStyle="#0a0c10";g.fillRect(WX,WY,WW,64);[["#ff5f57",0],["#febc2e",1],["#28c840",2]].forEach(([cl,i])=>{g.fillStyle=cl;g.beginPath();g.arc(WX+38+i*30,WY+32,9,0,7);g.fill()});
+ g.font="26px "+UI;g.fillStyle="#8b93a1";g.textAlign="center";g.fillText(META.title+" — "+BR+" — Visual Studio Code",WX+WW/2,WY+41);g.textAlign="left";
+ /* activity bar */
+ g.fillStyle="#07080b";g.fillRect(WX,TY,56,WH-64);g.strokeStyle="#6b7280";g.lineWidth=3;[0,1,2,3].forEach(i=>{g.globalAlpha=i?.5:1;rr(WX+16,TY+46+i*70,24,24,i==1?12:5);g.stroke()});g.globalAlpha=1;g.fillStyle="#007acc";g.fillRect(WX,TY+40,3,36);
+ /* tab */
+ g.fillStyle="#0a0c10";g.fillRect(WX+56,TY,WW-56,58);g.fillStyle="#030406";g.fillRect(WX+56,TY,330,58);g.fillStyle="#007acc";g.fillRect(WX+56,TY,330,3);
+ g.fillStyle="#3178c6";rr(WX+74,TY+18,36,26,5);g.fill();g.font="700 17px "+MONO;g.fillStyle="#fff";g.fillText("TS",WX+82,TY+37);
+ g.font="25px "+UI;g.fillStyle="#e6e6e6";g.fillText(META.title,WX+122,TY+38);g.fillStyle="#6b7280";g.fillText(BR+".ts",WX+420,TY+38);
+ g.font="22px "+UI;g.fillStyle="#6b7280";g.fillText(BR+"   ›   "+META.title+"   ›   "+META.fn,CODEX,TY+58+36);
+ /* baris aktif */
+ let act=0;rows.forEach((L,n)=>{if(t>=L.a)act=n});const AL=rows[act];
+ g.fillStyle="#0c1017";g.fillRect(WX+56,AL.y-FS*.85,WW-56-MM-6,LH*.96);
+ let caret=null,col=1;
+ rows.forEach((L,n)=>{const y=L.y,vis=t>=L.a;
+  if(t>=L.a-.25){g.font="26px "+MONO;g.textAlign="right";g.fillStyle=n===act?"#c9d1d9":"#3b4252";g.fillText(String(n+1),WX+56+GUT-48,y);g.textAlign="left"}
+  if(vis)for(let s=2;s<=L.i;s+=2){g.fillStyle="#1a1f29";g.fillRect(CODEX+(s-2)*CW+3,y-FS*.85,2,LH*.96)}
+  let x=CODEX+L.i*CW,ch=L.i;
+  for(const [s,k,a,b,h] of L.w){
+   if(t>=a){const e=ease((t-a)/Math.max(.1,(b-a)*.7)),n2=Math.max(1,Math.ceil(s.length*e)),part=s.slice(0,n2);
+    const pop=h&&t<b+.8?1+.06*Math.min(h,1.5)*Math.sin(Math.min(1,(t-a)/(b-a+.5))*Math.PI):1;
+    g.save();g.font=FS+"px "+MONO;const cx=x+s.length*CW/2;g.translate(cx,y);g.scale(pop,pop);g.translate(-cx,-y);
+    if(h){g.shadowColor=K[k]||"#fff";g.shadowBlur=(t<b+.9?36:14)*Math.min(h,1.5)}
+    g.fillStyle=K[k]||"#d4d4d4";g.fillText(part,x,y);g.restore();caret=[x+part.length*CW,y];ch+=part.length}
+   x+=s.length*CW}
+  if(L.n&&t>L.b+.2){const al=ease((t-L.b-.2)/.4),tw=L.n.length*14.5+56;g.save();g.globalAlpha=al;g.fillStyle="rgba(248,113,113,.15)";rr(x+34,y-FS*.78,tw,46,12);g.fill();g.font="22px "+UI;g.fillStyle="#f87171";g.fillText("●  "+L.n,x+54,y-FS*.78+31);g.restore()}
+  if(vis&&n===act)col=ch+1});
+ if(caret&&t<DIVE){const on=t<AL.b+.2||Math.floor(t*2)%2===0;if(on){g.save();g.shadowColor="#fbbf24";g.shadowBlur=20;g.fillStyle="#fbbf24";g.fillRect(caret[0]+3,caret[1]-FS*.82,4,FS*1.05);g.restore()}}
+ /* minimap */
+ const mx=WX+WW-MM-6;g.fillStyle="#05060a";g.fillRect(mx,TY+58,MM+6,PY-TY-58);
+ rows.forEach((L,n)=>{if(t<L.a)return;let x=mx+12+L.i*2.2;L.w.forEach(([s,k,a])=>{if(t<a)return;const w=s.length*2.2;g.fillStyle=K[k]||"#888";g.globalAlpha=.8;g.fillRect(x,TY+58+20+n*10,Math.min(w,MM-26),4);x+=w});g.globalAlpha=1});
+ g.fillStyle="rgba(255,255,255,.05)";g.fillRect(mx,TY+58,MM+6,rows.length*10+40);
+ /* terminal */
+ g.fillStyle="#010204";g.fillRect(WX+56,PY,WW-56,WH-(PY-WY)-48);g.fillStyle="#1d2330";g.fillRect(WX+56,PY,WW-56,2);
+ g.font="700 20px "+UI;g.fillStyle="#cbd5e1";g.fillText("TERMINAL",WX+84,PY+38);g.fillStyle="#007acc";g.fillRect(WX+84,PY+48,98,2);
+ const u=(t-DIVE)/2.4,pr="PS C:\\"+BR+"> ",cmd="ts-node "+META.title,cn=t>=DIVE?Math.floor(cmd.length*ease(u*2.4)):0;
+ g.font="26px "+MONO;g.fillStyle="#6b7280";g.fillText(pr,WX+84,PY+100);g.fillStyle="#e5e7eb";g.fillText(cmd.slice(0,cn),WX+84+pr.length*26*.6,PY+100);
+ if(u>.55){g.fillStyle="#86efac";g.fillText("✔ "+META.fn+"() resolved",WX+84,PY+146)}
+ if(u>.8){g.fillStyle="#9cdcfe";g.fillText("♪ "+META.title.replace(/\.ts$/,"")+" — "+BR,WX+84,PY+192)}
+ /* status bar */
+ g.fillStyle="#007acc";g.fillRect(WX,WY+WH-48,WW,48);g.font="22px "+UI;g.fillStyle="#fff";g.fillText("⎇ main    ⊗ 0   ⚠ 0",WX+24,WY+WH-16);g.textAlign="right";g.fillText("Ln "+(act+1)+", Col "+col+"     Spaces: 2     UTF-8     TypeScript     @"+BR.toUpperCase(),WX+WW-24,WY+WH-16);g.textAlign="left";
+ g.restore();g.strokeStyle="#1d2330";g.lineWidth=2;rr(WX,WY,WW,WH,30);g.stroke();g.restore();
+}
+/* ---- pemutar / perekam ---- */
+const audio=new Audio();let t0=0,tick=0;const now=()=>audio.src&&!audio.paused?audio.currentTime:(performance.now()-t0)/1000;
+function loop(){const t=now();draw(t);if(t>META.dur+.6){try{audio.pause()}catch(e){}return}tick=requestAnimationFrame(loop)}
+function play(){cancelAnimationFrame(tick);t0=performance.now();if(audio.src){audio.currentTime=0;audio.play()}loop()}
+document.getElementById('p').onclick=play;
+document.getElementById('f').onchange=e=>{const f=e.target.files[0];if(f)audio.src=URL.createObjectURL(f)};
+document.getElementById('r').onclick=async()=>{const s=cv.captureStream(60);try{if(audio.src){await audio.play();audio.pause();const a=audio.captureStream?audio.captureStream():null;a&&a.getAudioTracks().forEach(x=>s.addTrack(x))}}catch(e){}
+ const rec=new MediaRecorder(s,{mimeType:'video/webm;codecs=vp9',videoBitsPerSecond:12e6}),ch=[];rec.ondataavailable=e=>ch.push(e.data);
+ rec.onstop=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(ch,{type:'video/webm'}));a.download='lyric-code.webm';a.click()};rec.start();play();setTimeout(()=>rec.stop(),(META.dur+1.2)*1000)};
+if(new URLSearchParams(location.search).has('cap'))document.body.classList.add('cap');
+draw(0);
+</script></html>

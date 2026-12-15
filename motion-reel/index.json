@@ -1,0 +1,68 @@
+[
+ {
+  "file": "01-canvas-scene-functions.html",
+  "bytes": 11219,
+  "approach": "canvas",
+  "about": "Canvas 2D murni, 6 scene berupa fungsi s1..s6(u), easing lengkap, wipe pita warna, HUD, loop satu klik. Paling ringkas; mulai dari sini."
+ },
+ {
+  "file": "02-canvas-compact.html",
+  "bytes": 13842,
+  "approach": "canvas",
+  "about": "Canvas 2D ringkas dengan font display tebal (Unbounded) dan transisi cepat."
+ },
+ {
+  "file": "03-canvas-design-reel.html",
+  "bytes": 14362,
+  "approach": "canvas",
+  "about": "Canvas 2D: reel desain dengan bentuk geometri dan tipografi kinetik."
+ },
+ {
+  "file": "04-canvas-audio.html",
+  "bytes": 19137,
+  "approach": "canvas+audio",
+  "about": "Canvas + Web Audio sintetis + SVG; transport sederhana."
+ },
+ {
+  "file": "05-canvas-beatgrid-export.html",
+  "bytes": 31243,
+  "approach": "canvas+audio+export",
+  "about": "Canvas 1920x1080, grid beat 128 BPM, partikel 3D, scrub bar, ekspor WebM (captureStream + MediaRecorder) dengan audio."
+ },
+ {
+  "file": "06-canvas-15s-7scenes.html",
+  "bytes": 57242,
+  "approach": "canvas+audio",
+  "about": "Reel 15 dtk, 7 scene (leader, tipe kinetik, studi bentuk, prinsip, partikel, hyperdrive, sign-off), suara sintetis dipetakan ke beat."
+ },
+ {
+  "file": "07-canvas-8scenes-fx.html",
+  "bytes": 61550,
+  "approach": "canvas+audio",
+  "about": "8 scene (intro, tipe, morph, partikel, wireframe 3D, grid, glitch, end card), post-FX/HUD, skor audio dijadwalkan di jam Web Audio."
+ },
+ {
+  "file": "08-canvas-svg-hybrid.html",
+  "bytes": 80777,
+  "approach": "hybrid",
+  "about": "Hibrida canvas + SVG + Web Audio, keyframes CSS untuk elemen UI."
+ },
+ {
+  "file": "09-gsap-svg-dom.html",
+  "bytes": 103458,
+  "approach": "gsap",
+  "about": "GSAP + SVG + DOM (Tailwind CDN): reel berbasis elemen, pemutar dan konten di bawah reel."
+ },
+ {
+  "file": "10-dom-seek-springs.html",
+  "bytes": 122624,
+  "approach": "dom-seek",
+  "about": "DOM yang seluruh gayanya dihitung dari waktu: seek(t), pegas analitik (springStep), jalur waypoint, kamera dunia, kursor/riak/kapsi."
+ },
+ {
+  "file": "11-svg-seek-3d-bars.html",
+  "bytes": 136205,
+  "approach": "svg-seek",
+  "about": "SVG yang dibangun ulang dari waktu (seek(t)): kota batang 3D ortografik, morph kontur, blur arah berbasis kecepatan, 120 BPM x 10 bar."
+ }
+]

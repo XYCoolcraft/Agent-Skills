@@ -1,0 +1,41 @@
+{
+  "name": "vscode-lyric-studio-fagent",
+  "version": "1.5.0",
+  "description": "Free-tier-parity AI agent studio for 3D Curved OLED VS Code kinetic lyric videos: deterministic tools, offline fixtures, JSON quality gates, and headless QA.",
+  "type": "module",
+  "private": false,
+  "keywords": [
+    "ai-agent",
+    "free-tier",
+    "vscode",
+    "kinetic-typography",
+    "webgl",
+    "playwright",
+    "ffmpeg",
+    "tiktok"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "lint": "node scripts/lint_choreography.mjs",
+    "lint:json": "node scripts/lint_choreography.mjs --json",
+    "lint:rules": "node scripts/lint_choreography.mjs --rules",
+    "lint:template": "node scripts/lint_choreography.mjs templates/choreography.template.js --demo --strict",
+    "validate": "node scripts/validate-schema.mjs",
+    "qa": "node scripts/qa.mjs",
+    "scaffold": "node scripts/scaffold.mjs",
+    "demo": "node scripts/demo.mjs",
+    "bench": "node scripts/bench.mjs",
+    "bench:plan": "node scripts/bench.mjs --plan",
+    "bench:score": "node scripts/bench.mjs --score",
+    "test": "node --test test/*.test.mjs",
+    "render": "node scripts/render_120fps.mjs",
+    "tiktok": "node scripts/tiktok_prep.mjs",
+    "engine:map": "node scripts/engine-map.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
