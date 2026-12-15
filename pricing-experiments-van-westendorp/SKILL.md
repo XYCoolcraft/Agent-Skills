@@ -1,11 +1,9 @@
 ---
 name: pricing-experiments-van-westendorp
-title: Pricing Research, Van Westendorp PSM & Willingness-to-Pay Experiments
-category: business
-weight: 3
-summary: Metodologi riset harga ilmiah: Van Westendorp Price Sensitivity Meter (PSM), Gabor-Granger, Conjoint/MaxDiff untuk packaging tier, psikologi harga, dan protokol uji harga aman.
-triggers: van westendorp, pricing research, willingness to pay, riset harga, strategi harga produk, gabor granger, pricing experiment, packaging tier
+description: "Pricing Research, Van Westendorp PSM & Willingness-to-Pay Experiments"
 ---
+
+# Pricing Research, Van Westendorp PSM & Willingness-to-Pay Experiments
 
 # Pricing Research, Van Westendorp PSM & Willingness-to-Pay Experiments
 

@@ -1,11 +1,9 @@
 ---
 name: api-gateway-kong-traefik-apisix
-title: API Gateway Engineering (Kong, Traefik & Apache APISIX)
-category: ops
-weight: 3
-summary: Arsitektur API Gateway produksi dengan Kong, Traefik, dan Apache APISIX: declarative config, JWT/mTLS auth, distributed rate limiting, circuit breaker, dan Kubernetes Gateway API.
-triggers: kong gateway, traefik, apisix, api gateway, kong declarative, traefik middleware, gateway api kubernetes
+description: "API Gateway Engineering (Kong, Traefik & Apache APISIX)"
 ---
+
+# API Gateway Engineering (Kong, Traefik & Apache APISIX)
 
 # API Gateway Engineering (Kong, Traefik & Apache APISIX)
 

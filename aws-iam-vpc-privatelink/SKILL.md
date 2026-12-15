@@ -1,11 +1,9 @@
 ---
 name: aws-iam-vpc-privatelink
-title: AWS IAM Least Privilege, VPC Design & PrivateLink
-category: ops
-weight: 3
-summary: Desain jaringan AWS VPC multi-AZ, isolasi subnet, IAM policy berbasis condition/SCP, VPC Endpoint, dan konektivitas privat AWS PrivateLink.
-triggers: aws iam, aws vpc, privatelink, vpc endpoint, security group, nacl, iam policy, transit gateway, nat gateway
+description: "AWS IAM Least Privilege, VPC Design & PrivateLink"
 ---
+
+# AWS IAM Least Privilege, VPC Design & PrivateLink
 
 # AWS IAM Least Privilege, VPC Design & PrivateLink
 

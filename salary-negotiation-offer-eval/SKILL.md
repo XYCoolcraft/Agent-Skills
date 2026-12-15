@@ -1,11 +1,9 @@
 ---
 name: salary-negotiation-offer-eval
-title: Evaluasi Tawaran Kerja, Total Compensation & Negosiasi Gaji
-category: general
-weight: 3
-summary: Analisis objektif tawaran kerja (offering letter) dan strategi negosiasi kompensasi profesional: hitung total comp & pajak PPh 21, riset benchmark pasar, dan skrip counter-offer.
-triggers: negosiasi gaji, offering letter, total compensation, counter offer gaji, minta naik gaji, evaluasi tawaran kerja
+description: "Evaluasi Tawaran Kerja, Total Compensation & Negosiasi Gaji"
 ---
+
+# Evaluasi Tawaran Kerja, Total Compensation & Negosiasi Gaji
 
 # Evaluasi Tawaran Kerja, Total Compensation & Negosiasi Gaji
 

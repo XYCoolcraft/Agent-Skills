@@ -1,11 +1,9 @@
 ---
 name: audit-logging-soc2-iso27001
-title: Tamper-Evident Audit Logging & Compliance (SOC 2 / ISO 27001)
-category: security
-weight: 4
-summary: Desain sistem audit log tahan manipulasi untuk kepatuhan SOC 2 & ISO 27001: skema 5W1H, cryptographic hash chaining, WORM S3 Object Lock, dan pemisahan log aplikasi.
-triggers: audit log, audit trail, soc2, soc 2, iso 27001, tamper evident, worm storage, compliance logging
+description: "Tamper-Evident Audit Logging & Compliance (SOC 2 / ISO 27001)"
 ---
+
+# Tamper-Evident Audit Logging & Compliance (SOC 2 / ISO 27001)
 
 # Tamper-Evident Audit Logging & Compliance (SOC 2 / ISO 27001)
 

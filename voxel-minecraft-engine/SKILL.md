@@ -1,12 +1,10 @@
 ---
 name: voxel-minecraft-engine
-title: Mesin dunia voksel 3D ala Minecraft
-category: design
-weight: 4
-summary: Chunk, meshing face-culling, fisika pemain, raycast DDA, kontrol PC/Android, siklus hari waktu nyata.
-triggers: minecraft, voxel, voksel, dunia blok, block world, game blok, sandbox 3d, city ai, kota ai, craft game, game 3d blok, terrain generator, perlin noise, world generation, chunk, /clone[^.!?
-]*?minecraft/i
+description: "Mesin dunia voksel 3D ala Minecraft"
 ---
+
+# Mesin dunia voksel 3D ala Minecraft
+
 # Mesin Dunia Voksel 3D (Gaya Minecraft dengan Three.js / WebGL)
 
 Bangun dunia voksel 3D yang mulus 60fps, memiliki generatif terrain kaya bioma, fisika pemain akurat, interaksi pasang/hancurkan blok presisi, dan nyaman dimainkan di PC maupun HP.

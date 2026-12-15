@@ -1,12 +1,10 @@
 ---
 name: responsive-mobile-first
-title: Responsif & mobile-first (Android dulu)
-category: design
-weight: 3
-summary: Breakpoint, layout fluida, sentuhan, safe-area, performa HP, PWA dasar.
-triggers: responsif, responsive, mobile first, mobile-first, tampilan hp, tampilan mobile, android web, pwa, progressive web app, layar kecil, safe area, notch, ukuran layar
-always_with: web
+description: "Responsif & mobile-first (Android dulu)"
 ---
+
+# Responsif & mobile-first (Android dulu)
+
 # Desain Web Responsif & Mobile-First (Android & iOS)
 
 Rancang antarmuka mulai dari layar sempit 360px lalu berkembang anggun ke tablet dan desktop—nyaman dioperasikan satu tangan, cepat di jaringan seluler, dan bebas masalah klasik mobile browser.

@@ -1,11 +1,9 @@
 ---
 name: product-discovery-opportunity-trees
-title: Product Discovery, Continuous Interviewing & Opportunity Solution Trees
-category: business
-weight: 3
-summary: Kerangka Product Discovery modern (Teresa Torres & Marty Cagan): Opportunity Solution Trees (OST), wawancara berbasis cerita masa lalu, 4 risiko produk, dan assumption testing cepat.
-triggers: product discovery, opportunity solution tree, continuous discovery, assumption testing, validasi fitur, product trio, user interview produk
+description: "Product Discovery, Continuous Interviewing & Opportunity Solution Trees"
 ---
+
+# Product Discovery, Continuous Interviewing & Opportunity Solution Trees
 
 # Product Discovery, Continuous Interviewing & Opportunity Solution Trees
 

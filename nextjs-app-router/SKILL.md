@@ -1,11 +1,10 @@
 ---
 name: nextjs-app-router
-title: Next.js App Router, RSC & Server Actions
-category: code
-weight: 3
-summary: Arsitektur Server/Client Components, Server Actions, caching/revalidation, streaming Suspense, SEO metadata.
-triggers: app router, server components, rsc, server actions, next.js app, nextjs app, next config, revalidatepath, generateMetadata, middleware nextjs
+description: "Next.js App Router, RSC & Server Actions"
 ---
+
+# Next.js App Router, RSC & Server Actions
+
 # Arsitektur Next.js App Router (RSC, Server Actions & Caching)
 
 Bangun aplikasi Next.js App Router modern yang cepat di *First Byte*, aman dari kebocoran rahasia server ke bundel klien, dan bersih dalam pemisahan data fetching vs interaktivitas.

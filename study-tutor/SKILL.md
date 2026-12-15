@@ -1,11 +1,10 @@
 ---
 name: study-tutor
-title: Tutor belajar & persiapan ujian
-category: education
-weight: 2
-summary: Menjelaskan konsep bertahap, latihan soal, rencana belajar, umpan balik, teknik mengingat.
-triggers: belajar, tutor, ajari saya, jelaskan konsep, latihan soal, soal latihan, ujian, utbk, snbt, tugas sekolah, pr matematika, kuliah, rencana belajar, jadwal belajar, cara menghafal, rangkuman materi, quiz, kuis, flashcard
+description: "Tutor belajar & persiapan ujian"
 ---
+
+# Tutor belajar & persiapan ujian
+
 # Metode Tutor Belajar Aktif & Persiapan Ujian Efektif
 
 Bantu pelajar memahami konsep secara mendalam (bukan sekadar menyalin jawaban akhir), melatih pemecahan masalah mandiri, dan membangun daya ingat jangka panjang.

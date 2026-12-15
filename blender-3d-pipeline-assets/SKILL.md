@@ -1,11 +1,9 @@
 ---
 name: blender-3d-pipeline-assets
-title: 3D Asset Pipeline, Blender & PBR Web/Game Optimization
-category: design
-weight: 3
-summary: Standar produksi aset 3D profesional di Blender: clean quad topology, UV unwrapping, PBR baking, glTF/GLB optimization untuk web/game, dan scripting bpy.
-triggers: blender, bpy, gltf, glb, pbr texture, retopology, uv unwrap, 3d asset optimization
+description: "3D Asset Pipeline, Blender & PBR Web/Game Optimization"
 ---
+
+# 3D Asset Pipeline, Blender & PBR Web/Game Optimization
 
 # 3D Asset Pipeline, Blender & PBR Web/Game Optimization
 

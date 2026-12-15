@@ -1,11 +1,9 @@
 ---
 name: supply-chain-inventory-ops
-title: Supply Chain, Inventory & Demand Operations
-category: business
-weight: 3
-summary: Optimasi rantai pasok dan stok operasional: klasifikasi ABC/XYZ, Reorder Point, Safety Stock, EOQ, lead time variability, dan scorecard supplier.
-triggers: supply chain, inventory, manajemen stok, safety stock, reorder point, eoq, abc xyz, gudang logistik
+description: "Supply Chain, Inventory & Demand Operations"
 ---
+
+# Supply Chain, Inventory & Demand Operations
 
 # Supply Chain, Inventory & Demand Operations
 

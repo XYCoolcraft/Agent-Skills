@@ -1,11 +1,9 @@
 ---
 name: game-design-document-economy
-title: Game Design Document (GDD), Core Loops & Economy Balancing
-category: design
-weight: 3
-summary: Menyusun Game Design Document (GDD) yang dapat dieksekusi tim: core/meta loop, 3C controls, keseimbangan ekonomi (sources vs sinks), dan metrik retensi.
-triggers: game design document, gdd game, desain game, balancing ekonomi game, core loop game, mekanik game
+description: "Game Design Document (GDD), Core Loops & Economy Balancing"
 ---
+
+# Game Design Document (GDD), Core Loops & Economy Balancing
 
 # Game Design Document (GDD), Core Loops & Economy Balancing
 

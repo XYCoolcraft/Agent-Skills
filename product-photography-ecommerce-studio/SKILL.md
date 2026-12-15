@@ -1,11 +1,9 @@
 ---
 name: product-photography-ecommerce-studio
-title: Product Photography for E-Commerce & Catalog Consistency
-category: media
-weight: 3
-summary: Fotografi produk e-commerce & katalog konversi tinggi: teknik cahaya permukaan reflektif/transparan, fokus stacking, pure white 255, dan shot list marketplace.
-triggers: foto produk, product photography, fotografi katalog, foto ecommerce, studio produk, foto botol kaca
+description: "Product Photography for E-Commerce & Catalog Consistency"
 ---
+
+# Product Photography for E-Commerce & Catalog Consistency
 
 # Product Photography for E-Commerce & Catalog Consistency
 

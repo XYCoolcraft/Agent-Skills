@@ -1,11 +1,10 @@
 ---
 name: copywriting-id
-title: Copywriting & konten Bahasa Indonesia
-category: writing
-weight: 3
-summary: Salinan iklan, caption, deskripsi produk, skrip video, judul; nada natural, bukan terjemahan kaku.
-triggers: copywriting, caption, copy iklan, iklan, deskripsi produk, slogan, tagline, headline, judul artikel, konten instagram, konten tiktok, skrip video, naskah, script konten, hook, cta, bio instagram, postingan, kata-kata promosi, jualan
+description: "Copywriting & konten Bahasa Indonesia"
 ---
+
+# Copywriting & konten Bahasa Indonesia
+
 # Copywriting & Penulisan Konten Bahasa Indonesia Konversi Tinggi
 
 Tulis salinan pemasaran dan konten dalam Bahasa Indonesia yang alami, tajam, emosional namun tetap jujur—bebas dari rasa terjemahan kaku (*"Buka potensi Anda hari ini!"*) dan bebas klise berlebihan.

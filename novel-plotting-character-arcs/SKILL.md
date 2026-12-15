@@ -1,11 +1,9 @@
 ---
 name: novel-plotting-character-arcs
-title: Novel Plotting, Story Structure & Character Arcs
-category: writing
-weight: 3
-summary: Merancang plot novel panjang, busur transformasi karakter (Lie vs Truth), struktur adegan-sekuel, dan pacing antar bab tanpa sagging middle.
-triggers: plot novel, character arc, menulis novel, outline novel, alur cerita, sagging middle
+description: "Novel Plotting, Story Structure & Character Arcs"
 ---
+
+# Novel Plotting, Story Structure & Character Arcs
 
 # Novel Plotting, Story Structure & Character Arcs
 

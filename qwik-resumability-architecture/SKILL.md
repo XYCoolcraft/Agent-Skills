@@ -1,11 +1,10 @@
 ---
 name: qwik-resumability-architecture
-title: Qwik Resumability & O(1) Hydration Engineering
-category: code
-weight: 3
-summary: Arsitektur Qwik & Qwik City: resumability tanpa hydration, Optimizer $ boundary, useSignal/useStore, routeLoader$, server$, dan serialization rules.
-triggers: qwikjs, qwik city, resumability, component$, useVisibleTask$, routeLoader$, server$, qwik optimizer
+description: "Qwik Resumability & O(1) Hydration Engineering"
 ---
+
+# Qwik Resumability & O(1) Hydration Engineering
+
 # Qwik Resumability & O(1) Hydration Engineering
 
 Bangun aplikasi web berskala besar dengan Time-to-Interactive instan (O(1) JavaScript saat boot) melalui *resumability*: Qwik menyerialisasi state aplikasi dan lokasi listener langsung ke HTML tanpa menjalankan ulang seluruh pohon komponen di browser.

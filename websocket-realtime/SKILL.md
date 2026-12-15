@@ -1,11 +1,10 @@
 ---
 name: websocket-realtime
-title: Aplikasi Real-Time (WebSocket, Socket.IO & SSE)
-category: code
-weight: 3
-summary: Protokol event, heartbeat, reconnect exponential backoff, room/presence, backpressure, skalabilitas pub/sub.
-triggers: websocket, socket.io, socketio, realtime, real-time, chat realtime, live update, presence, pubsub, webrtc, kolaborasi realtime
+description: "Aplikasi Real-Time (WebSocket, Socket.IO & SSE)"
 ---
+
+# Aplikasi Real-Time (WebSocket, Socket.IO & SSE)
+
 # Arsitektur Real-Time: WebSocket, Socket.IO & SSE
 
 Bangun fitur real-time (chat, notifikasi langsung, kolaborasi, live tracker, game multiplayer) yang tangguh terhadap koneksi seluler yang putus-nyambung dan aman di skala multi-instance.

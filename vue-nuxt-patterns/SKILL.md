@@ -1,11 +1,10 @@
 ---
 name: vue-nuxt-patterns
-title: Vue 3 Composition API, Pinia & Nuxt 3
-category: code
-weight: 3
-summary: Script setup, reaktivitas ref/computed, composables, Pinia store, Nuxt SSR/Nitro server routes.
-triggers: vue, vue 3, vuejs, nuxt, nuxt 3, pinia, composition api, script setup, vuetify, primevue, composable vue
+description: "Vue 3 Composition API, Pinia & Nuxt 3"
 ---
+
+# Vue 3 Composition API, Pinia & Nuxt 3
+
 # Pengembangan Aplikasi Vue 3 & Nuxt 3 Modern
 
 Tulis aplikasi Vue 3 / Nuxt 3 yang reaktif, terstruktur rapi, bebas kebocoran reaktivitas, dan optimal untuk SSR.

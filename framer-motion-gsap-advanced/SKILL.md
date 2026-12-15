@@ -1,11 +1,10 @@
 ---
 name: framer-motion-gsap-advanced
-title: Framer Motion & GSAP Advanced Orchestration
-category: code
-weight: 3
-summary: Orkestrasi animasi web tingkat produksi dengan Motion (Framer Motion) dan GSAP: FLIP layoutId, ScrollTrigger, timeline choreography, spring physics, dan cleanup.
-triggers: framer motion, gsap scrolltrigger, motion react, layoutId, AnimatePresence, gsap timeline, Flip plugin, useGSAP
+description: "Framer Motion & GSAP Advanced Orchestration"
 ---
+
+# Framer Motion & GSAP Advanced Orchestration
+
 # Framer Motion & GSAP Advanced Orchestration
 
 Rancang koreografi animasi antarmuka yang terasa fisik, responsif terhadap interupsi pengguna, berjalan konsisten 60–120 FPS, dan bersih dari memory leak maupun distorsi layout.

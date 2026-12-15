@@ -1,11 +1,9 @@
 ---
 name: customer-support-escalation-cx
-title: Customer Support Operations, Escalation & Retention CX
-category: business
-weight: 3
-summary: Operasional Customer Support profesional: struktur tier L1/L2/L3, SLA/FRT/CSAT, perpustakaan makro empatik, eskalasi bug ke engineering, dan churn save.
-triggers: customer support, cs operasional, eskalasi tiket, csat sla, helpdesk macro, penanganan komplain pelanggan
+description: "Customer Support Operations, Escalation & Retention CX"
 ---
+
+# Customer Support Operations, Escalation & Retention CX
 
 # Customer Support Operations, Escalation & Retention CX
 

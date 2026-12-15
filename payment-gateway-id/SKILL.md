@@ -1,11 +1,10 @@
 ---
 name: payment-gateway-id
-title: Integrasi Payment Gateway Indonesia (Midtrans, Xendit, QRIS)
-category: code
-weight: 3
-summary: Alur checkout aman, Midtrans/Xendit/QRIS/VA, verifikasi signature webhook, idempotensi transaksi, rekonsiliasi.
-triggers: midtrans, xendit, qris, payment gateway, pembayaran online, virtual account, gopay api, ovo api, dana api, duitku, tripay, webhook pembayaran, checkout pembayaran
+description: "Integrasi Payment Gateway Indonesia (Midtrans, Xendit, QRIS)"
 ---
+
+# Integrasi Payment Gateway Indonesia (Midtrans, Xendit, QRIS)
+
 # Integrasi Payment Gateway Indonesia (Midtrans, Xendit, Tripay, QRIS, VA)
 
 Bangun sistem pembayaran yang tahan terhadap kecurangan harga, webhook ganda/terlambat, dan kegagalan jaringan—tanpa pernah kehilangan jejak transaksi.

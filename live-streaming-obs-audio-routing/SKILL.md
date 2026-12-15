@@ -1,11 +1,9 @@
 ---
 name: live-streaming-obs-audio-routing
-title: Live Streaming Production (OBS Studio, Audio Routing & Scene Design)
-category: media
-weight: 3
-summary: Arsitektur live streaming stabil di OBS Studio: bitrate & encoder NVENC/x264, pemisahan track audio Voicemeeter/Application Capture, nested scenes, dan failover.
-triggers: obs studio, live streaming, setting obs, audio routing stream, bitrate streaming, scene obs
+description: "Live Streaming Production (OBS Studio, Audio Routing & Scene Design)"
 ---
+
+# Live Streaming Production (OBS Studio, Audio Routing & Scene Design)
 
 # Live Streaming Production (OBS Studio, Audio Routing & Scene Design)
 

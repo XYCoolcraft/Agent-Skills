@@ -1,11 +1,9 @@
 ---
 name: worldbuilding-magic-scifi-systems
-title: Worldbuilding, Magic Rules & Sci-Fi Consistency Systems
-category: writing
-weight: 3
-summary: Membangun dunia fiksi fantasi dan sci-fi yang koheren: Hukum Sanderson, implikasi ekonomi-politik teknologi/sihir, ekologi, dan pencegahan infodump.
-triggers: worldbuilding, sistem sihir, magic system, dunia fantasi, sci-fi lore, membangun dunia fiksi
+description: "Worldbuilding, Magic Rules & Sci-Fi Consistency Systems"
 ---
+
+# Worldbuilding, Magic Rules & Sci-Fi Consistency Systems
 
 # Worldbuilding, Magic Rules & Sci-Fi Consistency Systems
 

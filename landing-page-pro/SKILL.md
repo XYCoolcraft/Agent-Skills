@@ -1,13 +1,10 @@
 ---
 name: landing-page-pro
-title: Landing page konversi tinggi
-category: design
-weight: 3
-summary: Struktur halaman, salinan, hierarki CTA, bukti sosial jujur, performa, SEO dasar.
-triggers: landing page, halaman penjualan, halaman promosi, sales page, one page, company profile, halaman produk, waitlist, halaman pendaftaran, hero section, /(buat|bikin|buatkan)[^.!?
-]*?landing/i
-always_with: web
+description: "Landing page konversi tinggi"
 ---
+
+# Landing page konversi tinggi
+
 # Arsitektur Landing Page Konversi Tinggi & Anti-Generik
 
 Rancang landing page yang jelas nilainya dalam 5 detik pertama, membangun kepercayaan secara jujur, cepat dimuat di HP, dan mengarahkan pengunjung ke satu tindakan utama tanpa gangguan.

@@ -1,11 +1,9 @@
 ---
 name: community-building-membership-retention
-title: Community Building, Membership Tiering & Retention Flywheel
-category: business
-weight: 3
-summary: Playbook membangun komunitas berbayar/brand community yang hidup: desain value proposition & tier membership, ritual keterlibatan, moderasi, metrik churn/LTV, dan monetisasi.
-triggers: community building, membership bisnis, komunitas pelanggan, retention komunitas, monetisasi komunitas, cohort retention, paid community
+description: "Community Building, Membership Tiering & Retention Flywheel"
 ---
+
+# Community Building, Membership Tiering & Retention Flywheel
 
 # Community Building, Membership Tiering & Retention Flywheel
 

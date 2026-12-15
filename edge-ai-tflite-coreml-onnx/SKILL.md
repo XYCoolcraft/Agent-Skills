@@ -1,11 +1,9 @@
 ---
 name: edge-ai-tflite-coreml-onnx
-title: Edge AI Deployment: TFLite, CoreML, ONNX Runtime & TensorRT
-category: ai
-weight: 3
-summary: Optimasi & deployment model ML/DL di perangkat mobile, embedded, dan NPU: ekspor ONNX/LiteRT/CoreML, PTQ/QAT INT8, pruning, benchmarking latensi/memori, dan delegasi akselerator.
-triggers: edge ai, tflite, litert, coreml, onnx runtime, tensorrt, int8 quantization, mobile ml, npu inference
+description: "Edge AI Deployment: TFLite, CoreML, ONNX Runtime & TensorRT"
 ---
+
+# Edge AI Deployment: TFLite, CoreML, ONNX Runtime & TensorRT
 
 # Edge AI Deployment: TFLite, CoreML, ONNX Runtime & TensorRT
 

@@ -1,11 +1,9 @@
 ---
 name: level-design-player-flow
-title: Game Level Design, Sightlines & Player Flow Psychology
-category: design
-weight: 3
-summary: Merancang level game yang intuitif dan memikat: blockout/greyboxing, sightlines & weenie, pacing Csikszentmihalyi Flow, Kishotenketsu, dan navigasi tanpa minimap.
-triggers: level design, desain level game, greyboxing, player flow, sightlines game, map design game
+description: "Game Level Design, Sightlines & Player Flow Psychology"
 ---
+
+# Game Level Design, Sightlines & Player Flow Psychology
 
 # Game Level Design, Sightlines & Player Flow Psychology
 

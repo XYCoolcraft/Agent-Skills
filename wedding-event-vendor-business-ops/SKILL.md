@@ -1,11 +1,9 @@
 ---
 name: wedding-event-vendor-business-ops
-title: Bisnis Wedding Organizer & Event Vendor: Paket, Rundown & Vendor Ops
-category: business
-weight: 3
-summary: Playbook bisnis Wedding Organizer (WO), dekorasi, katering, dan vendor acara: struktur paket & margin, termin pembayaran klien, manajemen sub-vendor, rundown H-0, dan mitigasi risiko acara.
-triggers: bisnis wedding organizer, event vendor, paket wedding, rundown acara, manajemen vendor event, bisnis dekorasi, wo operasional
+description: "Bisnis Wedding Organizer & Event Vendor: Paket, Rundown & Vendor Ops"
 ---
+
+# Bisnis Wedding Organizer & Event Vendor: Paket, Rundown & Vendor Ops
 
 # Bisnis Wedding Organizer & Event Vendor: Paket, Rundown & Vendor Ops
 

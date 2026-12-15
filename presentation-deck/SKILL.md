@@ -1,11 +1,10 @@
 ---
 name: presentation-deck
-title: Presentasi & slide yang meyakinkan
-category: writing
-weight: 2
-summary: Alur cerita, satu pesan per slide, desain bersih, catatan pembicara, data jelas.
-triggers: presentasi, slide, powerpoint, ppt, pptx, pitch deck, deck, bahan presentasi, materi presentasi, slide deck, keynote, paparan, sidang, seminar
+description: "Presentasi & slide yang meyakinkan"
 ---
+
+# Presentasi & slide yang meyakinkan
+
 # Penyusunan Presentasi & Slide Deck Kelas Eksekutif
 
 Rancang deck presentasi (PowerPoint, Google Slides, Keynote, atau HTML deck) yang meyakinkan audiens lewat alur cerita kuat, visual bersih, dan data yang berbicara—bukan "dokumen Word yang ditempel ke slide".

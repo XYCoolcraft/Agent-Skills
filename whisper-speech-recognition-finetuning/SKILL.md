@@ -1,11 +1,9 @@
 ---
 name: whisper-speech-recognition-finetuning
-title: Speech Recognition (ASR), Whisper Fine-Tuning & Diarization
-category: ai
-weight: 3
-summary: Pipeline ASR produksi & fine-tuning Whisper (LoRA/Full) untuk Bahasa Indonesia/daerah/jargon: normalisasi teks, VAD anti-halusinasi, WhisperX forced alignment, dan evaluasi WER/CER.
-triggers: whisper fine tuning, speech recognition, asr indonesia, faster whisper, whisperx, wer cer, speaker diarization, vad silero
+description: "Speech Recognition (ASR), Whisper Fine-Tuning & Diarization"
 ---
+
+# Speech Recognition (ASR), Whisper Fine-Tuning & Diarization
 
 # Speech Recognition (ASR), Whisper Fine-Tuning & Diarization
 

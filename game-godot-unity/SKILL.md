@@ -1,11 +1,10 @@
 ---
 name: game-godot-unity
-title: Pengembangan Game Godot (GDScript) & Unity (C#)
-category: code
-weight: 3
-summary: Arsitektur scene/node, state machine karakter, fisika FixedUpdate, object pooling, save system.
-triggers: godot, gdscript, unity, unity3d, game engine, c# unity, rigidbody, characterbody, state machine game, game dev
+description: "Pengembangan Game Godot (GDScript) & Unity (C#)"
 ---
+
+# Pengembangan Game Godot (GDScript) & Unity (C#)
+
 # Arsitektur Pengembangan Game (Godot 4 & Unity)
 
 Rancang sistem gameplay yang modular, bebas stutter (*zero-GC spikes*), mudah dikembangkan, dan terasa mantap dimainkan.

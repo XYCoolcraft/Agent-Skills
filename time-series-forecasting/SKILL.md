@@ -1,11 +1,9 @@
 ---
 name: time-series-forecasting
-title: Time-Series Forecasting & Anomaly Detection
-category: data
-weight: 3
-summary: Peramalan deret waktu dan deteksi anomali akurat: dekomposisi musiman, feature lag, walk-forward validation, LightGBM/Prophet/SARIMA, dan prediction interval.
-triggers: time series, forecasting, peramalan, arima, prophet, anomaly detection, deret waktu, demand forecasting
+description: "Time-Series Forecasting & Anomaly Detection"
 ---
+
+# Time-Series Forecasting & Anomaly Detection
 
 # Time-Series Forecasting & Anomaly Detection
 

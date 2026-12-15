@@ -1,11 +1,9 @@
 ---
 name: whatsapp-business-api-conversational-commerce
-title: WhatsApp Business API, Broadcast & Conversational Commerce
-category: business
-weight: 3
-summary: Playbook penjualan & CRM lewat WhatsApp Business API (WABA) di Indonesia: kepatuhan opt-in Meta, manajemen kualitas nomor, alur Click-to-WhatsApp Ads, skrip closing CS, dan automasi.
-triggers: whatsapp business api, waba, wa blast resmi, click to whatsapp, ctwa, conversational commerce, skrip closing whatsapp, crm whatsapp
+description: "WhatsApp Business API, Broadcast & Conversational Commerce"
 ---
+
+# WhatsApp Business API, Broadcast & Conversational Commerce
 
 # WhatsApp Business API, Broadcast & Conversational Commerce
 

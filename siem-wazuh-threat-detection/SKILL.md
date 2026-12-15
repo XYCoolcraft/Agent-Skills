@@ -1,11 +1,9 @@
 ---
 name: siem-wazuh-threat-detection
-title: SIEM, Wazuh & Detection Engineering Operations
-category: security
-weight: 4
-summary: Operasional deteksi ancaman dengan Wazuh/SIEM: FIM, auditd log ingestion, custom XML/Sigma rules, MITRE ATT&CK mapping, active response aman, dan pengurangan false positive.
-triggers: wazuh, siem, threat detection, sigma rules, mitre att&ck, file integrity monitoring, fim, soc detection, auditd
+description: "SIEM, Wazuh & Detection Engineering Operations"
 ---
+
+# SIEM, Wazuh & Detection Engineering Operations
 
 # SIEM, Wazuh & Detection Engineering Operations
 

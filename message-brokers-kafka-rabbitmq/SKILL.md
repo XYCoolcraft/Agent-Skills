@@ -1,11 +1,9 @@
 ---
 name: message-brokers-kafka-rabbitmq
-title: Event Streaming & Message Brokers (Kafka & RabbitMQ)
-category: code
-weight: 3
-summary: Arsitektur asinkron andal dengan Kafka dan RabbitMQ: partisi, consumer group, Transactional Outbox, DLQ, dan semantik pengiriman.
-triggers: kafka, rabbitmq, message broker, dead letter queue, dlq, transactional outbox, event streaming, consumer group
+description: "Event Streaming & Message Brokers (Kafka & RabbitMQ)"
 ---
+
+# Event Streaming & Message Brokers (Kafka & RabbitMQ)
 
 # Event Streaming & Message Brokers (Kafka & RabbitMQ)
 

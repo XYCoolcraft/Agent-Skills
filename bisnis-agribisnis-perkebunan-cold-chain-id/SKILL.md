@@ -1,11 +1,9 @@
 ---
 name: bisnis-agribisnis-perkebunan-cold-chain-id
-title: Bisnis Agribisnis, Perkebunan, Pascapanen & Cold Chain Indonesia
-category: business
-weight: 3
-summary: Playbook manajemen agribisnis & rantai dingin Indonesia: perhitungan rendemen & susut bobot, grading komoditas, manajemen cold storage, offtaker/contract farming, dan risiko cuaca.
-triggers: bisnis agribisnis, perkebunan, cold chain, cold storage, pascapanen, offtaker pertanian, rendemen panen, komoditas pertanian
+description: "Bisnis Agribisnis, Perkebunan, Pascapanen & Cold Chain Indonesia"
 ---
+
+# Bisnis Agribisnis, Perkebunan, Pascapanen & Cold Chain Indonesia
 
 # Bisnis Agribisnis, Perkebunan, Pascapanen & Cold Chain Indonesia
 

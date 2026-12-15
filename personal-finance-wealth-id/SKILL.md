@@ -1,11 +1,9 @@
 ---
 name: personal-finance-wealth-id
-title: Perencanaan Keuangan Pribadi & Investasi Indonesia
-category: business
-weight: 3
-summary: Kerangka edukatif keuangan pribadi konteks Indonesia: manajemen arus kas, dana darurat, pelunasan utang, proteksi, dan alokasi aset (SBN, RDPU, saham, emas).
-triggers: keuangan pribadi, dana darurat, investasi sbn, reksadana, perencanaan pensiun, lunas utang, alokasi gaji
+description: "Perencanaan Keuangan Pribadi & Investasi Indonesia"
 ---
+
+# Perencanaan Keuangan Pribadi & Investasi Indonesia
 
 # Perencanaan Keuangan Pribadi & Investasi Indonesia
 

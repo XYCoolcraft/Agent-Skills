@@ -1,11 +1,9 @@
 ---
 name: negotiation-procurement-vendor
-title: B2B Negotiation, Vendor Procurement & RFP Strategy
-category: business
-weight: 3
-summary: Strategi negosiasi dan pengadaan vendor profesional: persiapan BATNA/ZOPA, matriks skor RFP berbobot, klausul SLA/penalti, dan negosiasi perpanjangan SaaS.
-triggers: negosiasi vendor, procurement, rfp vendor, batna zopa, negosiasi kontrak, renewal saas, evaluasi vendor
+description: "B2B Negotiation, Vendor Procurement & RFP Strategy"
 ---
+
+# B2B Negotiation, Vendor Procurement & RFP Strategy
 
 # B2B Negotiation, Vendor Procurement & RFP Strategy
 

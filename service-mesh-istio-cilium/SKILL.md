@@ -1,11 +1,9 @@
 ---
 name: service-mesh-istio-cilium
-title: Istio & Cilium eBPF Service Mesh Engineering
-category: ops
-weight: 3
-summary: Implementasi service mesh produksi dengan Istio (Ambient/Sidecar mTLS, traffic routing, retries) dan Cilium (eBPF CNI, Hubble, kube-proxy replacement, L7 policy).
-triggers: istio, cilium, service mesh, mtls kubernetes, hubble cilium, istio virtualservice, envoy sidecar, ambient mesh
+description: "Istio & Cilium eBPF Service Mesh Engineering"
 ---
+
+# Istio & Cilium eBPF Service Mesh Engineering
 
 # Istio & Cilium eBPF Service Mesh Engineering
 

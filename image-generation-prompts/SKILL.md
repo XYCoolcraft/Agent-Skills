@@ -1,11 +1,10 @@
 ---
 name: image-generation-prompts
-title: Prompt gambar & arahan visual
-category: media
-weight: 1
-summary: Menulis prompt gambar/ilustrasi detail dan konsisten untuk berbagai gaya.
-triggers: prompt gambar, prompt midjourney, prompt stable diffusion, prompt dall-e, generate gambar, buat gambar ai, ilustrasi ai, poster ai, logo ai, karakter ai, arahan visual, mood board, moodboard
+description: "Prompt gambar & arahan visual"
 ---
+
+# Prompt gambar & arahan visual
+
 # Penulisan Prompt Gambar & Arahan Visual Profesional
 
 Susun prompt visual yang presisi, konsisten, dan menghasilkan komposisi setara art director—bukan tumpukan kata kunci klise (*"8k, masterpiece, trending on artstation"*).

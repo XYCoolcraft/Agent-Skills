@@ -1,11 +1,9 @@
 ---
 name: webrtc-video-audio-streaming
-title: WebRTC Real-Time Video, Audio & DataChannel Engineering
-category: code
-weight: 3
-summary: Membangun aplikasi video/audio call dan layar berbagi real-time dengan WebRTC: signaling, STUN/TURN (coturn), SFU (LiveKit/Mediasoup), dan simulcast.
-triggers: webrtc, rtcpeerconnection, stun turn, coturn, sfu mediasoup, video call web, screenshare webrtc, datachannel
+description: "WebRTC Real-Time Video, Audio & DataChannel Engineering"
 ---
+
+# WebRTC Real-Time Video, Audio & DataChannel Engineering
 
 # WebRTC Real-Time Video, Audio & DataChannel Engineering
 

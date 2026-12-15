@@ -1,11 +1,10 @@
 ---
 name: webauthn-passkeys-frontend
-title: WebAuthn, Passkeys & FIDO2 Frontend Integration
-category: code
-weight: 3
-summary: Integrasi autentikasi passwordless WebAuthn/Passkeys di frontend: navigator.credentials, Conditional UI autofill, Base64URL encoding, dan error handling.
-triggers: webauthn, passkeys, passkey login, navigator.credentials, PublicKeyCredential, conditional mediation, fido2 frontend, simplewebauthn
+description: "WebAuthn, Passkeys & FIDO2 Frontend Integration"
 ---
+
+# WebAuthn, Passkeys & FIDO2 Frontend Integration
+
 # WebAuthn, Passkeys & FIDO2 Frontend Integration
 
 Implementasikan login *phishing-resistant* dengan Passkeys (Touch ID, Face ID, Windows Hello, YubiKey) di browser secara mulus, menggunakan standar WebAuthn Level 3 dan Conditional UI autofill.

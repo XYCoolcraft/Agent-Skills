@@ -1,11 +1,10 @@
 ---
 name: tailwind-design-system
-title: Tailwind CSS Design System & Komponen Terstruktur
-category: design
-weight: 2
-summary: Token tema Tailwind v3/v4, varian CVA, dark mode, container queries, anti-class-soup.
-triggers: tailwind css, tailwindcss, tailwind config, cva, class-variance-authority, tailwind-merge, clsx, utility css, @theme tailwind
+description: "Tailwind CSS Design System & Komponen Terstruktur"
 ---
+
+# Tailwind CSS Design System & Komponen Terstruktur
+
 # Sistem Desain Tailwind CSS yang Rapi & Anti Class-Soup
 
 Kelola Tailwind CSS (v3 & v4) secara terstruktur dengan token semantik, varian komponen bersih, dan konsistensi visual di seluruh aplikasi.

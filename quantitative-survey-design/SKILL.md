@@ -1,11 +1,9 @@
 ---
 name: quantitative-survey-design
-title: Quantitative Survey Design, Likert Scales, Sampling & Validity
-category: general
-weight: 3
-summary: Merancang kuesioner dan survei kuantitatif yang valid & reliabel: operasionalisasi konstruk, skala Likert anti-bias, hitung sampel Cochran/G*Power, dan uji validitas.
-triggers: desain kuesioner, survei kuantitatif, skala likert, ukuran sampel, validitas reliabilitas, cronbach alpha
+description: "Quantitative Survey Design, Likert Scales, Sampling & Validity"
 ---
+
+# Quantitative Survey Design, Likert Scales, Sampling & Validity
 
 # Quantitative Survey Design, Likert Scales, Sampling & Validity
 

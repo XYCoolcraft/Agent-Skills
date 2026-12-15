@@ -1,11 +1,9 @@
 ---
 name: numerical-methods-scipy-ode
-title: Numerical Methods, Stiff ODEs, Optimization & SciPy Engineering
-category: code
-weight: 3
-summary: Komputasi numerik presisi tinggi dengan NumPy/SciPy: stabilitas floating-point, pemilihan solver ODE stiff (Radau/BDF), optimasi non-linier dengan Jacobian analitik, dan aljabar linier sparse.
-triggers: numerical methods, scipy ode, solve_ivp, stiff ode, scipy optimize, finite difference, condition number, sparse matrix
+description: "Numerical Methods, Stiff ODEs, Optimization & SciPy Engineering"
 ---
+
+# Numerical Methods, Stiff ODEs, Optimization & SciPy Engineering
 
 # Numerical Methods, Stiff ODEs, Optimization & SciPy Engineering
 

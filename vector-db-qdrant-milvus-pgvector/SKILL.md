@@ -1,11 +1,9 @@
 ---
 name: vector-db-qdrant-milvus-pgvector
-title: Vector Database Tuning (Qdrant, Milvus, pgvector)
-category: data
-weight: 3
-summary: Optimasi basis data vektor skala juta–miliar: tuning HNSW (M, ef_construction, ef_search), IVF/DiskANN, kuantisasi skalar/biner, pre-filtering, dan arsitektur hybrid search.
-triggers: qdrant, milvus, pgvector, hnsw tuning, vector database, binary quantization, diskann, ann index
+description: "Vector Database Tuning (Qdrant, Milvus, pgvector)"
 ---
+
+# Vector Database Tuning (Qdrant, Milvus, pgvector)
 
 # Vector Database Tuning (Qdrant, Milvus, pgvector)
 

@@ -1,11 +1,9 @@
 ---
 name: mesh-vpn-tailscale-wireguard
-title: Tailscale & WireGuard Mesh VPN Networking
-category: ops
-weight: 3
-summary: Desain jaringan privat terenkripsi dengan WireGuard dan Tailscale: ACL/Grants, Subnet Router, Exit Node, MagicDNS, DERP, dan konfigurasi MTU/NAT traversal.
-triggers: tailscale, wireguard, mesh vpn, tailscale acl, subnet router, wg-quick, magicdns, exit node
+description: "Tailscale & WireGuard Mesh VPN Networking"
 ---
+
+# Tailscale & WireGuard Mesh VPN Networking
 
 # Tailscale & WireGuard Mesh VPN Networking
 

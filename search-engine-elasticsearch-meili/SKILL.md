@@ -1,11 +1,9 @@
 ---
 name: search-engine-elasticsearch-meili
-title: Search Engineering (Elasticsearch, OpenSearch & Meilisearch)
-category: code
-weight: 3
-summary: Perancangan sistem pencarian full-text & hybrid: mapping/analyzer, typo tolerance, faceting, ranking relevance, dan zero-downtime reindex.
-triggers: elasticsearch, opensearch, meilisearch, typesense, full-text search, bm25, hybrid search, algolia
+description: "Search Engineering (Elasticsearch, OpenSearch & Meilisearch)"
 ---
+
+# Search Engineering (Elasticsearch, OpenSearch & Meilisearch)
 
 # Search Engineering (Elasticsearch, OpenSearch & Meilisearch)
 

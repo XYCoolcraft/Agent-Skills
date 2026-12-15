@@ -1,11 +1,9 @@
 ---
 name: oidc-idp-keycloak-auth0
-title: OAuth 2.1 / OIDC Identity Provider (Keycloak & Auth0)
-category: security
-weight: 4
-summary: Implementasi Identity Provider produksi dengan Keycloak dan Auth0: Authorization Code + PKCE, BFF pattern, token rotation, JWKS caching, realm/tenant hardening.
-triggers: keycloak, auth0, oidc, identity provider, pkce, jwks, refresh token rotation, bff auth, oauth2.1
+description: "OAuth 2.1 / OIDC Identity Provider (Keycloak & Auth0)"
 ---
+
+# OAuth 2.1 / OIDC Identity Provider (Keycloak & Auth0)
 
 # OAuth 2.1 / OIDC Identity Provider (Keycloak & Auth0)
 

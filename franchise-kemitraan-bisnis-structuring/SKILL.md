@@ -1,11 +1,9 @@
 ---
 name: franchise-kemitraan-bisnis-structuring
-title: Structuring Franchise, Lisensi Merek & Kemitraan Bisnis (STPW)
-category: business
-weight: 3
-summary: Panduan membangun sistem waralaba dan kemitraan di Indonesia: kelayakan bisnis, struktur franchise fee & royalty, kepatuhan STPW/PP 35/2024, prospektus penawaran, dan proteksi rantai pasok.
-triggers: franchise bisnis, waralaba, kemitraan usaha, stpw, royalty fee, franchise fee, prospektus waralaba, bisnis autopilot
+description: "Structuring Franchise, Lisensi Merek & Kemitraan Bisnis (STPW)"
 ---
+
+# Structuring Franchise, Lisensi Merek & Kemitraan Bisnis (STPW)
 
 # Structuring Franchise, Lisensi Merek & Kemitraan Bisnis (STPW)
 

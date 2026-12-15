@@ -1,11 +1,9 @@
 ---
 name: battery-bms-lithium-engineering
-title: Battery Pack Design & BMS Engineering (Li-ion / LiFePO4)
-category: general
-weight: 3
-summary: Rekayasa paket baterai litium & Battery Management System: konfigurasi seri-paralel (nSmP), estimasi SoC (Coulomb Counting + EKF ECM) & SoH, cell balancing, thermal runaway safety, dan proteksi BMS.
-triggers: bms engineering, battery management system, lifepo4, lithium ion pack, soc estimation, cell balancing, thermal runaway, battery pack design
+description: "Battery Pack Design & BMS Engineering (Li-ion / LiFePO4)"
 ---
+
+# Battery Pack Design & BMS Engineering (Li-ion / LiFePO4)
 
 # Battery Pack Design & BMS Engineering (Li-ion / LiFePO4)
 

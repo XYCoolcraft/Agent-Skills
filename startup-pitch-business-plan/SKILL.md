@@ -1,11 +1,10 @@
 ---
 name: startup-pitch-business-plan
-title: Business Plan, Pitch Deck Startup & Unit Economics
-category: writing
-weight: 2
-summary: Business Model Canvas, struktur pitch deck 10-12 slide, TAM/SAM/SOM, CAC/LTV, GTM & validasi pasar.
-triggers: business plan, rencana bisnis, business model canvas, bmc, startup pitch, investor deck, unit economics, go to market, gtm strategy, validasi ide bisnis, model bisnis
+description: "Business Plan, Pitch Deck Startup & Unit Economics"
 ---
+
+# Business Plan, Pitch Deck Startup & Unit Economics
+
 # Penyusunan Rencana Bisnis, Pitch Deck & Analisis Unit Economics
 
 Bantu pendiri usaha dan startup menyusun narasi bisnis yang tajam, realistis secara angka, dan meyakinkan investor maupun mitra strategis.

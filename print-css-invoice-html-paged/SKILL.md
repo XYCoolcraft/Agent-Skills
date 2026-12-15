@@ -1,11 +1,10 @@
 ---
 name: print-css-invoice-html-paged
-title: Print CSS, Paged Media & Production Invoice HTML
-category: code
-weight: 3
-summary: Engineering dokumen cetak & invoice HTML-to-PDF presisi: @page margins/running headers, break-inside avoid, thead repeat, print-color-adjust, dan Paged.js/WeasyPrint.
-triggers: print css, @media print, @page css, invoice html pdf, paged.js, weasyprint css, break-inside avoid, print-color-adjust
+description: "Print CSS, Paged Media & Production Invoice HTML"
 ---
+
+# Print CSS, Paged Media & Production Invoice HTML
+
 # Print CSS, Paged Media & Production Invoice HTML
 
 Rancang dokumen cetak produksi (invoice pajak/faktur, laporan keuangan, surat resmi, tiket, katalog PDF) berbasis HTML + CSS Paged Media yang tajam, halaman terpotong rapi di setiap halaman, dan konsisten baik saat dicetak dari browser maupun dirender lewat Chromium/Playwright/WeasyPrint.

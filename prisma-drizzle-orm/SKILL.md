@@ -1,11 +1,9 @@
 ---
 name: prisma-drizzle-orm
-title: Prisma & Drizzle ORM Production Engineering
-category: code
-weight: 3
-summary: Pemodelan skema, migrasi aman, pencegahan N+1, transaksi, indexing, dan performa query tinggi pada Prisma dan Drizzle ORM.
-triggers: prisma, drizzle, drizzle-orm, prisma schema, prisma migrate, orm typescript
+description: "Prisma & Drizzle ORM Production Engineering"
 ---
+
+# Prisma & Drizzle ORM Production Engineering
 
 # Prisma & Drizzle ORM Production Engineering
 

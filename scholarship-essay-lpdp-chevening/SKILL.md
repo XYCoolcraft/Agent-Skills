@@ -1,11 +1,9 @@
 ---
 name: scholarship-essay-lpdp-chevening
-title: Esai Beasiswa Kompetitif (LPDP, Chevening, Fulbright & AAS)
-category: writing
-weight: 3
-summary: Menulis esai beasiswa penuh yang lolos seleksi ketat (LPDP, Chevening, Fulbright, AAS): benang merah karir-studi-kontribusi, bukti STAR terukur, dan anti-klise nasionalis.
-triggers: esai beasiswa, lpdp esai, chevening essay, fulbright personal statement, study objective, kontribusi indonesia
+description: "Esai Beasiswa Kompetitif (LPDP, Chevening, Fulbright & AAS)"
 ---
+
+# Esai Beasiswa Kompetitif (LPDP, Chevening, Fulbright & AAS)
 
 # Esai Beasiswa Kompetitif (LPDP, Chevening, Fulbright & AAS)
 

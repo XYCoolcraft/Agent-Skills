@@ -1,11 +1,9 @@
 ---
 name: ma-due-diligence-financial-audit
-title: Startup, SME & Technical Due Diligence Framework
-category: business
-weight: 3
-summary: Kerangka due diligence keuangan, bisnis, dan teknis untuk investasi/akuisisi: Quality of Earnings, cap table & dilusi, kontrak kunci, IP ownership, dan red flags.
-triggers: due diligence, cap table, dilusi saham, akuisisi bisnis, valuasi startup, quality of earnings, data room
+description: "Startup, SME & Technical Due Diligence Framework"
 ---
+
+# Startup, SME & Technical Due Diligence Framework
 
 # Startup, SME & Technical Due Diligence Framework
 

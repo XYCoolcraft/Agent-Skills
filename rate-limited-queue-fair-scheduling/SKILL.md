@@ -1,11 +1,9 @@
 ---
 name: rate-limited-queue-fair-scheduling
-title: Rate-Limited Queues & Multi-Tenant Fair Scheduling
-category: code
-weight: 3
-summary: Desain antrean adil dan pembatasan laju terdistribusi: Redis Lua GCRA/Token Bucket, Deficit Round Robin / Weighted Fair Queuing, sharded tenant queues, dan adaptive concurrency.
-triggers: fair scheduling, rate limited queue, gcra rate limit, token bucket redis, deficit round robin, weighted fair queuing, noisy neighbor queue, adaptive concurrency
+description: "Rate-Limited Queues & Multi-Tenant Fair Scheduling"
 ---
+
+# Rate-Limited Queues & Multi-Tenant Fair Scheduling
 
 # Rate-Limited Queues & Multi-Tenant Fair Scheduling
 

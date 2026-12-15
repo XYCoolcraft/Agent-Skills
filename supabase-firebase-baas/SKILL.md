@@ -1,11 +1,9 @@
 ---
 name: supabase-firebase-baas
-title: Supabase & Firebase BaaS Security & Architecture
-category: code
-weight: 3
-summary: Arsitektur aman Supabase (Postgres RLS, Auth, Edge Functions) dan Firebase (Firestore Rules, Cloud Functions) termasuk kontrol biaya.
-triggers: supabase, firebase, firestore, row level security, rls, firestore rules, supabase auth
+description: "Supabase & Firebase BaaS Security & Architecture"
 ---
+
+# Supabase & Firebase BaaS Security & Architecture
 
 # Supabase & Firebase BaaS Security & Architecture
 

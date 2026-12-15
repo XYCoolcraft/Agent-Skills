@@ -1,11 +1,9 @@
 ---
 name: dotnet-csharp-aspnet-core
-title: Production .NET 8/9, C# & ASP.NET Core Engineering
-category: code
-weight: 3
-summary: Arsitektur layanan produksi C# & ASP.NET Core: Minimal APIs, EF Core AsNoTracking/compiled queries, async CancellationToken, Channels, dan DI lifecycle.
-triggers: asp.net core, dotnet, c# backend, ef core, entity framework, minimal api, ihttpclientfactory
+description: "Production .NET 8/9, C# & ASP.NET Core Engineering"
 ---
+
+# Production .NET 8/9, C# & ASP.NET Core Engineering
 
 # Production .NET 8/9, C# & ASP.NET Core Engineering
 

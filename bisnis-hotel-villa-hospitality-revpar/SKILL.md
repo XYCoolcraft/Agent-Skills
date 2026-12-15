@@ -1,11 +1,9 @@
 ---
 name: bisnis-hotel-villa-hospitality-revpar
-title: Bisnis Hotel, Villa & Hospitality: Revenue Management & RevPAR Ops
-category: business
-weight: 3
-summary: Playbook operasional & revenue management hotel, resort, dan villa: ADR, Occupancy, RevPAR, GOPPAR, channel manager OTA vs direct booking, dynamic pricing, dan kontrol housekeeping.
-triggers: bisnis hotel, manajemen villa, revpar, adr hospitality, channel manager ota, dynamic pricing hotel, goppar, operasional perhotelan
+description: "Bisnis Hotel, Villa & Hospitality: Revenue Management & RevPAR Ops"
 ---
+
+# Bisnis Hotel, Villa & Hospitality: Revenue Management & RevPAR Ops
 
 # Bisnis Hotel, Villa & Hospitality: Revenue Management & RevPAR Ops
 

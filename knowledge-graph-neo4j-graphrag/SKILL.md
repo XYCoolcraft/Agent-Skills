@@ -1,11 +1,9 @@
 ---
 name: knowledge-graph-neo4j-graphrag
-title: Knowledge Graphs, Neo4j Cypher & GraphRAG Systems
-category: ai
-weight: 3
-summary: Pemodelan Knowledge Graph dengan Neo4j/Cypher dan arsitektur GraphRAG: ontologi entitas-relasi, entity resolution, traversal cepat, dan hybrid retrieval.
-triggers: neo4j, cypher, knowledge graph, graphrag, graph database, entity resolution, graph retrieval
+description: "Knowledge Graphs, Neo4j Cypher & GraphRAG Systems"
 ---
+
+# Knowledge Graphs, Neo4j Cypher & GraphRAG Systems
 
 # Knowledge Graphs, Neo4j Cypher & GraphRAG Systems
 

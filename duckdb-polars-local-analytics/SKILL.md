@@ -1,11 +1,9 @@
 ---
 name: duckdb-polars-local-analytics
-title: High-Speed Local & Embedded Analytics (DuckDB & Polars)
-category: data
-weight: 3
-summary: Pemrosesan data jutaan baris super cepat di satu mesin dengan DuckDB dan Polars: Parquet/Arrow, LazyFrame, predicate pushdown, dan out-of-core.
-triggers: duckdb, polars, parquet analytics, pyarrow, lazyframe, pengganti pandas, olap lokal
+description: "High-Speed Local & Embedded Analytics (DuckDB & Polars)"
 ---
+
+# High-Speed Local & Embedded Analytics (DuckDB & Polars)
 
 # High-Speed Local & Embedded Analytics (DuckDB & Polars)
 

@@ -1,11 +1,9 @@
 ---
 name: korean-topik-study-system
-title: Korean TOPIK I–II Study System, Grammar & Academic Writing
-category: general
-weight: 3
-summary: Sistem persiapan TOPIK I & II (Level 1–6) bahasa Korea: aturan pelafalan batchim, konjugasi & honorifik, teknik baca cepat, dan template esai 쓰기 soal 51–54.
-triggers: belajar bahasa korea, topik korea, topik ii, hangeul, esai topik 53 54, persiapan topik
+description: "Korean TOPIK I–II Study System, Grammar & Academic Writing"
 ---
+
+# Korean TOPIK I–II Study System, Grammar & Academic Writing
 
 # Korean TOPIK I–II Study System, Grammar & Academic Writing
 

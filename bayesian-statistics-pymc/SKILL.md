@@ -1,11 +1,9 @@
 ---
 name: bayesian-statistics-pymc
-title: Bayesian Statistics, Hierarchical Models & PyMC
-category: data
-weight: 3
-summary: Inferensi statistik Bayesian penuh dengan PyMC & ArviZ: pemilihan prior informatif lemah, model hierarkis (partial pooling), diagnostik MCMC (R-hat, ESS, divergences), dan posterior predictive checks.
-triggers: bayesian statistics, pymc, arviz, mcmc, hierarchical model, posterior predictive, nuts sampler, credible interval
+description: "Bayesian Statistics, Hierarchical Models & PyMC"
 ---
+
+# Bayesian Statistics, Hierarchical Models & PyMC
 
 # Bayesian Statistics, Hierarchical Models & PyMC
 

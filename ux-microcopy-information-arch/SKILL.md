@@ -1,11 +1,9 @@
 ---
 name: ux-microcopy-information-arch
-title: UX Writing, Microcopy & Information Architecture
-category: design
-weight: 3
-summary: Merancang arsitektur informasi (navigasi, taksonomi) dan UX microcopy yang jernih: pesan error yang membantu, empty state, onboarding, dan CTA bebas ambigu.
-triggers: ux writing, microcopy, information architecture, pesan error ux, empty state, arsitektur informasi, label tombol
+description: "UX Writing, Microcopy & Information Architecture"
 ---
+
+# UX Writing, Microcopy & Information Architecture
 
 # UX Writing, Microcopy & Information Architecture
 

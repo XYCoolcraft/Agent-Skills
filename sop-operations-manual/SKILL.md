@@ -1,11 +1,9 @@
 ---
 name: sop-operations-manual
-title: SOP, Operations Manual & Process Engineering
-category: business
-weight: 3
-summary: Penyusunan Standard Operating Procedure (SOP) siap audit: RACI matrix, alur langkah deterministik, SLA, penanganan pengecualian, dan checklist verifikasi.
-triggers: sop, standard operating procedure, prosedur operasional, raci matrix, manual operasional, alur kerja tim
+description: "SOP, Operations Manual & Process Engineering"
 ---
+
+# SOP, Operations Manual & Process Engineering
 
 # SOP, Operations Manual & Process Engineering
 

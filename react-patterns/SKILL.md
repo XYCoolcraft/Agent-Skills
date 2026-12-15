@@ -1,11 +1,10 @@
 ---
 name: react-patterns
-title: React & komponen UI modern
-category: code
-weight: 3
-summary: Komponen, state, efek, performa, formulir, data fetching, struktur proyek.
-triggers: react, reactjs, next.js, nextjs, jsx, hooks, usestate, useeffect, komponen react, vite react, state management, zustand, redux, tailwind, shadcn
+description: "React & komponen UI modern"
 ---
+
+# React & komponen UI modern
+
 # Pola Pengembangan React Modern yang Bersih & Skalabel
 
 Tulis kode React (18/19) yang deklaratif, mudah dipelihara, bebas bug sinkronisasi state, dan cepat di-render.

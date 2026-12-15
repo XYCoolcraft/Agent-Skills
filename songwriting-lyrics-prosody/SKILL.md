@@ -1,11 +1,9 @@
 ---
 name: songwriting-lyrics-prosody
-title: Songwriting, Lyric Craft, Meter & Melodic Prosody
-category: writing
-weight: 3
-summary: Seni penciptaan lagu dan lirik berdampak: keselarasan prosodi kata-melodi, rima non-klise, struktur hook/chorus, imagery indrawi, dan ekonomi suku kata.
-triggers: menulis lagu, lirik lagu, songwriting, prosodi lirik, bikin chorus, struktur lagu
+description: "Songwriting, Lyric Craft, Meter & Melodic Prosody"
 ---
+
+# Songwriting, Lyric Craft, Meter & Melodic Prosody
 
 # Songwriting, Lyric Craft, Meter & Melodic Prosody
 

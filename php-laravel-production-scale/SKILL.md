@@ -1,11 +1,9 @@
 ---
 name: php-laravel-production-scale
-title: Production PHP 8.3+ & Laravel Scaling Engineering
-category: code
-weight: 3
-summary: Skala produksi Laravel modern: Eloquent anti-N+1, Queue & Horizon idempotency, Laravel Octane safety, Policies/FormRequest, dan optimasi caching.
-triggers: laravel, eloquent, laravel octane, laravel horizon, php 8, artisan queue, blade livewire
+description: "Production PHP 8.3+ & Laravel Scaling Engineering"
 ---
+
+# Production PHP 8.3+ & Laravel Scaling Engineering
 
 # Production PHP 8.3+ & Laravel Scaling Engineering
 

@@ -1,11 +1,9 @@
 ---
 name: browser-automation-anti-bot-ethical
-title: Resilient Web Automation & Ethical Data Collection
-category: code
-weight: 3
-summary: Arsitektur automasi browser dan pengumpulan data web yang tangguh, sopan, dan patuh aturan: API-first interception, Playwright queue, robots.txt, dan deduplikasi.
-triggers: scraping etis, resilient scraper, crawl queue, playwright crawler, crawlee, robots txt scraping, ekstraksi data web
+description: "Resilient Web Automation & Ethical Data Collection"
 ---
+
+# Resilient Web Automation & Ethical Data Collection
 
 # Resilient Web Automation & Ethical Data Collection
 

@@ -1,11 +1,9 @@
 ---
 name: bioinformatics-genomics-pipelines
-title: Bioinformatics, Genomics & Reproducible Pipelines (Nextflow)
-category: data
-weight: 3
-summary: Pipeline bioinformatika modern yang reproducible: QC FASTQ/BAM/VCF, Nextflow/Snakemake dengan container, RNA-seq DESeq2, dan integritas versi genom referensi.
-triggers: bioinformatika, bioinformatics, nextflow, snakemake, fastq bam vcf, rna-seq, deseq2, genomics pipeline
+description: "Bioinformatics, Genomics & Reproducible Pipelines (Nextflow)"
 ---
+
+# Bioinformatics, Genomics & Reproducible Pipelines (Nextflow)
 
 # Bioinformatics, Genomics & Reproducible Pipelines (Nextflow)
 

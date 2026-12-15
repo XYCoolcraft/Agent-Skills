@@ -1,11 +1,9 @@
 ---
 name: cloud-finops-cost-optimization
-title: Cloud FinOps & Infrastructure Cost Optimization
-category: ops
-weight: 3
-summary: Audit dan efisiensi biaya cloud (AWS/GCP/Azure/Cloudflare): right-sizing, egress/NAT reduction, storage tiering, dan unit economics.
-triggers: cloud cost, finops, tagihan aws, biaya gcp, hemat biaya server, egress cost, right-sizing
+description: "Cloud FinOps & Infrastructure Cost Optimization"
 ---
+
+# Cloud FinOps & Infrastructure Cost Optimization
 
 # Cloud FinOps & Infrastructure Cost Optimization
 

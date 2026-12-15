@@ -1,11 +1,10 @@
 ---
 name: resume-cv-ats-id
-title: Penyusunan CV / Resume ATS-Friendly & Portofolio Karier
-category: writing
-weight: 3
-summary: Format ATS bersih, bullet prestasi XYZ/STAR terukur, ringkasan profesional, penyesuaian lowongan, surat lamaran.
-triggers: cv ats, ats friendly, buat cv, bikin cv, perbaiki cv, review cv, resume ats, optimasi linkedin, profil linkedin, portofolio kerja
+description: "Penyusunan CV / Resume ATS-Friendly & Portofolio Karier"
 ---
+
+# Penyusunan CV / Resume ATS-Friendly & Portofolio Karier
+
 # Penyusunan CV / Resume ATS-Friendly Berdampak Tinggi
 
 Susun CV/Resume (Bahasa Indonesia maupun Inggris) yang lolos pemindaian mesin ATS (*Applicant Tracking System*) sekaligus memikat rekruter manusia dalam 6–10 detik pertama.

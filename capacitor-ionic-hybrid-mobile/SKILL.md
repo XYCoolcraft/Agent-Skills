@@ -1,11 +1,10 @@
 ---
 name: capacitor-ionic-hybrid-mobile
-title: Capacitor & Ionic Hybrid Mobile Native Bridge
-category: code
-weight: 3
-summary: Engineering aplikasi mobile hybrid Capacitor 6+ & Ionic: native bridge plugins, safe-area insets, deep links, status bar/keyboard UX, dan build iOS/Android.
-triggers: capacitorjs, ionic capacitor, capacitor config, capacitor plugin, hybrid mobile webview, safe-area-inset, cap sync, deep link capacitor
+description: "Capacitor & Ionic Hybrid Mobile Native Bridge"
 ---
+
+# Capacitor & Ionic Hybrid Mobile Native Bridge
+
 # Capacitor & Ionic Hybrid Mobile Native Bridge
 
 Ubah aplikasi web modern (React/Vue/Angular/Svelte) menjadi aplikasi iOS & Android berkualitas produksi dengan **Capacitor 6+**, akses penuh ke API native, performa WebView mulus, dan kepatuhan standar App Store / Play Store.

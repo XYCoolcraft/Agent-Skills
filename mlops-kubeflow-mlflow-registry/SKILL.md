@@ -1,11 +1,9 @@
 ---
 name: mlops-kubeflow-mlflow-registry
-title: MLOps, Model Registry, Feature Store & Drift Monitoring
-category: ai
-weight: 3
-summary: Siklus hidup ML produksi yang reproducible: experiment tracking (MLflow/W&B), model registry, training-serving skew prevention, shadow deploy, dan drift alert.
-triggers: mlops, mlflow, kubeflow, model registry, data drift, concept drift, feature store, shadow deployment ml
+description: "MLOps, Model Registry, Feature Store & Drift Monitoring"
 ---
+
+# MLOps, Model Registry, Feature Store & Drift Monitoring
 
 # MLOps, Model Registry, Feature Store & Drift Monitoring
 

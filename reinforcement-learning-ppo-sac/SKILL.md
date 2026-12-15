@@ -1,11 +1,9 @@
 ---
 name: reinforcement-learning-ppo-sac
-title: Reinforcement Learning: Gymnasium, PPO, SAC & Reward Shaping
-category: ai
-weight: 3
-summary: Desain environment & pelatihan agen RL yang stabil: kontrak Gymnasium, pemilihan PPO/SAC/DQN, reward shaping bebas reward hacking, vector environments, dan evaluasi multi-seed.
-triggers: reinforcement learning, ppo, sac, gymnasium, reward shaping, stable baselines3, cleanrl, rl agent, policy gradient
+description: "Reinforcement Learning: Gymnasium, PPO, SAC & Reward Shaping"
 ---
+
+# Reinforcement Learning: Gymnasium, PPO, SAC & Reward Shaping
 
 # Reinforcement Learning: Gymnasium, PPO, SAC & Reward Shaping
 

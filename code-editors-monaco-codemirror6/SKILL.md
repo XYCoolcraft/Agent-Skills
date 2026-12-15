@@ -1,11 +1,10 @@
 ---
 name: code-editors-monaco-codemirror6
-title: Embedded Code Editors: Monaco Editor & CodeMirror 6
-category: code
-weight: 3
-summary: Integrasi editor kode di browser: CodeMirror 6 modular extensions/Lezer vs Monaco Editor workers/TypeScript IntelliSense, LSP, diagnostics, dan ukuran bundle.
-triggers: monaco editor, codemirror 6, codemirror6, lezer parser, monaco web worker, editorview codemirror, monaco typescript, browser code editor
+description: "Embedded Code Editors: Monaco Editor & CodeMirror 6"
 ---
+
+# Embedded Code Editors: Monaco Editor & CodeMirror 6
+
 # Embedded Code Editors: Monaco Editor & CodeMirror 6
 
 Sematkan editor kode berkualitas IDE (SQL console, JSON/YAML config editor, playground kode, diff viewer) di web dengan pilihan engine tepat antara **CodeMirror 6** dan **Monaco Editor** tanpa merusak LCP atau aksesibilitas mobile.

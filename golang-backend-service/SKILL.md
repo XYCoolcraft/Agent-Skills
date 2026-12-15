@@ -1,11 +1,10 @@
 ---
 name: golang-backend-service
-title: Layanan Backend & Konkurensi Go (Golang)
-category: code
-weight: 3
-summary: Idiomatic Go, net/http, context cancellation, goroutines/channels, structured slog, graceful shutdown.
-triggers: golang, go lang, bahasa go, goroutine, gin gonic, fiber go, echo go, go.mod, net/http go, backend go
+description: "Layanan Backend & Konkurensi Go (Golang)"
 ---
+
+# Layanan Backend & Konkurensi Go (Golang)
+
 # Pengembangan Layanan Backend Go (Golang) Idiomatis
 
 Bangun layanan Go yang cepat, rendah memori, bebas *goroutine leak*, eksplisit dalam penanganan error, dan mudah dipelihara.

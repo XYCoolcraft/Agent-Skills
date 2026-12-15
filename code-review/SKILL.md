@@ -1,11 +1,10 @@
 ---
 name: code-review
-title: Peninjauan kode (review) yang tajam
-category: code
-weight: 2
-summary: Daftar periksa kebenaran, keamanan, kinerja, keterbacaan; umpan balik yang bisa ditindak.
-triggers: code review, review kode, tinjau kode, periksa kode, audit kode, cek kode saya, kode saya bagus, refactor review, pull request, pr review
+description: "Peninjauan kode (review) yang tajam"
 ---
+
+# Peninjauan kode (review) yang tajam
+
 # Protokol Code Review Profesional & Tajam
 
 Lakukan peninjauan kode secara objektif, terverifikasi, dan berfokus pada dampak nyata—bukan nitpick selera pribadi atau komentar dangkal.

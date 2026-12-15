@@ -1,11 +1,9 @@
 ---
 name: sleep-hygiene-circadian-opt
-title: Sleep Hygiene, Ritme Sirkadian & Protokol Pemulihan Kualitas Tidur
-category: general
-weight: 3
-summary: Optimasi kualitas tidur berbasis kronobiologi dan CBT-I perilaku: jangkar cahaya pagi, manajemen kafein/suhu kamar, rutinitas wind-down, dan protokol mengatasi susah tidur.
-triggers: sleep hygiene, susah tidur, ritme sirkadian, kualitas tidur, insomnia perilaku, jadwal tidur
+description: "Sleep Hygiene, Ritme Sirkadian & Protokol Pemulihan Kualitas Tidur"
 ---
+
+# Sleep Hygiene, Ritme Sirkadian & Protokol Pemulihan Kualitas Tidur
 
 # Sleep Hygiene, Ritme Sirkadian & Protokol Pemulihan Kualitas Tidur
 

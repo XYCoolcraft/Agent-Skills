@@ -1,11 +1,9 @@
 ---
 name: bisnis-logistik-ekspedisi-fleet-ops
-title: Bisnis Logistik, Ekspedisi, Fleet Management & Last-Mile Routing
-category: business
-weight: 3
-summary: Playbook operasional logistik & angkutan: Cost per Km (CPK), utilisasi armada, perhitungan berat volumetrik, manajemen BBM & ban, rute last-mile, dan kontrol SLA pengiriman.
-triggers: bisnis logistik, ekspedisi, fleet management, cost per km, berat volumetrik, rute pengiriman, truk angkutan, last mile delivery
+description: "Bisnis Logistik, Ekspedisi, Fleet Management & Last-Mile Routing"
 ---
+
+# Bisnis Logistik, Ekspedisi, Fleet Management & Last-Mile Routing
 
 # Bisnis Logistik, Ekspedisi, Fleet Management & Last-Mile Routing
 

@@ -1,11 +1,9 @@
 ---
 name: passkeys-fido2-webauthn-server
-title: Passkeys & FIDO2/WebAuthn Server Implementation
-category: security
-weight: 4
-summary: Implementasi autentikasi passwordless tahan phishing dengan Passkeys/WebAuthn: registration/authentication ceremony, challenge TTL, RP ID, signCount, dan backup/recovery.
-triggers: passkey, passkeys, webauthn, fido2, simplewebauthn, passwordless, authenticator, discoverable credential
+description: "Passkeys & FIDO2/WebAuthn Server Implementation"
 ---
+
+# Passkeys & FIDO2/WebAuthn Server Implementation
 
 # Passkeys & FIDO2/WebAuthn Server Implementation
 

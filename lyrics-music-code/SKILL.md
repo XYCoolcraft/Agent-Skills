@@ -1,11 +1,10 @@
 ---
 name: lyrics-music-code
-title: Lyrics Music Code (lirik lagu → kode di VS Code, video kinetik 3D)
-category: media
-weight: 5
-summary: Ubah lirik lagu jadi video "kode TypeScript diketik di VS Code" (monitor OLED melengkung 3D, kamera sinematik, sinkron audio).
-triggers: lyrics music code, lyric code, lyrics to code, lirik jadi kode, lirik lagu jadi kode, kode dari lirik, lirik menjadi kode, lagu jadi kode, vscode lyric, vs code lyric, lyric studio, coding typography, kinetic coding, video lirik koding, edit lirik vscode, lirik vs code, /lirik[^.!?\n]*?(kode|coding|vscode|vs code)/i, /(lagu|song)[^.!?\n]*?(vscode|vs code)/i
+description: "Lyrics Music Code (lirik lagu → kode di VS Code, video kinetik 3D)"
 ---
+
+# Lyrics Music Code (lirik lagu → kode di VS Code, video kinetik 3D)
+
 # Lyrics Music Code — studio video "lirik lagu ditulis sebagai kode di VS Code"
 
 Hasil akhir: video vertikal 1080×1920 (master 120 fps + versi TikTok HD 60 fps) berisi lirik lagu yang **diketik sebagai kode TypeScript asli** di jendela VS Code pada monitor OLED melengkung 3D, dengan kamera sinematik, ghost-text Copilot, popup IntelliSense, Live Replace, pil Error Lens, dan penutup "Terminal Dive". Setiap kata muncul TEPAT saat dinyanyikan. Dibuat dari paket MIT *VS Code Lyric Studio* (kit lengkap ada di workspace).
@@ -160,3 +159,54 @@ draw(0);
 </script></html>
 ```
 <!--lite:end-->
+
+## Berkas & Subfolder Pendukung (`reference/lyrics-music-code/`)
+- `AGENTS.md`
+- `fixtures/anti/clone-demo.js`
+- `fixtures/anti/flat-camera.js`
+- `fixtures/anti/paraphrase.js`
+- `fixtures/demo/choreography.demo.js`
+- `fixtures/demo/expected-lint.json`
+- `fixtures/demo/official_lyrics.txt`
+- `fixtures/demo/word_timings.json`
+- `fixtures/examples/ballad-24s/choreography.js`
+- `fixtures/examples/ballad-24s/official_lyrics.txt`
+- `fixtures/examples/ballad-24s/word_timings.json`
+- `fixtures/examples/dark-30s/choreography.js`
+- `fixtures/examples/dark-30s/official_lyrics.txt`
+- `fixtures/examples/dark-30s/word_timings.json`
+- `fixtures/examples/warm-34s/choreography.js`
+- `fixtures/examples/warm-34s/official_lyrics.txt`
+- `fixtures/examples/warm-34s/word_timings.json`
+- `fixtures/README.md`
+- `lite/lyric-code-lite.html`
+- `package.json`
+- `prompts/free-tier.md`
+- `references/anti-slop-doctrine.md`
+- `references/architecture-and-shaders.md`
+- `references/camera-choreography.md`
+- `references/production-lessons.md`
+- `references/tiktok-hd-delivery.md`
+- `requirements.txt`
+- `scripts/audio_envelopes.py`
+- `scripts/bench.mjs`
+- `scripts/demo.mjs`
+- `scripts/doctor.mjs`
+- `scripts/engine-map.mjs`
+- `scripts/extract_audio_beats.mjs`
+- `scripts/fetch_lyrics.mjs`
+- `scripts/lint_choreography.mjs`
+- `scripts/qa.mjs`
+- `scripts/render_120fps.mjs`
+- `scripts/scaffold.mjs`
+- `scripts/tiktok_prep.mjs`
+- `scripts/transcribe_lyrics.py`
+- `scripts/validate-schema.mjs`
+- `spec/choreography.schema.json`
+- `SPEC.md`
+- `templates/assets/CascadiaCode.ttf`
+- `templates/choreography.template.js`
+- `templates/engine.js`
+- `templates/index.html`
+- `templates/server.mjs`
+

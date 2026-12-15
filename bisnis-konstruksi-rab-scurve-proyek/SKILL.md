@@ -1,11 +1,9 @@
 ---
 name: bisnis-konstruksi-rab-scurve-proyek
-title: Bisnis Konstruksi: Penyusunan RAB, AHSP, Kurva-S & Kontrol Proyek
-category: business
-weight: 3
-summary: Playbook manajemen proyek konstruksi & kontraktor: struktur BoQ/RAB berbasis AHSP, perhitungan koefisien upah/bahan, Kurva-S & Earned Value (CPI/SPI), termin, dan retensi.
-triggers: rab konstruksi, kurva s, ahsp, kontraktor proyek, earned value, retensi proyek, bill of quantities, manajemen proyek konstruksi
+description: "Bisnis Konstruksi: Penyusunan RAB, AHSP, Kurva-S & Kontrol Proyek"
 ---
+
+# Bisnis Konstruksi: Penyusunan RAB, AHSP, Kurva-S & Kontrol Proyek
 
 # Bisnis Konstruksi: Penyusunan RAB, AHSP, Kurva-S & Kontrol Proyek
 

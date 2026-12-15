@@ -1,11 +1,9 @@
 ---
 name: compiler-parser-ast-engineering
-title: Compilers, Parsers, DSLs & AST Engineering
-category: code
-weight: 3
-summary: Membangun lexer, recursive-descent/Pratt parser, AST bersih, type checker, error recovery dengan diagnostic spans, dan transpiler/DSL.
-triggers: buat compiler, parser ast, pratt parser, recursive descent, buat dsl, lexer tokenizer, transpiler, interpreter
+description: "Compilers, Parsers, DSLs & AST Engineering"
 ---
+
+# Compilers, Parsers, DSLs & AST Engineering
 
 # Compilers, Parsers, DSLs & AST Engineering
 

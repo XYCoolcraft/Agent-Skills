@@ -1,11 +1,10 @@
 ---
 name: frontend-i18n-rtl-intl-api
-title: Internationalization (i18n), RTL Layout & ECMAScript Intl API
-category: code
-weight: 3
-summary: Engineering i18n frontend produksi: ICU MessageFormat plural/gender, ECMAScript Intl formatting, CSS Logical Properties untuk RTL, dan lazy locale loading.
-triggers: frontend i18n, rtl layout, intl api, icu messageformat, next-intl, react-i18next, logical properties rtl, Intl.NumberFormat
+description: "Internationalization (i18n), RTL Layout & ECMAScript Intl API"
 ---
+
+# Internationalization (i18n), RTL Layout & ECMAScript Intl API
+
 # Internationalization (i18n), RTL Layout & ECMAScript Intl API
 
 Bangun aplikasi multibahasa yang siap berekspansi ke pasar global (termasuk bahasa Arab/Ibrani RTL, bahasa dengan aturan jamak kompleks, dan format mata uang/tanggal lokal) tanpa merusak layout atau membengkakkan ukuran bundle.

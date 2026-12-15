@@ -1,11 +1,10 @@
 ---
 name: youtube-script-retention
-title: Penulisan Skrip YouTube Retensi Tinggi & Packaging
-category: writing
-weight: 2
-summary: Packaging judul+thumbnail, hook 30 detik, open loops, pacing visual/B-roll, struktur cerita, CTA natural.
-triggers: skrip youtube, script youtube, naskah youtube, konten youtube, youtube retention, ide video youtube, judul youtube, thumbnail youtube, storyboard youtube
+description: "Penulisan Skrip YouTube Retensi Tinggi & Packaging"
 ---
+
+# Penulisan Skrip YouTube Retensi Tinggi & Packaging
+
 # Penulisan Skrip YouTube Retensi Tinggi (Long-Form & Shorts)
 
 Tulis naskah YouTube yang menjaga penonton bertahan hingga akhir—menyatukan *packaging* (Judul + Thumbnail) dengan janji pembuka dan ritme visual yang hidup.

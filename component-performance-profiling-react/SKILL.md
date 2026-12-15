@@ -1,11 +1,10 @@
 ---
 name: component-performance-profiling-react
-title: Component Render Profiling, React Compiler & Memoization Audit
-category: code
-weight: 3
-summary: Audit & optimasi performa render komponen React 18/19: React Profiler flamegraph, React Compiler auto-memoization, state colocation, useTransition, dan anti-re-render.
-triggers: react profiler, react compiler, react memoization, wasted render, unnecessary re-render, useTransition performance, state colocation, react-scan
+description: "Component Render Profiling, React Compiler & Memoization Audit"
 ---
+
+# Component Render Profiling, React Compiler & Memoization Audit
+
 # Component Render Profiling, React Compiler & Memoization Audit
 
 Diagnosa dan hilangkan bottleneck render komponen React berdasarkan data nyata dari **React DevTools Profiler** dan **Chrome Performance Trace** — bukan menabur `useMemo`/`useCallback` secara membabi-buta di seluruh kode.

@@ -1,11 +1,10 @@
 ---
 name: python-fastapi-backend
-title: Backend Python FastAPI Produksi
-category: code
-weight: 3
-summary: FastAPI async, Pydantic v2, SQLAlchemy 2.0, Dependency Injection, JWT/OAuth2, Alembic, Pytest.
-triggers: fastapi, pydantic, uvicorn, sqlalchemy, alembic, python api, backend python, starlette, django rest, flask api
+description: "Backend Python FastAPI Produksi"
 ---
+
+# Backend Python FastAPI Produksi
+
 # Pengembangan Backend Python Produksi dengan FastAPI
 
 Bangun layanan API Python yang cepat, tervalidasi ketat oleh tipe, bersih secara arsitektur, dan siap produksi.

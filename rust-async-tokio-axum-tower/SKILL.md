@@ -1,11 +1,9 @@
 ---
 name: rust-async-tokio-axum-tower
-title: Rust Async Production Backends (Tokio, Axum & Tower)
-category: code
-weight: 3
-summary: Membangun backend Rust berkinerja ekstrem dengan Tokio, Axum, dan Tower: menghindari blocking executor, middleware layer, SQLx pooling, graceful shutdown, dan error handling.
-triggers: tokio, axum, tower middleware, rust async, spawn_blocking, sqlx rust, rust backend, axum router
+description: "Rust Async Production Backends (Tokio, Axum & Tower)"
 ---
+
+# Rust Async Production Backends (Tokio, Axum & Tower)
 
 # Rust Async Production Backends (Tokio, Axum & Tower)
 

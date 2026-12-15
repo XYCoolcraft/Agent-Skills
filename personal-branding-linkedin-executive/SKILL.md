@@ -1,11 +1,9 @@
 ---
 name: personal-branding-linkedin-executive
-title: Executive Personal Branding, Thought Leadership & LinkedIn Growth
-category: business
-weight: 3
-summary: Playbook membangun otoritas eksekutif & founder di LinkedIn untuk inbound B2B leads, rekrutmen talenta, dan kredibilitas industri: optimasi profil, pilar konten, struktur post, dan social selling.
-triggers: personal branding linkedin, linkedin executive, thought leadership, konten linkedin, social selling b2b, optimasi profil linkedin
+description: "Executive Personal Branding, Thought Leadership & LinkedIn Growth"
 ---
+
+# Executive Personal Branding, Thought Leadership & LinkedIn Growth
 
 # Executive Personal Branding, Thought Leadership & LinkedIn Growth
 

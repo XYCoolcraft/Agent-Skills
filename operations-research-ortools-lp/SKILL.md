@@ -1,11 +1,9 @@
 ---
 name: operations-research-ortools-lp
-title: Operations Research, Linear Programming & Google OR-Tools
-category: code
-weight: 3
-summary: Optimasi matematis industri dengan OR-Tools (CP-SAT, HiGHS/GLOP, Routing): formulasi LP/MILP, penjadwalan shift, Vehicle Routing Problem (VRPTW), dan analisis sensitivitas.
-triggers: operations research, linear programming, or-tools, cp-sat, milp, vehicle routing, vrp, shift scheduling, optimasi jadwal
+description: "Operations Research, Linear Programming & Google OR-Tools"
 ---
+
+# Operations Research, Linear Programming & Google OR-Tools
 
 # Operations Research, Linear Programming & Google OR-Tools
 

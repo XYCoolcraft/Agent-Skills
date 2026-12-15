@@ -1,11 +1,10 @@
 ---
 name: research-report
-title: Riset & laporan berbasis sumber
-category: writing
-weight: 3
-summary: Pertanyaan riset, pencarian berlapis, penilaian sumber, sintesis, kutipan, keterbatasan.
-triggers: riset, research, laporan riset, tinjauan pustaka, literature review, bandingkan, perbandingan produk, analisis pasar, market research, kompetitor, makalah, paper, karya tulis, skripsi, esai, essay, jurnal, referensi, sitasi, rangkuman sumber
+description: "Riset & laporan berbasis sumber"
 ---
+
+# Riset & laporan berbasis sumber
+
 # Metodologi Riset & Penyusunan Laporan Berbasis Sumber Terverifikasi
 
 Susun laporan riset, perbandingan pasar, atau tinjauan pustaka yang tajam, seimbang, terstruktur, dan 100% berakar pada bukti—tanpa mengarang fakta, angka, atau kutipan.

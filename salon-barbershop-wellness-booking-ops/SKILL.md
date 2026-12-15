@@ -1,11 +1,9 @@
 ---
 name: salon-barbershop-wellness-booking-ops
-title: Bisnis Salon, Barbershop & Wellness: Booking, Komisi Kapster & Retention
-category: business
-weight: 3
-summary: Playbook operasional salon, barbershop, spa, dan studio wellness: optimasi utilisasi kursi/terapis, skema komisi anti-bajak klien, upselling produk ritel, manajemen no-show, dan retensi rutin.
-triggers: bisnis salon, bisnis barbershop, bisnis spa wellness, komisi kapster, booking salon, utilisasi kursi, retensi pelanggan salon
+description: "Bisnis Salon, Barbershop & Wellness: Booking, Komisi Kapster & Retention"
 ---
+
+# Bisnis Salon, Barbershop & Wellness: Booking, Komisi Kapster & Retention
 
 # Bisnis Salon, Barbershop & Wellness: Booking, Komisi Kapster & Retention
 

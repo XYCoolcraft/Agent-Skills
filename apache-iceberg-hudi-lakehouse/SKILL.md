@@ -1,11 +1,9 @@
 ---
 name: apache-iceberg-hudi-lakehouse
-title: Apache Iceberg & Hudi Open Table Format Lakehouse
-category: data
-weight: 3
-summary: Arsitektur Data Lakehouse modern dengan Apache Iceberg/Hudi/Delta: hidden partitioning, snapshot time-travel, Copy-on-Write vs Merge-on-Read, compaction, dan catalog governance.
-triggers: apache iceberg, apache hudi, lakehouse, hidden partitioning, merge on read, copy on write, table compaction, iceberg catalog
+description: "Apache Iceberg & Hudi Open Table Format Lakehouse"
 ---
+
+# Apache Iceberg & Hudi Open Table Format Lakehouse
 
 # Apache Iceberg & Hudi Open Table Format Lakehouse
 

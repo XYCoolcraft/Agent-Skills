@@ -1,11 +1,10 @@
 ---
 name: websockets-sse-client-resilience
-title: WebSockets & Server-Sent Events (SSE) Client Resilience
-category: code
-weight: 3
-summary: Engineering klien real-time tangguh di browser: pemilihan SSE vs WebSocket, exponential backoff + jitter, heartbeat ping/pong, Last-Event-ID resume, dan tab sharing.
-triggers: sse client, EventSource, websocket reconnect, exponential backoff jitter, Last-Event-ID, server-sent events frontend, websocket heartbeat, fetch event source
+description: "WebSockets & Server-Sent Events (SSE) Client Resilience"
 ---
+
+# WebSockets & Server-Sent Events (SSE) Client Resilience
+
 # WebSockets & Server-Sent Events (SSE) Client Resilience
 
 Bangun koneksi real-time di frontend yang tetap bertahan melewati perpindahan Wi-Fi ke 4G, laptop sleep/wake, proxy timeout, dan restart server tanpa memicu *thundering herd* atau kehilangan pesan.

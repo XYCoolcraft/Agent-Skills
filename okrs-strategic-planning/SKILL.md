@@ -1,11 +1,9 @@
 ---
 name: okrs-strategic-planning
-title: OKRs, Strategic Alignment & Quarterly Execution
-category: business
-weight: 3
-summary: Perumusan OKR (Objectives & Key Results) yang tajam: memisahkan outcome dari output/aktivitas, leading vs lagging indicators, dan ritme eksekusi kuartalan.
-triggers: okr, okrs, key results, perencanaan kuartalan, strategic planning, roadmap kuartalan
+description: "OKRs, Strategic Alignment & Quarterly Execution"
 ---
+
+# OKRs, Strategic Alignment & Quarterly Execution
 
 # OKRs, Strategic Alignment & Quarterly Execution
 

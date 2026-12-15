@@ -1,11 +1,10 @@
 ---
 name: indexeddb-local-first-crdt-yjs
-title: IndexedDB, Local-First Sync & CRDT dengan Yjs
-category: code
-weight: 3
-summary: Arsitektur aplikasi local-first kolaboratif: IndexedDB/Dexie schema migration, Yjs CRDT shared types, y-indexeddb persistence, dan sync delta offline-online.
-triggers: local-first, yjs crdt, y-indexeddb, indexeddb dexie, crdt sync, y-websocket, offline sync crdt, Y.Doc
+description: "IndexedDB, Local-First Sync & CRDT dengan Yjs"
 ---
+
+# IndexedDB, Local-First Sync & CRDT dengan Yjs
+
 # IndexedDB, Local-First Sync & CRDT dengan Yjs
 
 Bangun aplikasi kolaboratif instan (editor dokumen, papan kanban, catatan offline-first) yang tetap 100% fungsional tanpa internet, lalu menyatukan suntingan paralel dari banyak perangkat secara deterministik tanpa konflik manual.

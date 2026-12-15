@@ -1,11 +1,10 @@
 ---
 name: micro-interactions-haptic-ux
-title: Micro-Interactions, Spring Physics & Haptic Feedback UX
-category: code
-weight: 3
-summary: Desain & implementasi micro-interactions responsif: kurva spring fisika, optimisme klik instan, Web Vibration / native Haptics, tactile audio cues, dan reduced motion.
-triggers: micro-interactions, micro interactions, haptic ux, spring physics ui, navigator.vibrate, tactile feedback, button press animation, ui feedback
+description: "Micro-Interactions, Spring Physics & Haptic Feedback UX"
 ---
+
+# Micro-Interactions, Spring Physics & Haptic Feedback UX
+
 # Micro-Interactions, Spring Physics & Haptic Feedback UX
 
 Rancang detail interaksi mikro (tombol submit, toggle switch, pull-to-refresh, swipe-to-archive, copy-to-clipboard, validasi input) yang memberikan umpan balik instan dalam < 100ms dan membuat produk terasa hidup, presisi, serta dapat dipercaya.

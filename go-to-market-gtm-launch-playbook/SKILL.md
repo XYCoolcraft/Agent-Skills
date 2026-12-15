@@ -1,11 +1,9 @@
 ---
 name: go-to-market-gtm-launch-playbook
-title: Go-To-Market (GTM) Strategy & Product Launch Playbook
-category: business
-weight: 3
-summary: Playbook peluncuran produk & ekspansi pasar (GTM): pemilihan motion (PLG/Sales-Led/Channel), klasifikasi tier launch T1-T3, timeline H-60 hingga H+30, enablement tim, dan KPI sukses.
-triggers: go to market, gtm strategy, product launch, strategi peluncuran produk, launch playbook, penetrasi pasar
+description: "Go-To-Market (GTM) Strategy & Product Launch Playbook"
 ---
+
+# Go-To-Market (GTM) Strategy & Product Launch Playbook
 
 # Go-To-Market (GTM) Strategy & Product Launch Playbook
 

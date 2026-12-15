@@ -1,11 +1,9 @@
 ---
 name: qualitative-research-coding
-title: Qualitative Research, Interview Coding & Thematic Analysis
-category: general
-weight: 3
-summary: Metodologi riset kualitatif rigor: panduan wawancara semi-terstruktur, Reflexive Thematic Analysis (Braun & Clarke), codebook berjenjang, dan kriteria trustworthiness.
-triggers: riset kualitatif, thematic analysis, coding wawancara, analisis tematik, qualitative research, codebook kualitatif
+description: "Qualitative Research, Interview Coding & Thematic Analysis"
 ---
+
+# Qualitative Research, Interview Coding & Thematic Analysis
 
 # Qualitative Research, Interview Coding & Thematic Analysis
 

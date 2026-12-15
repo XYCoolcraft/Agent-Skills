@@ -1,11 +1,10 @@
 ---
 name: webxr-ar-vr-immersive
-title: WebXR Device API untuk AR, VR & Spatial Web
-category: code
-weight: 3
-summary: Pengembangan pengalaman AR/VR imersif di browser via WebXR Device API: immersive-vr/ar sessions, hit-test, anchors, hand tracking, dan comfort UX.
-triggers: webxr, immersive-ar, immersive-vr, xr hit-test, xr session, spatial web, webxr hand tracking, navigator.xr
+description: "WebXR Device API untuk AR, VR & Spatial Web"
 ---
+
+# WebXR Device API untuk AR, VR & Spatial Web
+
 # WebXR Device API untuk AR, VR & Spatial Web
 
 Bangun pengalaman Virtual Reality (Quest, VisionOS, PCVR) dan Augmented Reality (ARCore/Android WebXR) di browser dengan frame rate stabil 72–90 FPS, interaksi nyaman tanpa *motion sickness*, dan fallback elegan untuk perangkat non-XR.

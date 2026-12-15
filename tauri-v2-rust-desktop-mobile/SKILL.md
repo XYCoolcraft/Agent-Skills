@@ -1,11 +1,10 @@
 ---
 name: tauri-v2-rust-desktop-mobile
-title: Tauri v2 Rust Desktop & Mobile App Engineering
-category: code
-weight: 3
-summary: Arsitektur aplikasi desktop/mobile super ringan dengan Tauri v2: Rust IPC commands, Channels streaming, Capabilities/ACL security, sidecars, dan auto-updater.
-triggers: tauri v2, tauri rust, tauri invoke, tauri capabilities, tauri command, tauri sidecar, tauri updater, src-tauri
+description: "Tauri v2 Rust Desktop & Mobile App Engineering"
 ---
+
+# Tauri v2 Rust Desktop & Mobile App Engineering
+
 # Tauri v2 Rust Desktop & Mobile App Engineering
 
 Bangun aplikasi desktop (Windows, macOS, Linux) dan mobile (iOS, Android) berukuran biner < 10 MB dan konsumsi RAM rendah dengan memadukan frontend web modern dan backend Rust yang aman di **Tauri v2**.

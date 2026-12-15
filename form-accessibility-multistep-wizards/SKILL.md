@@ -1,11 +1,10 @@
 ---
 name: form-accessibility-multistep-wizards
-title: Form Accessibility, ARIA Live Regions & Multi-Step Wizards
-category: code
-weight: 3
-summary: Arsitektur form multi-langkah aksesibel standar WCAG 2.2 AA: focus management antar-step, error summary live region, autocomplete tokens, dan persistensi draft.
-triggers: form accessibility, multi-step wizard, aria-live form, aria-describedby, error summary a11y, step indicator aria, wcag form, autocomplete attribute
+description: "Form Accessibility, ARIA Live Regions & Multi-Step Wizards"
 ---
+
+# Form Accessibility, ARIA Live Regions & Multi-Step Wizards
+
 # Form Accessibility, ARIA Live Regions & Multi-Step Wizards
 
 Bangun form panjang dan *multi-step wizard* (registrasi KYC, checkout, pengajuan kredit, survei kompleks) yang mudah diselesaikan oleh semua pengguna — termasuk pengguna keyboard murni, pembaca layar (NVDA/VoiceOver), dan pengguna mobile — tanpa kehilangan data di tengah jalan.

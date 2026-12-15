@@ -1,11 +1,10 @@
 ---
 name: monitoring-observability
-title: Observability, Logging Terstruktur, Metrik & Alerting
-category: code
-weight: 2
-summary: Structured JSON logs, correlation ID, RED/USE metrics, Prometheus/Grafana, OpenTelemetry, SLO & alerting.
-triggers: observability, structured logging, prometheus, grafana, opentelemetry, otel, sentry, alerting, slo, sli, error tracking, apm
+description: "Observability, Logging Terstruktur, Metrik & Alerting"
 ---
+
+# Observability, Logging Terstruktur, Metrik & Alerting
+
 # Observability: Logging, Metrik, Tracing & Alerting yang Bermakna
 
 Rancang sistem pemantauan yang memberi tahu Anda sebelum pengguna mengeluh dan mempercepat investigasi akar masalah dari hitungan jam menjadi hitungan menit.

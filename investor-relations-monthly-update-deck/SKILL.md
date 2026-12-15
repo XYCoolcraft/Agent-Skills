@@ -1,11 +1,9 @@
 ---
 name: investor-relations-monthly-update-deck
-title: Investor Relations, Monthly Update Memo & Board Deck Reporting
-category: business
-weight: 3
-summary: Playbook komunikasi investor profesional untuk startup & korporasi privat: format Monthly Investor Update 5 menit baca, transparansi kabar buruk, struktur Board Deck, dan daftar Ask konkret.
-triggers: investor update, investor relations, board deck, laporan ke investor, monthly update startup, komunikasi investor, burn rate runway
+description: "Investor Relations, Monthly Update Memo & Board Deck Reporting"
 ---
+
+# Investor Relations, Monthly Update Memo & Board Deck Reporting
 
 # Investor Relations, Monthly Update Memo & Board Deck Reporting
 

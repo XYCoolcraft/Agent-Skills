@@ -1,11 +1,9 @@
 ---
 name: rf-antenna-lorawan-iot
-title: RF Engineering, Link Budget, Antenna Design & LoRaWAN IoT
-category: general
-weight: 3
-summary: Rekayasa nirkabel jarak jauh & LoRaWAN: perhitungan Link Budget & Fresnel Zone, impedance matching 50 Ohm (VSWR/Smith Chart), tuning SF/BW/ADR LoRa, dan kepatuhan pita frekuensi AS923 Indonesia.
-triggers: lorawan, rf engineering, link budget, antenna design, vswr, fresnel zone, as923, lora spreading factor, smith chart
+description: "RF Engineering, Link Budget, Antenna Design & LoRaWAN IoT"
 ---
+
+# RF Engineering, Link Budget, Antenna Design & LoRaWAN IoT
 
 # RF Engineering, Link Budget, Antenna Design & LoRaWAN IoT
 

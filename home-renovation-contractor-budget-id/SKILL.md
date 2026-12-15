@@ -1,11 +1,9 @@
 ---
 name: home-renovation-contractor-budget-id
-title: Perencanaan Renovasi Rumah, RAB & Pengawasan Kontraktor Indonesia
-category: general
-weight: 3
-summary: Panduan praktis renovasi rumah di Indonesia: menyusun RAB & spesifikasi material anti-pembengkakan, memilih skema borongan vs harian, kontrak SPK, dan QC termin.
-triggers: renovasi rumah, rab renovasi, kontraktor rumah, borongan bangunan, biaya bangun rumah, pengawasan tukang
+description: "Perencanaan Renovasi Rumah, RAB & Pengawasan Kontraktor Indonesia"
 ---
+
+# Perencanaan Renovasi Rumah, RAB & Pengawasan Kontraktor Indonesia
 
 # Perencanaan Renovasi Rumah, RAB & Pengawasan Kontraktor Indonesia
 

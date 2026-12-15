@@ -1,11 +1,10 @@
 ---
 name: electron-desktop-app
-title: Aplikasi Desktop Electron & Tauri
-category: code
-weight: 3
-summary: Isolasi proses Main/Renderer, preload contextBridge, IPC aman, native dialog/tray, packaging & auto-update.
-triggers: electron, electronjs, tauri, aplikasi desktop, desktop app, exe app, contextbridge, ipcmain, preload electron, electron-builder
+description: "Aplikasi Desktop Electron & Tauri"
 ---
+
+# Aplikasi Desktop Electron & Tauri
+
 # Pengembangan Aplikasi Desktop Aman (Electron / Tauri)
 
 Bangun aplikasi desktop lintas-platform (Windows, macOS, Linux) yang ringan, responsif, terasa native, dan mematuhi standar keamanan isolasi proses.

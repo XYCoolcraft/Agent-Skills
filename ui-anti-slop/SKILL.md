@@ -1,12 +1,10 @@
 ---
 name: ui-anti-slop
-title: Desain UI profesional (anti "AI slop")
-category: design
-weight: 4
-always_with: web
-summary: Sistem keputusan desain: gaya, palet, tipografi, spacing, interaksi, dan daftar periksa sebelum menyerahkan UI.
-triggers: landing page, website, web app, webapp, situs web, halaman web, antarmuka, ui, ux, frontend, front-end, dashboard, aplikasi web, portfolio, portofolio, company profile, html css, desain web, tampilan, redesign, /(buat|bikin|buatkan)[^.!?\n]*?(web|halaman|aplikasi|app)/i
+description: "Desain UI profesional (anti AI slop)"
 ---
+
+# Desain UI profesional (anti "AI slop")
+
 # Desain UI yang tidak terlihat "AI slop"
 Prinsip: **keputusan desain dibuat dari konteks produk, bukan dari kebiasaan model.** Sebelum menulis kode, tulis 5 baris keputusan (jenis produk → gaya → palet → tipografi → pola layout). Terinspirasi sistem "UI/UX Pro Max" (uupm.cc: aturan gaya, palet, tipografi, UX per jenis produk + daftar periksa pra-penyerahan).
 

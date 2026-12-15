@@ -1,11 +1,9 @@
 ---
 name: privacy-gdpr-uu-pdp-indonesia
-title: Data Privacy Engineering (GDPR & UU PDP No. 27/2022 Indonesia)
-category: security
-weight: 4
-summary: Implementasi teknis privasi data sesuai UU PDP No. 27/2022 Indonesia dan GDPR: klasifikasi data spesifik, consent ledger, DSAR/Right to Erasure, crypto-shredding, dan breach 3x24 jam.
-triggers: uu pdp, gdpr, data privacy, right to erasure, dsar, crypto shredding, consent management, pii encryption, perlindungan data pribadi
+description: "Data Privacy Engineering (GDPR & UU PDP No. 27/2022 Indonesia)"
 ---
+
+# Data Privacy Engineering (GDPR & UU PDP No. 27/2022 Indonesia)
 
 # Data Privacy Engineering (GDPR & UU PDP No. 27/2022 Indonesia)
 

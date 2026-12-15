@@ -1,11 +1,9 @@
 ---
 name: elixir-phoenix-liveview-otp
-title: Elixir, OTP Fault-Tolerance & Phoenix LiveView
-category: code
-weight: 3
-summary: Membangun sistem real-time jutaan koneksi dan tahan gagal di BEAM: OTP Supervision Trees, GenServer, ETS, Ecto, dan Phoenix LiveView.
-triggers: elixir, phoenix liveview, genserver, otp supervision, beam vm, ecto elixir
+description: "Elixir, OTP Fault-Tolerance & Phoenix LiveView"
 ---
+
+# Elixir, OTP Fault-Tolerance & Phoenix LiveView
 
 # Elixir, OTP Fault-Tolerance & Phoenix LiveView
 

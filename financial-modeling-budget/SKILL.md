@@ -1,11 +1,10 @@
 ---
 name: financial-modeling-budget
-title: Pemodelan Keuangan, Cashflow, BEP & Anggaran
-category: office
-weight: 2
-summary: Proyeksi P&L, arus kas (cashflow), Break-Even Point, analisis sensitivitas, anggaran pribadi/bisnis, rasio sehat.
-triggers: model keuangan, proyeksi keuangan, break even, bep, laba rugi, p&l, analisis keuangan, perencanaan keuangan, dana darurat, cicilan, bunga majemuk, roi, npv, irr
+description: "Pemodelan Keuangan, Cashflow, BEP & Anggaran"
 ---
+
+# Pemodelan Keuangan, Cashflow, BEP & Anggaran
+
 # Pemodelan Keuangan, Arus Kas (Cashflow) & Perencanaan Anggaran
 
 Susun analisis dan proyeksi keuangan yang transparan, konsisten secara akuntansi, serta memisahkan dengan jelas antara **laba di kertas** dan **uang tunai di rekening**.

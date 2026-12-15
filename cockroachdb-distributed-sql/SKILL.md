@@ -1,11 +1,9 @@
 ---
 name: cockroachdb-distributed-sql
-title: CockroachDB Distributed SQL & Multi-Region Architecture
-category: data
-weight: 3
-summary: Arsitektur CockroachDB produksi: PostgreSQL wire compatibility, Raft consensus, menghindari hot ranges, SERIALIZABLE retry loop, dan geo-partitioning (REGIONAL BY ROW).
-triggers: cockroachdb, crdb, distributed sql, regional by row, cockroach multi region, serializable retry, hot range
+description: "CockroachDB Distributed SQL & Multi-Region Architecture"
 ---
+
+# CockroachDB Distributed SQL & Multi-Region Architecture
 
 # CockroachDB Distributed SQL & Multi-Region Architecture
 

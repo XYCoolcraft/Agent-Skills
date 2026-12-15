@@ -1,11 +1,9 @@
 ---
 name: chaos-engineering-litmus-gremlin
-title: Chaos Engineering & Resilience Testing (LitmusChaos & Gremlin)
-category: ops
-weight: 3
-summary: Eksperimen chaos terukur dengan LitmusChaos, Chaos Mesh, dan Gremlin: steady-state hypothesis, blast radius control, fault injection, dan GameDays.
-triggers: chaos engineering, litmuschaos, gremlin, chaos mesh, fault injection, gameday, steady state hypothesis, blast radius
+description: "Chaos Engineering & Resilience Testing (LitmusChaos & Gremlin)"
 ---
+
+# Chaos Engineering & Resilience Testing (LitmusChaos & Gremlin)
 
 # Chaos Engineering & Resilience Testing (LitmusChaos & Gremlin)
 

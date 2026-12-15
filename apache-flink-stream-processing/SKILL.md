@@ -1,11 +1,9 @@
 ---
 name: apache-flink-stream-processing
-title: Apache Flink Real-Time Stream Processing & Stateful Analytics
-category: data
-weight: 3
-summary: Pemrosesan aliran data berlatensi milidetik & tepat-sekali dengan Apache Flink: Event Time & Watermarks, stateful windowing, RocksDB checkpoints, CEP, dan penanganan backpressure.
-triggers: apache flink, stream processing, watermark flink, stateful streaming, flink sql, rocksdb state, exactly once streaming, cep flink
+description: "Apache Flink Real-Time Stream Processing & Stateful Analytics"
 ---
+
+# Apache Flink Real-Time Stream Processing & Stateful Analytics
 
 # Apache Flink Real-Time Stream Processing & Stateful Analytics
 

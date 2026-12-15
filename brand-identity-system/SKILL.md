@@ -1,11 +1,10 @@
 ---
 name: brand-identity-system
-title: Sistem Identitas Merek & Brand Guidelines
-category: design
-weight: 2
-summary: Positioning, kepribadian merek, tone of voice, sistem warna & tipografi, aturan logo, aplikasi media.
-triggers: brand identity, identitas merek, brand guideline, brand guidelines, branding, tone of voice, positioning merek, pedoman merek, visual identity
+description: "Sistem Identitas Merek & Brand Guidelines"
 ---
+
+# Sistem Identitas Merek & Brand Guidelines
+
 # Perancangan Sistem Identitas Merek (Brand Guidelines)
 
 Bangun pedoman merek yang kohesif dan praktis agar tim desain, penulis konten, dan developer menghasilkan tampilan serta suara yang seragam di semua kanal.

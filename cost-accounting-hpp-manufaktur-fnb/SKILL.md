@@ -1,11 +1,9 @@
 ---
 name: cost-accounting-hpp-manufaktur-fnb
-title: Cost Accounting, Perhitungan HPP Manufaktur & F&B
-category: business
-weight: 3
-summary: Panduan akuntansi biaya dan perhitungan HPP akurat untuk pabrik, UMKM manufaktur, dan F&B: Bill of Materials, yield/waste, overhead allocation, ABC, dan analisis varians.
-triggers: cost accounting, hitung hpp, harga pokok produksi, bill of materials, food cost, biaya overhead, break even point, variance analysis
+description: "Cost Accounting, Perhitungan HPP Manufaktur & F&B"
 ---
+
+# Cost Accounting, Perhitungan HPP Manufaktur & F&B
 
 # Cost Accounting, Perhitungan HPP Manufaktur & F&B
 

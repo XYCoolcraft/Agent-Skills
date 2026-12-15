@@ -1,11 +1,10 @@
 ---
 name: qt-qml-cross-platform-desktop
-title: Qt 6 & QML Cross-Platform Native Desktop Engineering
-category: code
-weight: 3
-summary: Arsitektur aplikasi desktop native Qt 6 & QML: pemisahan C++/QML via QML_ELEMENT, QAbstractListModel performa tinggi, CMake qt_add_qml_module, dan threading.
-triggers: qt qml, qt6, QML_ELEMENT, QAbstractListModel, qt_add_qml_module, qt quick, q_property, pyside6 qml
+description: "Qt 6 & QML Cross-Platform Native Desktop Engineering"
 ---
+
+# Qt 6 & QML Cross-Platform Native Desktop Engineering
+
 # Qt 6 & QML Cross-Platform Native Desktop Engineering
 
 Bangun aplikasi desktop native lintas platform (Windows, macOS, Linux, embedded) berperforma tinggi menggunakan **Qt 6**, **Qt Quick (QML)** berakselerasi GPU (RHI: Direct3D/Metal/Vulkan), dan backend C++20/PySide6 yang bersih.

@@ -1,11 +1,9 @@
 ---
 name: thesis-defense-sidang-prep
-title: Persiapan Sidang Skripsi/Tesis/Disertasi & Strategi Pertahanan Argumen
-category: general
-weight: 3
-summary: Persiapan sidang akhir akademik (skripsi/tesis/disertasi): struktur dek presentasi 10–15 menit, pemetaan titik rawan metodologi, bank pertanyaan penguji, dan teknik menjawab.
-triggers: sidang skripsi, sidang tesis, defense disertasi, persiapan sidang, pertanyaan penguji sidang, presentasi skripsi
+description: "Persiapan Sidang Skripsi/Tesis/Disertasi & Strategi Pertahanan Argumen"
 ---
+
+# Persiapan Sidang Skripsi/Tesis/Disertasi & Strategi Pertahanan Argumen
 
 # Persiapan Sidang Skripsi/Tesis/Disertasi & Strategi Pertahanan Argumen
 

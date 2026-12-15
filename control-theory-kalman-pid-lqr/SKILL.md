@@ -1,11 +1,9 @@
 ---
 name: control-theory-kalman-pid-lqr
-title: Control Theory, State-Space, LQR/MPC & Kalman Filters (EKF/UKF)
-category: code
-weight: 3
-summary: Rekayasa sistem kendali & estimasi state matematis: PID anti-windup & derivative filter, state-space controllability/observability, LQR/MPC, dan sensor fusion Kalman/EKF/UKF.
-triggers: control theory, kalman filter, ekf, ukf, lqr, mpc control, pid anti windup, state space, bode plot
+description: "Control Theory, State-Space, LQR/MPC & Kalman Filters (EKF/UKF)"
 ---
+
+# Control Theory, State-Space, LQR/MPC & Kalman Filters (EKF/UKF)
 
 # Control Theory, State-Space, LQR/MPC & Kalman Filters (EKF/UKF)
 

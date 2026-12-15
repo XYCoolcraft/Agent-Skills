@@ -1,11 +1,9 @@
 ---
 name: pixel-art-sprite-animation
-title: Pixel Art Craft & Game Sprite Animation
-category: design
-weight: 3
-summary: Seni pixel art dan animasi sprite game produksi: kanvas & resolusi konsisten, anti-jaggies/banding, hue shifting palet, dan siklus animasi karakter (Aseprite).
-triggers: pixel art, sprite animation, aseprite, spritesheet, game pixel, animasi karakter 2d
+description: "Pixel Art Craft & Game Sprite Animation"
 ---
+
+# Pixel Art Craft & Game Sprite Animation
 
 # Pixel Art Craft & Game Sprite Animation
 

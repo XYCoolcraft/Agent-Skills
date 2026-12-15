@@ -1,11 +1,10 @@
 ---
 name: service-workers-background-sync
-title: Service Workers, Workbox & Background Sync API
-category: code
-weight: 3
-summary: Engineering Service Worker produksi: lifecycle update aman, caching strategies Workbox, Background Sync antrean mutasi offline, dan cache busting.
-triggers: service worker, workbox, background sync, SyncManager, CacheFirst, StaleWhileRevalidate, skipWaiting, sw.js
+description: "Service Workers, Workbox & Background Sync API"
 ---
+
+# Service Workers, Workbox & Background Sync API
+
 # Service Workers, Workbox & Background Sync API
 
 Rancang Service Worker yang tangguh untuk keandalan jaringan buruk/offline tanpa menjebak pengguna di versi aplikasi lama atau memenuhi kuota penyimpanan perangkat.

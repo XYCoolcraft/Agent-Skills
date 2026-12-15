@@ -1,11 +1,10 @@
 ---
 name: css-scroll-driven-animations
-title: CSS Scroll-Driven Animations & View Transitions API
-category: code
-weight: 3
-summary: Animasi berbasis scroll native di compositor thread (scroll(), view(), animation-timeline) dan transisi halaman mulus via View Transitions API.
-triggers: scroll-driven animations, animation-timeline, view-timeline, scroll-timeline, view transitions api, startViewTransition, view-transition-name, animation-range
+description: "CSS Scroll-Driven Animations & View Transitions API"
 ---
+
+# CSS Scroll-Driven Animations & View Transitions API
+
 # CSS Scroll-Driven Animations & View Transitions API
 
 Pindahkan animasi *scroll-linked* dan transisi antar-state DOM ke compositor thread browser menggunakan standar CSS modern tanpa listener `scroll` JavaScript yang membebani main thread.

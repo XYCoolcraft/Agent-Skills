@@ -1,12 +1,10 @@
 ---
 name: motion-web
-title: Motion web & video animasi dari kode (gaya Prompt Motion)
-category: design
-weight: 4
-summary: Membuat animasi/video motion dari HTML+SVG+JS: skenario, timeline deterministik, tipografi kinetik, UI produk, chart, partikel.
-triggers: motion web, motion graphic, motion graphics, prompt motion, animasi motion, video animasi, animasi promo, kinetic typography, tipografi kinetik, product ui animation, animasi produk, animated chart, chart animasi, animasi diagram, intro animasi, animasi logo, explainer, animasi penjelasan, reel, show reel, animasi partikel, particle animation, /(buat|bikin)[^.!?
-]*?(animasi|motion)/i
+description: "Motion web & video animasi dari kode (gaya Prompt Motion)"
 ---
+
+# Motion web & video animasi dari kode (gaya Prompt Motion)
+
 # Motion Web & Animasi Video dari Kode (HTML + SVG + Canvas + JS)
 
 Bangun animasi motion graphic kelas studio langsung di browser—sinkron, deterministik, tajam di semua resolusi, dan bisa direkam atau diekspor jadi video.

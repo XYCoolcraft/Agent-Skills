@@ -1,11 +1,10 @@
 ---
 name: drag-and-drop-dndkit-pragmatic
-title: Accessible Drag-and-Drop: dnd-kit & Pragmatic Drag and Drop
-category: code
-weight: 3
-summary: Implementasi drag-and-drop kanban, tree, dan file reorder yang mulus & aksesibel: dnd-kit sensors/DragOverlay, Pragmatic DnD, keyboard reordering, dan fractional indexing.
-triggers: dnd-kit, pragmatic drag and drop, drag and drop kanban, SortableContext, DragOverlay, PointerSensor, KeyboardSensor, fractional indexing
+description: "Accessible Drag-and-Drop: dnd-kit & Pragmatic Drag and Drop"
 ---
+
+# Accessible Drag-and-Drop: dnd-kit & Pragmatic Drag and Drop
+
 # Accessible Drag-and-Drop: dnd-kit & Pragmatic Drag and Drop
 
 Implementasikan interaksi drag-and-drop (papan Kanban multi-kolom, reorder daftar/tree bersarang, jadwal kalender) yang responsif di mouse, touch mobile, dan **100% dapat dioperasikan dengan keyboard + screen reader**.

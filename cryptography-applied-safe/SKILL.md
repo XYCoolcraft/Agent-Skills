@@ -1,11 +1,9 @@
 ---
 name: cryptography-applied-safe
-title: Applied Cryptography & Secrets Engineering
-category: security
-weight: 3
-summary: Implementasi kriptografi terapan yang aman: AEAD encryption, password hashing Argon2id, digital signatures, JWT/PASETO, dan manajemen kunci.
-triggers: kriptografi, cryptography, aes-gcm, argon2, enkripsi, hmac, envelope encryption, key rotation, ed25519
+description: "Applied Cryptography & Secrets Engineering"
 ---
+
+# Applied Cryptography & Secrets Engineering
 
 # Applied Cryptography & Secrets Engineering
 

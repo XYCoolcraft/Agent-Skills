@@ -1,11 +1,9 @@
 ---
 name: cdc-pipelines-debezium-kafka
-title: Debezium Change Data Capture (CDC) & Outbox Pipelines
-category: data
-weight: 3
-summary: Streaming perubahan database real-time dengan Debezium + Kafka Connect: logical replication slot, Outbox Event Router, schema evolution (Avro/Schema Registry), dan WAL bloat prevention.
-triggers: debezium, cdc pipeline, change data capture, kafka connect, logical replication slot, outbox pattern, wal bloat
+description: "Debezium Change Data Capture (CDC) & Outbox Pipelines"
 ---
+
+# Debezium Change Data Capture (CDC) & Outbox Pipelines
 
 # Debezium Change Data Capture (CDC) & Outbox Pipelines
 

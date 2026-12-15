@@ -1,11 +1,10 @@
 ---
 name: seo-technical-audit
-title: Audit & Optimasi SEO Teknis + Konten
-category: writing
-weight: 2
-summary: Crawlability, robots.txt, sitemap, canonical, JSON-LD schema, OpenGraph, struktur heading, internal link.
-triggers: seo, audit seo, optimasi seo, meta tag, sitemap, robots.txt, canonical, json-ld, schema markup, google search console, peringkat google, kata kunci seo
+description: "Audit & Optimasi SEO Teknis + Konten"
 ---
+
+# Audit & Optimasi SEO Teknis + Konten
+
 # Audit & Implementasi SEO Teknis dan On-Page Modern
 
 Tingkatkan visibilitas organik situs di mesin pencari melalui fondasi teknis bersih, struktur konten bernilai tinggi, dan data terstruktur yang akurat.

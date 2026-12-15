@@ -1,11 +1,9 @@
 ---
 name: aws-s3-cloudfront-waf
-title: AWS S3 Security, CloudFront CDN & AWS WAF
-category: ops
-weight: 3
-summary: Pengamanan dan akselerasi aset/API dengan AWS S3 (OAC, lifecycle, encryption), CloudFront (cache policy, signed URL, Functions), dan AWS WAFv2.
-triggers: aws s3, cloudfront, aws waf, origin access control, oac, s3 bucket policy, signed url cloudfront, wafv2
+description: "AWS S3 Security, CloudFront CDN & AWS WAF"
 ---
+
+# AWS S3 Security, CloudFront CDN & AWS WAF
 
 # AWS S3 Security, CloudFront CDN & AWS WAF
 

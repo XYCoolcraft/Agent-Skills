@@ -1,11 +1,9 @@
 ---
 name: curriculum-instructional-design
-title: Curriculum & Instructional Design (Backward Design / UbD)
-category: writing
-weight: 3
-summary: Merancang kurikulum kursus, bootcamp, dan pelatihan yang efektif: Backward Design, capaian pembelajaran Bloom, asesmen autentik, dan proyek hands-on.
-triggers: desain kurikulum, silabus kursus, instructional design, backward design, modul pelatihan, rpp bootcamp
+description: "Curriculum & Instructional Design (Backward Design / UbD)"
 ---
+
+# Curriculum & Instructional Design (Backward Design / UbD)
 
 # Curriculum & Instructional Design (Backward Design / UbD)
 

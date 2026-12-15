@@ -1,11 +1,9 @@
 ---
 name: video-editing-pacing-sound
-title: Video Editing Pacing, Rhythm & Sound Design Integration
-category: media
-weight: 3
-summary: Teknik penyuntingan video tingkat lanjut: Walter Murch Rule of Six, ritme pemotongan, J-cut/L-cut, arsitektur layer audio, dan alur offline-ke-online edit.
-triggers: video editing, pacing video, potong video, j-cut l-cut, timeline editing, sound design video
+description: "Video Editing Pacing, Rhythm & Sound Design Integration"
 ---
+
+# Video Editing Pacing, Rhythm & Sound Design Integration
 
 # Video Editing Pacing, Rhythm & Sound Design Integration
 

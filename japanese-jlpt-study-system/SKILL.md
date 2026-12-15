@@ -1,11 +1,9 @@
 ---
 name: japanese-jlpt-study-system
-title: Japanese JLPT N5–N1 Structured Study & Kanji Immersion System
-category: general
-weight: 3
-summary: Sistem belajar bahasa Jepang terstruktur menuju JLPT N5–N1: penguasaan Kanji berbasis radikal & kosakata (SRS), pola bunpou, pitch accent, dan imersi terukur.
-triggers: belajar bahasa jepang, jlpt n5 n4 n3 n2 n1, belajar kanji, bunpou jepang, persiapan jlpt, bahasa jepang
+description: "Japanese JLPT N5–N1 Structured Study & Kanji Immersion System"
 ---
+
+# Japanese JLPT N5–N1 Structured Study & Kanji Immersion System
 
 # Japanese JLPT N5–N1 Structured Study & Kanji Immersion System
 

@@ -1,11 +1,9 @@
 ---
 name: load-testing-k6-locust-artillery
-title: Load Testing & Capacity Engineering (k6, Locust, Artillery)
-category: ops
-weight: 3
-summary: Pengujian beban dan kapasitas produksi dengan k6, Locust, dan Artillery: model arrival-rate, identifikasi bottleneck, menghindari coordinated omission, dan CI gates.
-triggers: load testing, k6, locust, artillery, stress test, soak test, spike test, coordinated omission, throughput rps
+description: "Load Testing & Capacity Engineering (k6, Locust, Artillery)"
 ---
+
+# Load Testing & Capacity Engineering (k6, Locust, Artillery)
 
 # Load Testing & Capacity Engineering (k6, Locust, Artillery)
 

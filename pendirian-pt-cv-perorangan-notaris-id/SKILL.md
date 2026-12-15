@@ -1,11 +1,9 @@
 ---
 name: pendirian-pt-cv-perorangan-notaris-id
-title: Pendirian PT, CV, PT Perorangan, Akta Notaris & AHU/OSS Indonesia
-category: business
-weight: 3
-summary: Panduan strategis memilih dan mendirikan badan usaha Indonesia: perbandingan PT Umum vs PT Perorangan vs CV, KBLI 2020, Akta Notaris, SK AHU, NPWP Badan, dan NIB OSS-RBA.
-triggers: pendirian pt, buat cv, pt perorangan, akta notaris, sk ahu, nib oss, kbli, badan usaha indonesia
+description: "Pendirian PT, CV, PT Perorangan, Akta Notaris & AHU/OSS Indonesia"
 ---
+
+# Pendirian PT, CV, PT Perorangan, Akta Notaris & AHU/OSS Indonesia
 
 # Pendirian PT, CV, PT Perorangan, Akta Notaris & AHU/OSS Indonesia
 

@@ -1,11 +1,9 @@
 ---
 name: nutrition-meal-prep-wellness
-title: Perencanaan Gizi Seimbang, Makronutrien & Meal Prep Mingguan
-category: general
-weight: 3
-summary: Perencanaan nutrisi harian berkelanjutan dan sistem meal prep dapur Indonesia: estimasi TDEE/makro, prinsip Isi Piringku, belanja hemat, dan keamanan simpan makanan.
-triggers: meal prep, gizi seimbang, hitung kalori tdee, menu diet sehat, perencanaan makan, protein harian
+description: "Perencanaan Gizi Seimbang, Makronutrien & Meal Prep Mingguan"
 ---
+
+# Perencanaan Gizi Seimbang, Makronutrien & Meal Prep Mingguan
 
 # Perencanaan Gizi Seimbang, Makronutrien & Meal Prep Mingguan
 

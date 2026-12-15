@@ -1,11 +1,9 @@
 ---
 name: cuda-triton-gpu-optimization
-title: CUDA & OpenAI Triton GPU Kernel Optimization
-category: code
-weight: 3
-summary: Pemrograman & optimasi kernel GPU performa tinggi: hierarki memori HBM/SRAM/Shared, coalescing, bank conflict, kernel fusion di Triton, Roofline analysis, dan profiling Nsight.
-triggers: cuda kernel, triton kernel, gpu optimization, kernel fusion, roofline model, nsight compute, shared memory, memory coalescing
+description: "CUDA & OpenAI Triton GPU Kernel Optimization"
 ---
+
+# CUDA & OpenAI Triton GPU Kernel Optimization
 
 # CUDA & OpenAI Triton GPU Kernel Optimization
 

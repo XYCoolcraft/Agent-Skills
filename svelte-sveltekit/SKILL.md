@@ -1,11 +1,10 @@
 ---
 name: svelte-sveltekit
-title: Svelte 5 Runes & SvelteKit Full-Stack
-category: code
-weight: 3
-summary: Runes ($state/$derived/$effect), load functions, form actions, progressive enhancement, SSR.
-triggers: svelte, svelte 5, sveltekit, svelte kit, runes svelte, form actions svelte
+description: "Svelte 5 Runes & SvelteKit Full-Stack"
 ---
+
+# Svelte 5 Runes & SvelteKit Full-Stack
+
 # Svelte 5 (Runes) & SvelteKit Full-Stack
 
 Bangun antarmuka super ringan dengan Svelte 5 Runes dan aplikasi full-stack progresif dengan SvelteKit.

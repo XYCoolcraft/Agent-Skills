@@ -1,11 +1,10 @@
 ---
 name: flutter-dart-app
-title: Aplikasi Cross-Platform Flutter & Dart
-category: code
-weight: 3
-summary: Arsitektur feature-first, Riverpod/Bloc, GoRouter, Material 3 adaptif, performa frame 60/120fps.
-triggers: flutter, dart, riverpod, flutter bloc, gorouter, pubspec, widget flutter, aplikasi flutter
+description: "Aplikasi Cross-Platform Flutter & Dart"
 ---
+
+# Aplikasi Cross-Platform Flutter & Dart
+
 # Pengembangan Aplikasi Mobile & Multi-Platform dengan Flutter
 
 Bangun aplikasi Flutter yang mulus 60/120fps, bersih secara arsitektur, aman terhadap null-safety, dan adaptif di Android maupun iOS.

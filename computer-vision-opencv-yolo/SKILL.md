@@ -1,11 +1,9 @@
 ---
 name: computer-vision-opencv-yolo
-title: Computer Vision & Real-Time Detection (OpenCV & YOLO)
-category: ai
-weight: 3
-summary: Pipeline Computer Vision produksi: preprocessing OpenCV, deteksi/segmentasi YOLO/RT-DETR, tracking, kalibrasi, dan akselerasi ONNX/TensorRT.
-triggers: opencv, yolo, object detection, computer vision, image segmentation, onnx runtime, tensorrt, ocr pipeline
+description: "Computer Vision & Real-Time Detection (OpenCV & YOLO)"
 ---
+
+# Computer Vision & Real-Time Detection (OpenCV & YOLO)
 
 # Computer Vision & Real-Time Detection (OpenCV & YOLO)
 

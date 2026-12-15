@@ -1,11 +1,9 @@
 ---
 name: audit-internal-pengendalian-coso
-title: Audit Internal, Pengendalian Internal COSO & Anti-Fraud
-category: business
-weight: 3
-summary: Metodologi audit internal berbasis risiko, kerangka COSO Internal Control, Segregation of Duties (SoD), deteksi fraud (Fraud Triangle), dan penyusunan temuan audit CCCE.
-triggers: audit internal, pengendalian internal, coso framework, anti fraud, segregation of duties, temuan audit, sop kontrol, kebocoran kas
+description: "Audit Internal, Pengendalian Internal COSO & Anti-Fraud"
 ---
+
+# Audit Internal, Pengendalian Internal COSO & Anti-Fraud
 
 # Audit Internal, Pengendalian Internal COSO & Anti-Fraud
 

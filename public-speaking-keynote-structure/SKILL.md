@@ -1,11 +1,9 @@
 ---
 name: public-speaking-keynote-structure
-title: Public Speaking, Executive Keynote Structure & Persuasive Delivery
-category: business
-weight: 3
-summary: Playbook merancang dan membawakan presentasi eksekutif & keynote berkesan: kerangka narasi SCQA/Sparkline, desain slide anti-penuh teks, teknik vokal & jeda, serta navigasi Q&A sulit.
-triggers: public speaking, keynote speech, struktur presentasi, pidato eksekutif, presentasi panggung, teknik qna, storytelling presentasi
+description: "Public Speaking, Executive Keynote Structure & Persuasive Delivery"
 ---
+
+# Public Speaking, Executive Keynote Structure & Persuasive Delivery
 
 # Public Speaking, Executive Keynote Structure & Persuasive Delivery
 

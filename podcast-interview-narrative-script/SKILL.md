@@ -1,11 +1,9 @@
 ---
 name: podcast-interview-narrative-script
-title: Podcast Interview Prep & Narrative Audio Scripting
-category: media
-weight: 3
-summary: Menyusun riset & pertanyaan wawancara podcast yang mendalam serta naskah podcast naratif/dokumenter berbasis audio-first, transisi suara, dan retensi pendengar.
-triggers: naskah podcast, wawancara podcast, script podcast, interview podcast, podcast naratif, rundown podcast
+description: "Podcast Interview Prep & Narrative Audio Scripting"
 ---
+
+# Podcast Interview Prep & Narrative Audio Scripting
 
 # Podcast Interview Prep & Narrative Audio Scripting
 

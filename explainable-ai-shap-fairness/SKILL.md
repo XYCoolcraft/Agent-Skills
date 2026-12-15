@@ -1,11 +1,9 @@
 ---
 name: explainable-ai-shap-fairness
-title: Explainable AI (SHAP, ICE/ALE) & Algorithmic Fairness Audits
-category: ai
-weight: 3
-summary: Interpretabilitas model & audit keadilan algoritmik: TreeSHAP vs KernelSHAP, ALE plot untuk fitur berkorelasi, counterfactual explanations, dan metrik fairness (Fairlearn/AIF360).
-triggers: explainable ai, shap, lime, algorithmic fairness, fairlearn, ale plot, counterfactual explanation, model interpretability
+description: "Explainable AI (SHAP, ICE/ALE) & Algorithmic Fairness Audits"
 ---
+
+# Explainable AI (SHAP, ICE/ALE) & Algorithmic Fairness Audits
 
 # Explainable AI (SHAP, ICE/ALE) & Algorithmic Fairness Audits
 

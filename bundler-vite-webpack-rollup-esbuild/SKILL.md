@@ -1,11 +1,10 @@
 ---
 name: bundler-vite-webpack-rollup-esbuild
-title: Frontend Bundler Tuning: Vite, Webpack, Rollup & esbuild
-category: code
-weight: 3
-summary: Optimasi build & output bundler frontend: manualChunks Rollup/Vite, Webpack persistent cache & splitChunks, esbuild target/externals, dan library mode.
-triggers: vite config, webpack config, rollup config, esbuild config, manualChunks, splitChunks, bundler optimization, rolldown
+description: "Frontend Bundler Tuning: Vite, Webpack, Rollup & esbuild"
 ---
+
+# Frontend Bundler Tuning: Vite, Webpack, Rollup & esbuild
+
 # Frontend Bundler Tuning: Vite, Webpack, Rollup & esbuild
 
 Optimalkan kecepatan development build (HMR < 50ms), waktu CI build, dan granularitas cache bundle produksi pada Vite (Rollup/Rolldown), Webpack 5/Rspack, dan esbuild.

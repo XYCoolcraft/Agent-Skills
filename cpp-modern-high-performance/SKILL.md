@@ -1,11 +1,9 @@
 ---
 name: cpp-modern-high-performance
-title: Modern C++20/23 Systems & High-Performance Engineering
-category: code
-weight: 3
-summary: Pengembangan C++20/23 modern yang aman memori dan super cepat: RAII, smart pointers, span/string_view, cache locality, CMake, dan sanitizers.
-triggers: c++20, c++23, modern c++, raii, cmake, valgrind, addresssanitizer, cpp performance, smart pointer
+description: "Modern C++20/23 Systems & High-Performance Engineering"
 ---
+
+# Modern C++20/23 Systems & High-Performance Engineering
 
 # Modern C++20/23 Systems & High-Performance Engineering
 

@@ -1,11 +1,9 @@
 ---
 name: supply-chain-security-sbom
-title: Software Supply Chain Security, SBOM & SLSA
-category: security
-weight: 4
-summary: Pengamanan rantai pasok perangkat lunak: SBOM (CycloneDX/SPDX), SLSA provenance, Sigstore Cosign, lockfile pinning, dan triase CVE realistis.
-triggers: sbom, slsa, supply chain security, cosign, sigstore, cyclonedx, dependabot, cve triage, dependency confusion
+description: "Software Supply Chain Security, SBOM & SLSA"
 ---
+
+# Software Supply Chain Security, SBOM & SLSA
 
 # Software Supply Chain Security, SBOM & SLSA
 

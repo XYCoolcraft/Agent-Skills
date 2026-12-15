@@ -1,11 +1,9 @@
 ---
 name: lean-six-sigma-kaizen-process
-title: Lean Six Sigma (DMAIC), Kaizen & Waste Elimination
-category: business
-weight: 3
-summary: Playbook peningkatan efisiensi operasional berbasis Lean & Six Sigma: eliminasi 8 Waste (DOWNTIME), siklus DMAIC, Value Stream Mapping, analisis akar masalah 5 Whys/Fishbone, dan Kaizen 5S.
-triggers: lean six sigma, dmaic, kaizen, 8 waste, value stream mapping, fishbone diagram, 5 whys, efisiensi proses, 5s pabrik
+description: "Lean Six Sigma (DMAIC), Kaizen & Waste Elimination"
 ---
+
+# Lean Six Sigma (DMAIC), Kaizen & Waste Elimination
 
 # Lean Six Sigma (DMAIC), Kaizen & Waste Elimination
 

@@ -1,11 +1,9 @@
 ---
 name: computational-fluid-dynamics-cfd
-title: Computational Fluid Dynamics (CFD), OpenFOAM & Turbulence Modeling
-category: general
-weight: 3
-summary: Simulasi fluida teknik yang terverifikasi (OpenFOAM/ANSYS Fluent): bilangan Reynolds & rezim aliran, kualitas mesh & y+, pemilihan model turbulensi (k-omega SST/LES), CFL, dan grid independence.
-triggers: cfd, openfoam, navier stokes, turbulence model, k-omega sst, y plus mesh, reynolds number, ansys fluent
+description: "Computational Fluid Dynamics (CFD), OpenFOAM & Turbulence Modeling"
 ---
+
+# Computational Fluid Dynamics (CFD), OpenFOAM & Turbulence Modeling
 
 # Computational Fluid Dynamics (CFD), OpenFOAM & Turbulence Modeling
 

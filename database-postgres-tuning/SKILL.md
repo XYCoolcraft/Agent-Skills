@@ -1,11 +1,10 @@
 ---
 name: database-postgres-tuning
-title: PostgreSQL Lanjutan & Performance Tuning
-category: code
-weight: 2
-summary: EXPLAIN ANALYZE, indeks B-tree/GIN/GiST/BRIN/Partial, JSONB, FTS, partitioning, vacuum & pooling.
-triggers: explain analyze, postgres tuning, postgresql performance, gin index, jsonb postgres, pgbouncer, vacuum postgres, full text search postgres, partitioning postgres
+description: "PostgreSQL Lanjutan & Performance Tuning"
 ---
+
+# PostgreSQL Lanjutan & Performance Tuning
+
 # PostgreSQL Lanjutan: Indexing, Query Tuning & Operasi Skala Besar
 
 Optimalkan PostgreSQL dari jutaan hingga ratusan juta baris berdasarkan bukti `EXPLAIN (ANALYZE, BUFFERS)`—bukan tebak-tebakan.

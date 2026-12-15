@@ -1,11 +1,9 @@
 ---
 name: deno-bun-production-runtimes
-title: Deno 2 & Bun Production Server Runtimes
-category: code
-weight: 3
-summary: Operasional produksi runtime TypeScript modern Deno 2 dan Bun: permission sandbox, JSR/npm compatibility, single-binary compile, HTTP server native (Bun.serve/Deno.serve), dan caveats.
-triggers: deno 2, deno.serve, bun runtime, bun.serve, bun build, deno compile, deno permissions, jsr deno
+description: "Deno 2 & Bun Production Server Runtimes"
 ---
+
+# Deno 2 & Bun Production Server Runtimes
 
 # Deno 2 & Bun Production Server Runtimes
 

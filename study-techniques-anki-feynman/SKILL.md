@@ -1,11 +1,9 @@
 ---
 name: study-techniques-anki-feynman
-title: Evidence-Based Study Systems (Active Recall, Anki SRS & Feynman)
-category: general
-weight: 3
-summary: Sistem belajar berbasis sains kognitif: Active Recall, desain kartu Anki FSRS anti-burnout, Teknik Feynman, interleaving, dan pemberantasan ilusi kompetensi.
-triggers: cara belajar efektif, anki flashcards, active recall, teknik feynman, spaced repetition, metode belajar
+description: "Evidence-Based Study Systems (Active Recall, Anki SRS & Feynman)"
 ---
+
+# Evidence-Based Study Systems (Active Recall, Anki SRS & Feynman)
 
 # Evidence-Based Study Systems (Active Recall, Anki SRS & Feynman)
 

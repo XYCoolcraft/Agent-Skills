@@ -1,12 +1,10 @@
 ---
 name: design-tokens-typography
-title: Token desain & tipografi
-category: design
-weight: 2
-summary: Skala tipe, spacing, warna semantik, mode gelap, pasangan font, CSS variables siap pakai.
-triggers: design system, sistem desain, design token, token desain, tipografi, typography, font pairing, pasangan font, palet warna, color palette, skema warna, dark mode, mode gelap, tema warna, theming
-always_with: web
+description: "Token desain & tipografi"
 ---
+
+# Token desain & tipografi
+
 # Sistem Design Tokens, Warna Semantik & Tipografi Web
 
 Bangun fondasi visual yang konsisten, mudah dipelihara, dan mendukung tema terang/gelap secara bersih melalui arsitektur token dua lapis (*primitive* → *semantic*).

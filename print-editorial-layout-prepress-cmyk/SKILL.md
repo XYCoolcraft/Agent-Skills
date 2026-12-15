@@ -1,11 +1,9 @@
 ---
 name: print-editorial-layout-prepress-cmyk
-title: Poster & Print Editorial Layout, Grids & Prepress (CMYK/Bleed)
-category: design
-weight: 3
-summary: Desain tata letak cetak editorial, majalah, buku, dan poster: sistem grid Swiss/baseline, tipografi cetak, profil CMYK/TAC, dan preflight PDF/X-4 bebas cacat.
-triggers: layout cetak, prepress cmyk, desain poster cetak, editorial layout, indesign layout, bleed cetak
+description: "Poster & Print Editorial Layout, Grids & Prepress (CMYK/Bleed)"
 ---
+
+# Poster & Print Editorial Layout, Grids & Prepress (CMYK/Bleed)
 
 # Poster & Print Editorial Layout, Grids & Prepress (CMYK/Bleed)
 

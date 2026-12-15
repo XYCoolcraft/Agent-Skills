@@ -1,11 +1,9 @@
 ---
 name: debate-rhetoric-critical-thinking
-title: Debat Terstruktur, Retorika Persuasif & Logika Berpikir Kritis
-category: writing
-weight: 3
-summary: Penguasaan argumentasi tajam dan berpikir kritis: model Toulmin & AREL, deteksi logical fallacies, steelmanning lawan bicara, metode bantahan strategis, dan persuasi Aristoteles.
-triggers: debat kritis, retorika persuasi, logical fallacy, sesat pikir, berpikir kritis, argumen toulmin
+description: "Debat Terstruktur, Retorika Persuasif & Logika Berpikir Kritis"
 ---
+
+# Debat Terstruktur, Retorika Persuasif & Logika Berpikir Kritis
 
 # Debat Terstruktur, Retorika Persuasif & Logika Berpikir Kritis
 

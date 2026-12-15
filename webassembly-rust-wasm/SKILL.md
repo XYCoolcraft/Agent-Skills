@@ -1,11 +1,9 @@
 ---
 name: webassembly-rust-wasm
-title: WebAssembly (Rust/WASM) High-Performance Web
-category: code
-weight: 3
-summary: Kompilasi dan integrasi Rust ke WebAssembly: wasm-bindgen, minimasi overhead boundary JS-WASM, ukuran bundle kecil, dan eksekusi di Web Worker.
-triggers: webassembly, wasm, wasm-pack, wasm-bindgen, rust wasm
+description: "WebAssembly (Rust/WASM) High-Performance Web"
 ---
+
+# WebAssembly (Rust/WASM) High-Performance Web
 
 # WebAssembly (Rust/WASM) High-Performance Web
 

@@ -1,11 +1,9 @@
 ---
 name: tableau-visual-analytics-lod
-title: Tableau Visual Analytics, LOD Expressions & Workbook Optimization
-category: data
-weight: 3
-summary: Analitik visual tingkat lanjut di Tableau: Order of Operations, Level of Detail (FIXED/INCLUDE/EXCLUDE), Table Calculations, Parameter Actions, dan tuning Hyper Extract.
-triggers: tableau, lod expression, tableau fixed include exclude, table calculation, tableau dashboard, hyper extract, order of operations tableau
+description: "Tableau Visual Analytics, LOD Expressions & Workbook Optimization"
 ---
+
+# Tableau Visual Analytics, LOD Expressions & Workbook Optimization
 
 # Tableau Visual Analytics, LOD Expressions & Workbook Optimization
 

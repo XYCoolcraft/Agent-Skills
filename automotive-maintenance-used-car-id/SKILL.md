@@ -1,11 +1,9 @@
 ---
 name: automotive-maintenance-used-car-id
-title: Perawatan Berkala Kendaraan & Inspeksi Mobil Bekas Indonesia
-category: general
-weight: 3
-summary: Panduan perawatan preventif mobil/motor dan protokol inspeksi mobil bekas Indonesia 50 titik: deteksi bekas tabrak/banjir, cek mesin/transmisi matic, dan verifikasi surat STNK/BPKB.
-triggers: inspeksi mobil bekas, beli mobil bekas, perawatan mobil, servis berkala mobil, cek mobil banjir, cek surat bpkb
+description: "Perawatan Berkala Kendaraan & Inspeksi Mobil Bekas Indonesia"
 ---
+
+# Perawatan Berkala Kendaraan & Inspeksi Mobil Bekas Indonesia
 
 # Perawatan Berkala Kendaraan & Inspeksi Mobil Bekas Indonesia
 

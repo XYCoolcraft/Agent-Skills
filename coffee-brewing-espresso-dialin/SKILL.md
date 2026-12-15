@@ -1,11 +1,9 @@
 ---
 name: coffee-brewing-espresso-dialin
-title: Specialty Coffee Brewing (Pour-Over) & Espresso Dial-In Craft
-category: general
-weight: 3
-summary: Kalibrasi penyeduhan kopi spesialti berbasis ekstraksi: resep V60/pour-over terukur, espresso dial-in (dose/yield/time), diagnosis rasa asam-pahit, dan kimia air.
-triggers: seduh kopi, dial in espresso, resep v60, pour over kopi, kalibrasi espresso, ekstraksi kopi
+description: "Specialty Coffee Brewing (Pour-Over) & Espresso Dial-In Craft"
 ---
+
+# Specialty Coffee Brewing (Pour-Over) & Espresso Dial-In Craft
 
 # Specialty Coffee Brewing (Pour-Over) & Espresso Dial-In Craft
 

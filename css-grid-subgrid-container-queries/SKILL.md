@@ -1,11 +1,10 @@
 ---
 name: css-grid-subgrid-container-queries
-title: CSS Grid, Subgrid & Container Queries Engineering
-category: code
-weight: 3
-summary: Arsitektur layout CSS modern menggunakan Grid tracks, Subgrid alignment lintas kartu, Container Queries (@container), dan unit cqi/cqh.
-triggers: css subgrid, container query, container queries, @container, grid-template-columns, cqi unit, intrinsic layout, css grid alignment
+description: "CSS Grid, Subgrid & Container Queries Engineering"
 ---
+
+# CSS Grid, Subgrid & Container Queries Engineering
+
 # CSS Grid, Subgrid & Container Queries Engineering
 
 Bangun sistem layout adaptif yang benar-benar *component-driven* tanpa bergantung pada media query viewport yang rapuh atau kalkulasi tinggi JavaScript.

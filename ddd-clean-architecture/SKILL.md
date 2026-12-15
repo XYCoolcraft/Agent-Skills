@@ -1,11 +1,9 @@
 ---
 name: ddd-clean-architecture
-title: DDD & Clean / Hexagonal Architecture
-category: code
-weight: 3
-summary: Penerapan Domain-Driven Design, Bounded Context, Aggregate, Ports & Adapters, dan Clean Architecture tanpa over-engineering.
-triggers: domain driven design, ddd, clean architecture, hexagonal architecture, ports and adapters, bounded context, aggregate root
+description: "DDD & Clean / Hexagonal Architecture"
 ---
+
+# DDD & Clean / Hexagonal Architecture
 
 # DDD & Clean / Hexagonal Architecture
 

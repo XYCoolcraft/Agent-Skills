@@ -1,11 +1,10 @@
 ---
 name: rag-vector-search
-title: RAG, Embeddings & Pencarian Hibrida (Vector + BM25)
-category: code
-weight: 3
-summary: Pipeline chunking, hybrid retrieval, reranking, grounding sitasi ketat, evaluasi akurasi RAG.
-triggers: rag, retrieval augmented, vector database, vector search, embedding, embeddings, pinecone, qdrant, pgvector, chromadb, faiss, chunking dokumen, reranker, hybrid search
+description: "RAG, Embeddings & Pencarian Hibrida (Vector + BM25)"
 ---
+
+# RAG, Embeddings & Pencarian Hibrida (Vector + BM25)
+
 # Arsitektur RAG (Retrieval-Augmented Generation) Berakurasi Tinggi
 
 Bangun sistem tanya-jawab dokumen berbasis RAG yang akurat, cepat, rendah halusinasi, dan selalu menyertakan sitasi sumber yang dapat diverifikasi.

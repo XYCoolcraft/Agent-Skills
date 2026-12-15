@@ -1,11 +1,9 @@
 ---
 name: scientific-research-methodology
-title: Scientific Research Design, Statistics & PRISMA Reviews
-category: writing
-weight: 3
-summary: Metodologi riset ilmiah yang ketat: desain eksperimen/kuasi-eksperimen, kontrol bias/confounding, uji statistik tepat, PRISMA systematic review, dan reproducibility.
-triggers: metodologi penelitian, desain eksperimen, prisma systematic review, uji statistik, confounding bias, p-hacking, hipotesis penelitian
+description: "Scientific Research Design, Statistics & PRISMA Reviews"
 ---
+
+# Scientific Research Design, Statistics & PRISMA Reviews
 
 # Scientific Research Design, Statistics & PRISMA Reviews
 

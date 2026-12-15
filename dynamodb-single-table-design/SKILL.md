@@ -1,11 +1,9 @@
 ---
 name: dynamodb-single-table-design
-title: AWS DynamoDB Single-Table Design & Access Patterns
-category: data
-weight: 3
-summary: Arsitektur DynamoDB produksi: Single-Table Design (PK/SK overloading), GSI/LSI projection, avoiding hot partitions, Transactions, TTL, dan DynamoDB Streams.
-triggers: dynamodb, single table design, gsi dynamodb, dynamodb streams, pk sk dynamodb, rcu wcu, conditional expression
+description: "AWS DynamoDB Single-Table Design & Access Patterns"
 ---
+
+# AWS DynamoDB Single-Table Design & Access Patterns
 
 # AWS DynamoDB Single-Table Design & Access Patterns
 

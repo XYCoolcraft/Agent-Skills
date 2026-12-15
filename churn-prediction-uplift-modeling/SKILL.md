@@ -1,11 +1,9 @@
 ---
 name: churn-prediction-uplift-modeling
-title: Churn Prediction & Uplift Modeling (Persuadables Targeting)
-category: data
-weight: 3
-summary: Pemodelan retensi pelanggan yang menguntungkan: definisi churn berbasis cohort, survival/propensity modeling, dan Uplift Modeling (T-Learner, X-Learner, Causal Forest) untuk ROI promo.
-triggers: churn prediction, uplift modeling, persuadables, qini curve, auuc, retention ml, sleeping dogs, cate uplift
+description: "Churn Prediction & Uplift Modeling (Persuadables Targeting)"
 ---
+
+# Churn Prediction & Uplift Modeling (Persuadables Targeting)
 
 # Churn Prediction & Uplift Modeling (Persuadables Targeting)
 

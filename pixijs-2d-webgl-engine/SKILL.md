@@ -1,11 +1,10 @@
 ---
 name: pixijs-2d-webgl-engine
-title: PixiJS v8 2D WebGL & WebGPU Rendering Engine
-category: code
-weight: 3
-summary: Arsitektur aplikasi 2D performa tinggi PixiJS v8: async Application.init, Assets bundles, Sprite/ParticleContainer batching, RenderTexture, dan memory cleanup.
-triggers: pixijs, pixi.js, pixi v8, ParticleContainer, RenderTexture pixi, pixi spritesheet, pixi webgpu, pixi graphics
+description: "PixiJS v8 2D WebGL & WebGPU Rendering Engine"
 ---
+
+# PixiJS v8 2D WebGL & WebGPU Rendering Engine
+
 # PixiJS v8 2D WebGL & WebGPU Rendering Engine
 
 Bangun aplikasi grafis 2D interaktif berkecepatan 60–120 FPS (peta interaktif, editor desain, visualisasi ribuan node, mini-game) dengan memanfaatkan arsitektur renderer WebGPU/WebGL2 terbaru di PixiJS v8.

@@ -1,11 +1,9 @@
 ---
 name: object-storage-presigned-uploads
-title: Object Storage & Direct Multipart Presigned Uploads (S3/R2/GCS)
-category: code
-weight: 3
-summary: Arsitektur upload file skala produksi ke S3/Cloudflare R2/GCS: direct presigned PUT/POST, multipart resumable upload, validasi MIME/ukuran/malware async, dan zero-egress R2.
-triggers: presigned url, multipart upload, s3 upload, cloudflare r2, direct upload, file storage architecture, virus scan upload
+description: "Object Storage & Direct Multipart Presigned Uploads (S3/R2/GCS)"
 ---
+
+# Object Storage & Direct Multipart Presigned Uploads (S3/R2/GCS)
 
 # Object Storage & Direct Multipart Presigned Uploads (S3/R2/GCS)
 

@@ -1,11 +1,9 @@
 ---
 name: engineering-management-1on1-career
-title: Engineering Management, Technical Leadership & Team Health
-category: business
-weight: 3
-summary: Kepemimpinan tim engineering efektif: 1:1 berkualitas, feedback SBI, negosiasi tech debt dengan produk, kapasitas sprint, dan jalur karier IC/Manager.
-triggers: engineering manager, 1 on 1, sbi feedback, tech debt roadmap, memimpin tim developer, staff engineer
+description: "Engineering Management, Technical Leadership & Team Health"
 ---
+
+# Engineering Management, Technical Leadership & Team Health
 
 # Engineering Management, Technical Leadership & Team Health
 

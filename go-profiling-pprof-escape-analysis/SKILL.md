@@ -1,11 +1,9 @@
 ---
 name: go-profiling-pprof-escape-analysis
-title: Go Performance Profiling (pprof, Execution Trace & Escape Analysis)
-category: code
-weight: 3
-summary: Optimasi performa layanan Go produksi: pprof (CPU, heap, goroutine, mutex), go tool trace, escape analysis (-gcflags=-m), sync.Pool, GOMEMLIMIT, dan deteksi goroutine leak.
-triggers: go pprof, golang profiling, escape analysis go, goroutine leak, gomemlimit, go tool trace, sync.pool, golang performance
+description: "Go Performance Profiling (pprof, Execution Trace & Escape Analysis)"
 ---
+
+# Go Performance Profiling (pprof, Execution Trace & Escape Analysis)
 
 # Go Performance Profiling (pprof, Execution Trace & Escape Analysis)
 

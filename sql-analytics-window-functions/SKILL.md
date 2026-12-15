@@ -1,11 +1,9 @@
 ---
 name: sql-analytics-window-functions
-title: Advanced Analytical SQL & Window Functions
-category: data
-weight: 3
-summary: Query analitik SQL tingkat lanjut: cohort retention, funnel conversion, sessionization, rolling metrics, deduplikasi, dan optimasi CTE.
-triggers: window function, cohort retention sql, funnel sql, sessionization, sql analitik, over partition by, rolling average sql
+description: "Advanced Analytical SQL & Window Functions"
 ---
+
+# Advanced Analytical SQL & Window Functions
 
 # Advanced Analytical SQL & Window Functions
 

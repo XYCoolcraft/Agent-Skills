@@ -1,11 +1,10 @@
 ---
 name: api-rest-design
-title: Desain API (REST/OpenAI-kompatibel) & dokumentasi
-category: code
-weight: 2
-summary: Resource, versi, paginasi, idempotensi, galat, rate limit, streaming SSE, OpenAPI.
-triggers: api design, desain api, rest api, openapi, swagger, endpoint, api publik, public api, webhook, sse streaming, server-sent events, pagination, paginasi, rate limit, dokumentasi api
+description: "Desain API (REST/OpenAI-kompatibel) & dokumentasi"
 ---
+
+# Desain API (REST/OpenAI-kompatibel) & dokumentasi
+
 # Desain API REST & Kontrak Layanan Produksi
 
 Rancang API yang konsisten, mudah diprediksi, aman untuk perubahan jangka panjang, dan nyaman dikonsumsi oleh frontend, mobile, maupun integrasi pihak ketiga.

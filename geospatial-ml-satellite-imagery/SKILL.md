@@ -1,11 +1,9 @@
 ---
 name: geospatial-ml-satellite-imagery
-title: Geospatial ML, Remote Sensing & Satellite Imagery (GeoAI)
-category: ai
-weight: 3
-summary: Deep learning untuk citra satelit & drone (Sentinel-2, Landsat, SAR): Cloud-Optimized GeoTIFF, indeks spektral, TorchGeo, spatial CV anti-leakage, dan segmentasi lahan.
-triggers: satellite imagery, remote sensing, sentinel-2, torchgeo, ndvi, geoai, sar radar, geospatial ml, cog rasterio
+description: "Geospatial ML, Remote Sensing & Satellite Imagery (GeoAI)"
 ---
+
+# Geospatial ML, Remote Sensing & Satellite Imagery (GeoAI)
 
 # Geospatial ML, Remote Sensing & Satellite Imagery (GeoAI)
 

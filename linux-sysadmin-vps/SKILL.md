@@ -1,11 +1,10 @@
 ---
 name: linux-sysadmin-vps
-title: Administrasi Server Linux & Hardening VPS Ubuntu/Debian
-category: code
-weight: 2
-summary: Hardening SSH, UFW firewall, systemd service, swap, logrotate, pemantauan disk/RAM/CPU, backup otomatis.
-triggers: ubuntu server, debian server, linux admin, sysadmin, ssh hardening, ufw firewall, fail2ban, journalctl, logrotate, crontab, swap linux, kelola vps
+description: "Administrasi Server Linux & Hardening VPS Ubuntu/Debian"
 ---
+
+# Administrasi Server Linux & Hardening VPS Ubuntu/Debian
+
 # Administrasi Server Linux & Hardening VPS Produksi
 
 Kelola VPS Ubuntu/Debian secara aman, stabil, hemat resource, dan mudah dipulihkan bila terjadi insiden.

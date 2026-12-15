@@ -1,11 +1,9 @@
 ---
 name: webhook-delivery-svix-hmac-retries
-title: Webhook Delivery Systems (HMAC Signing, Retries & SSRF Defense)
-category: code
-weight: 3
-summary: Desain sistem pengiriman dan penerimaan webhook produksi ala Svix/Standard Webhooks: HMAC-SHA256 timestamped, exponential backoff, SSRF egress proxy, dan circuit breaker.
-triggers: webhook delivery, svix, standard webhooks, hmac webhook, webhook retry, webhook signature, ssrf webhook
+description: "Webhook Delivery Systems (HMAC Signing, Retries & SSRF Defense)"
 ---
+
+# Webhook Delivery Systems (HMAC Signing, Retries & SSRF Defense)
 
 # Webhook Delivery Systems (HMAC Signing, Retries & SSRF Defense)
 

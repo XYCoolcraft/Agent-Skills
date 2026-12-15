@@ -1,11 +1,9 @@
 ---
 name: corporate-governance-board-reporting
-title: Corporate Governance, GCG, RUPS & Board Reporting
-category: business
-weight: 3
-summary: Playbook tata kelola perusahaan (GCG — TARIF), struktur organ PT (RUPS, Direksi, Dewan Komisaris) sesuai UU PT, Delegation of Authority (DoA), manajemen konflik kepentingan, dan board pack.
-triggers: corporate governance, tata kelola perusahaan, gcg, rups, dewan komisaris, delegation of authority, board reporting, akta rups
+description: "Corporate Governance, GCG, RUPS & Board Reporting"
 ---
+
+# Corporate Governance, GCG, RUPS & Board Reporting
 
 # Corporate Governance, GCG, RUPS & Board Reporting
 

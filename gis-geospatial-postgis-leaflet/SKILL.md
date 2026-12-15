@@ -1,11 +1,9 @@
 ---
 name: gis-geospatial-postgis-leaflet
-title: GIS, Geospatial Engineering, PostGIS & Web Mapping
-category: code
-weight: 3
-summary: Rekayasa data spasial & peta web performa tinggi: PostGIS GiST index, CRS EPSG:4326 vs 3857, geometry vs geography, PMTiles/MVT, dan MapLibre/Leaflet.
-triggers: postgis, geospatial, geojson, leaflet map, maplibre, epsg 4326, pmtiles, vector tiles, gis peta
+description: "GIS, Geospatial Engineering, PostGIS & Web Mapping"
 ---
+
+# GIS, Geospatial Engineering, PostGIS & Web Mapping
 
 # GIS, Geospatial Engineering, PostGIS & Web Mapping
 

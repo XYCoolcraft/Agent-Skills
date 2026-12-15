@@ -1,11 +1,10 @@
 ---
 name: ui-prototyping-wireframe
-title: UX Flow, Information Architecture, Wireframing & Heuristic Review
-category: design
-weight: 2
-summary: User journey, sitemap/IA, wireframe low-to-mid fidelity, UX microcopy, audit 10 heuristik Nielsen.
-triggers: wireframe, user flow, user journey, information architecture, ux audit, usability, ux writing, microcopy, sitemap ux, prototype ux, heuristik nielsen
+description: "UX Flow, Information Architecture, Wireframing & Heuristic Review"
 ---
+
+# UX Flow, Information Architecture, Wireframing & Heuristic Review
+
 # Perancangan UX Flow, Information Architecture & Audit Usability
 
 Rancang pengalaman pengguna yang logis sebelum masuk ke detail warna dan animasi—memastikan pengguna selalu tahu di mana mereka berada, apa langkah berikutnya, dan aman dari kesalahan.

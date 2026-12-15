@@ -1,11 +1,9 @@
 ---
 name: cad-3d-printing-dfm-engineering
-title: CAD Engineering & 3D Printing DFM (FDM / SLA)
-category: design
-weight: 3
-summary: Desain mekanik siap cetak 3D (FDM/SLA) di Fusion 360/FreeCAD/OpenSCAD: toleransi clearance, orientasi kekuatan lapisan, overhang 45°, heat-set inserts, dan pilihan filamen.
-triggers: 3d printing, cetak 3d, fdm sla, openscad, freecad, fusion 360, toleransi 3d print, heat-set insert
+description: "CAD Engineering & 3D Printing DFM (FDM / SLA)"
 ---
+
+# CAD Engineering & 3D Printing DFM (FDM / SLA)
 
 # CAD Engineering & 3D Printing DFM (FDM / SLA)
 

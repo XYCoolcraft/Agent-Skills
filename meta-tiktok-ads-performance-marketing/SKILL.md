@@ -1,11 +1,9 @@
 ---
 name: meta-tiktok-ads-performance-marketing
-title: Meta Ads & TikTok Ads: Performance Marketing & Creative Testing
-category: business
-weight: 3
-summary: Playbook iklan berbayar Meta (Facebook/Instagram) & TikTok Ads: struktur kampanye konsolidasi, creative testing matrix, analisis hook/hold rate, CAPI/Pixel tracking, dan scaling.
-triggers: meta ads, facebook ads, instagram ads, tiktok ads, performance marketing, creative testing, hook rate, cpa roas
+description: "Meta Ads & TikTok Ads: Performance Marketing & Creative Testing"
 ---
+
+# Meta Ads & TikTok Ads: Performance Marketing & Creative Testing
 
 # Meta Ads & TikTok Ads: Performance Marketing & Creative Testing
 

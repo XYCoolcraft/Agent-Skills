@@ -1,11 +1,9 @@
 ---
 name: bisnis-retail-omnichannel-pos-ops
-title: Bisnis Retail, Omnichannel POS & Merchandising Operations
-category: business
-weight: 3
-summary: Playbook operasional toko ritel modern & omnichannel: GMROI, Open-to-Buy (OTB), klasifikasi ABC stok, sinkronisasi POS-marketplace, pencegahan shrinkage, dan KPI toko.
-triggers: bisnis retail, operasional toko, omnichannel pos, gmroi, open to buy, shrinkage stok, merchandising, stock opname retail
+description: "Bisnis Retail, Omnichannel POS & Merchandising Operations"
 ---
+
+# Bisnis Retail, Omnichannel POS & Merchandising Operations
 
 # Bisnis Retail, Omnichannel POS & Merchandising Operations
 

@@ -1,11 +1,9 @@
 ---
 name: julia-scientific-computing
-title: Julia High-Performance Scientific Computing & SciML
-category: code
-weight: 3
-summary: Komputasi ilmiah berkecepatan C dengan Julia: type stability, multiple dispatch, zero-allocation hot loops, DifferentialEquations.jl, JuMP, dan GPU computing (CUDA.jl).
-triggers: julia language, scientific computing julia, differentialequations.jl, jump optimization, type stability, multiple dispatch, sciml
+description: "Julia High-Performance Scientific Computing & SciML"
 ---
+
+# Julia High-Performance Scientific Computing & SciML
 
 # Julia High-Performance Scientific Computing & SciML
 

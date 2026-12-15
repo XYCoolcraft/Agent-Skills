@@ -1,11 +1,10 @@
 ---
 name: pdfjs-canvas-document-annotation
-title: PDF.js Rendering, Text Layer & Canvas Document Annotation
-category: code
-weight: 3
-summary: Engineering penampil & anotator PDF interaktif di browser: PDF.js Web Worker, HiDPI viewport scaling, selectable TextLayer, koordinat anotasi PDF-space, dan pdf-lib.
-triggers: pdf.js, pdfjs-dist, pdf annotation canvas, pdf text layer, pdfjs worker, pdf-lib signature, pdf viewer react, pdf coordinate transform
+description: "PDF.js Rendering, Text Layer & Canvas Document Annotation"
 ---
+
+# PDF.js Rendering, Text Layer & Canvas Document Annotation
+
 # PDF.js Rendering, Text Layer & Canvas Document Annotation
 
 Bangun PDF viewer dan alat anotasi dokumen (highlight teks, komentar pin, tanda tangan elektronik, redaksi) di browser yang tajam di layar Retina, hemat RAM untuk dokumen 500+ halaman, dan menyimpan anotasi secara presisi lintas zoom.

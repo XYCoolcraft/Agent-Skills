@@ -1,11 +1,10 @@
 ---
 name: workspace-app-ui-notion-slack-discord
-title: Workspace App UI Architecture: Notion, Slack & Discord Patterns
-category: code
-weight: 3
-summary: Arsitektur antarmuka produktivitas kompleks: command palette Cmd+K, resizable multi-pane, keyboard shortcut registry, optimistic channel switching, dan presence.
-triggers: command palette, cmdk, resizable pane, notion ui, slack ui, discord ui, keyboard shortcuts app, multi-pane layout
+description: "Workspace App UI Architecture: Notion, Slack & Discord Patterns"
 ---
+
+# Workspace App UI Architecture: Notion, Slack & Discord Patterns
+
 # Workspace App UI Architecture: Notion, Slack & Discord Patterns
 
 Rancang antarmuka aplikasi produktivitas padat-informasi (*power-user SaaS*) seperti Notion, Linear, Slack, dan Discord yang terasa instan (< 50ms respons interaksi), keyboard-first, dan tetap rapi di ribuan item.

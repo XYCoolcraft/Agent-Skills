@@ -1,11 +1,9 @@
 ---
 name: quantum-computing-qiskit
-title: Quantum Computing, Circuits, VQE/QAOA & Qiskit 1.x/2.x
-category: code
-weight: 3
-summary: Pemrograman sirkuit kuantum modern dengan Qiskit Primitives V2: desain gerbang & entanglement, QAOA/VQE/Grover, transpilasi ke topologi hardware nyata, dan mitigasi error NISQ.
-triggers: quantum computing, qiskit, qubit circuit, vqe, qaoa, grover algorithm, quantum transpiler, nisq error mitigation
+description: "Quantum Computing, Circuits, VQE/QAOA & Qiskit 1.x/2.x"
 ---
+
+# Quantum Computing, Circuits, VQE/QAOA & Qiskit 1.x/2.x
 
 # Quantum Computing, Circuits, VQE/QAOA & Qiskit 1.x/2.x
 

@@ -1,11 +1,10 @@
 ---
 name: mediarecorder-webcodecs-browser-media
-title: MediaRecorder, WebCodecs API & Browser Video Pipeline
-category: code
-weight: 3
-summary: Perekaman, pemrosesan, dan transcoding audio/video native di browser: MediaRecorder chunking, WebCodecs VideoEncoder/Decoder, Canvas stream, dan cleanup tracks.
-triggers: mediarecorder, webcodecs, VideoEncoder, VideoDecoder, MediaStream, captureStream, browser video recording, mp4-muxer
+description: "MediaRecorder, WebCodecs API & Browser Video Pipeline"
 ---
+
+# MediaRecorder, WebCodecs API & Browser Video Pipeline
+
 # MediaRecorder, WebCodecs API & Browser Video Pipeline
 
 Bangun perekam layar/kamera yang tahan crash, editor video ringan di browser, dan pipeline kompresi media sisi klien menggunakan **MediaRecorder API** dan **WebCodecs API** berakselerasi hardware GPU.

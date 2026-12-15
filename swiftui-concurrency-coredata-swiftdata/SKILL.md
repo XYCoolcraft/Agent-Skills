@@ -1,11 +1,10 @@
 ---
 name: swiftui-concurrency-coredata-swiftdata
-title: SwiftUI Structured Concurrency, SwiftData & CoreData
-category: code
-weight: 3
-summary: Arsitektur iOS modern dengan Swift 6 Concurrency (@MainActor, @Observable, .task), persistensi SwiftData (@Model, @ModelActor), dan migrasi CoreData.
-triggers: swiftui concurrency, swiftdata, @ModelActor, @Observable swiftui, swift 6 strict concurrency, coredata swiftui, TaskGroup swift, swiftui task modifier
+description: "SwiftUI Structured Concurrency, SwiftData & CoreData"
 ---
+
+# SwiftUI Structured Concurrency, SwiftData & CoreData
+
 # SwiftUI Structured Concurrency, SwiftData & CoreData
 
 Bangun aplikasi iOS/macOS modern yang bebas *data race* di Swift 6 Strict Concurrency, responsif 120Hz ProMotion tanpa memblokir `@MainActor`, dan memiliki lapisan persistensi lokal yang aman saat migrasi skema.

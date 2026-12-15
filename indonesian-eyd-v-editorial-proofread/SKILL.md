@@ -1,11 +1,9 @@
 ---
 name: indonesian-eyd-v-editorial-proofread
-title: Penyuntingan Bahasa Indonesia & Proofreading EYD V / KBBI
-category: writing
-weight: 3
-summary: Penyuntingan naskah bahasa Indonesia tingkat editorial: kepatuhan EYD Edisi V, kata baku KBBI, kalimat efektif bebas pleonasme/interferensi asing, dan tanda baca presisi.
-triggers: eyd v, proofreading indonesia, sunting naskah, bahasa baku kbbi, puebi, edit tata bahasa indonesia
+description: "Penyuntingan Bahasa Indonesia & Proofreading EYD V / KBBI"
 ---
+
+# Penyuntingan Bahasa Indonesia & Proofreading EYD V / KBBI
 
 # Penyuntingan Bahasa Indonesia & Proofreading EYD V / KBBI
 

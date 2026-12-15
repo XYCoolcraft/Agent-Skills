@@ -1,11 +1,9 @@
 ---
 name: nginx-envoy-caddy-gateway
-title: Production Reverse Proxy & API Gateway (Nginx, Envoy & Caddy)
-category: ops
-weight: 3
-summary: Konfigurasi produksi Nginx, Caddy, dan Envoy: TLS 1.3 hardening, HTTP/3 QUIC, keepalive upstream, rate limit, caching, dan zero-downtime reload.
-triggers: nginx config, envoy proxy, caddyfile, api gateway, reverse proxy, http3 quic, tls 1.3, upstream keepalive
+description: "Production Reverse Proxy & API Gateway (Nginx, Envoy & Caddy)"
 ---
+
+# Production Reverse Proxy & API Gateway (Nginx, Envoy & Caddy)
 
 # Production Reverse Proxy & API Gateway (Nginx, Envoy & Caddy)
 

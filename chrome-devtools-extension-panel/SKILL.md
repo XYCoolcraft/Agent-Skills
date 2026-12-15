@@ -1,11 +1,10 @@
 ---
 name: chrome-devtools-extension-panel
-title: Chrome DevTools Extension, Custom Panels & CDP
-category: code
-weight: 3
-summary: Membangun ekstensi Chrome DevTools MV3: devtools_page, panels.create, inspectedWindow.eval, chrome.debugger (CDP), dan message routing aman.
-triggers: devtools extension, chrome.devtools, devtools_page, inspectedWindow, chrome.debugger, devtools panel, cdp extension, sidebarPane
+description: "Chrome DevTools Extension, Custom Panels & CDP"
 ---
+
+# Chrome DevTools Extension, Custom Panels & CDP
+
 # Chrome DevTools Extension, Custom Panels & CDP
 
 Bangun ekstensi inspeksi dan debugging profesional (seperti React/Vue/Redux DevTools atau network/state inspector kustom) yang berjalan di dalam Chrome DevTools dengan Manifest V3 dan arsitektur pesan yang bersih.

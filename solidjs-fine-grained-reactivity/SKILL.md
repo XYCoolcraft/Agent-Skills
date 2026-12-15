@@ -1,11 +1,10 @@
 ---
 name: solidjs-fine-grained-reactivity
-title: SolidJS Fine-Grained Signals & Reactive Architecture
-category: code
-weight: 3
-summary: Reaktivitas fine-grained SolidJS tanpa Virtual DOM: createSignal, createMemo, createStore, createResource, control flow (<For>/<Show>), dan SolidStart.
-triggers: solidjs, solid-js, createSignal, createEffect, createMemo, createStore, createResource, solidstart
+description: "SolidJS Fine-Grained Signals & Reactive Architecture"
 ---
+
+# SolidJS Fine-Grained Signals & Reactive Architecture
+
 # SolidJS Fine-Grained Signals & Reactive Architecture
 
 Rancang komponen SolidJS dengan performa mendekati vanilla JS melalui grafik reaktivitas *fine-grained*: fungsi komponen hanya dieksekusi **sekali** saat mount, dan hanya node DOM spesifik yang diperbarui saat signal berubah.

@@ -1,11 +1,9 @@
 ---
 name: bgp-dnssec-anycast-routing
-title: BGP Routing, DNSSEC & Anycast Network Architecture
-category: ops
-weight: 3
-summary: Arsitektur jaringan internet-scale: BGP peering/RPKI/AS-Path, DNSSEC signing & DS record rollover, dan Geo-Anycast routing untuk HA dan mitigasi DDoS.
-triggers: bgp, dnssec, anycast, rpki, frr bgp, bird bgp, as path, dns rollover, bgp hijacking
+description: "BGP Routing, DNSSEC & Anycast Network Architecture"
 ---
+
+# BGP Routing, DNSSEC & Anycast Network Architecture
 
 # BGP Routing, DNSSEC & Anycast Network Architecture
 

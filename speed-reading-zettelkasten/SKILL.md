@@ -1,11 +1,9 @@
 ---
 name: speed-reading-zettelkasten
-title: Syntopical Reading, Information Extraction & Zettelkasten Note-Taking
-category: general
-weight: 3
-summary: Membaca kritis tingkat tinggi (How to Read a Book) dan membangun jaringan catatan permanen Zettelkasten: inspectional reading, catatan atomik, dan sintesis lintas sumber.
-triggers: zettelkasten, speed reading, membaca cepat, syntopical reading, catatan atomik, cara baca buku efektif
+description: "Syntopical Reading, Information Extraction & Zettelkasten Note-Taking"
 ---
+
+# Syntopical Reading, Information Extraction & Zettelkasten Note-Taking
 
 # Syntopical Reading, Information Extraction & Zettelkasten Note-Taking
 

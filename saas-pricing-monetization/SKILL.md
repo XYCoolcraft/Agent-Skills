@@ -1,11 +1,9 @@
 ---
 name: saas-pricing-monetization
-title: SaaS Pricing, Packaging & Unit Economics
-category: business
-weight: 3
-summary: Strategi monetisasi dan pricing SaaS berbasis data: value metric, tier packaging, usage-based vs seat, LTV/CAC, payback period, dan eksperimen harga.
-triggers: saas pricing, strategi harga, unit economics, ltv cac, monetisasi saas, freemium vs trial, pricing tier
+description: "SaaS Pricing, Packaging & Unit Economics"
 ---
+
+# SaaS Pricing, Packaging & Unit Economics
 
 # SaaS Pricing, Packaging & Unit Economics
 

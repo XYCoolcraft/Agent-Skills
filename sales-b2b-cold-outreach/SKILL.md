@@ -1,11 +1,9 @@
 ---
 name: sales-b2b-cold-outreach
-title: B2B Sales Strategy, Cold Outreach & Qualification
-category: business
-weight: 3
-summary: Strategi penjualan B2B terstruktur: definisi ICP, cold outreach personal tanpa spam, discovery call (MEDDPICC/SPIN), dan penanganan keberatan harga.
-triggers: b2b sales, cold email, cold outreach, sales script, penawaran b2b, meddpicc, objection handling, discovery call
+description: "B2B Sales Strategy, Cold Outreach & Qualification"
 ---
+
+# B2B Sales Strategy, Cold Outreach & Qualification
 
 # B2B Sales Strategy, Cold Outreach & Qualification
 

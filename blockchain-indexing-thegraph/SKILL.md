@@ -1,11 +1,9 @@
 ---
 name: blockchain-indexing-thegraph
-title: Blockchain Data Indexing, The Graph Subgraphs & Reorg Handling
-category: code
-weight: 3
-summary: Indexing data on-chain yang konsisten & cepat: pengembangan Subgraph The Graph (schema.graphql, AssemblyScript mapping), penanganan chain reorg, Substreams/Envio, dan optimasi query GraphQL.
-triggers: the graph, subgraph, blockchain indexing, substreams, envio, ponders, onchain data, chain reorg, graphql blockchain
+description: "Blockchain Data Indexing, The Graph Subgraphs & Reorg Handling"
 ---
+
+# Blockchain Data Indexing, The Graph Subgraphs & Reorg Handling
 
 # Blockchain Data Indexing, The Graph Subgraphs & Reorg Handling
 

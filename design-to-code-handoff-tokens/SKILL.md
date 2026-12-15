@@ -1,11 +1,10 @@
 ---
 name: design-to-code-handoff-tokens
-title: Design-to-Code Handoff, Figma Variables & Token Pipeline
-category: code
-weight: 3
-summary: Pipeline otomatisasi Design-to-Code produksi: arsitektur 3-tier W3C Design Tokens (DTCG), Style Dictionary v4 ke CSS/iOS/Android, dan Figma Code Connect.
-triggers: design to code, design tokens pipeline, style dictionary, dtcg tokens, figma variables sync, figma code connect, tokens studio, token architecture
+description: "Design-to-Code Handoff, Figma Variables & Token Pipeline"
 ---
+
+# Design-to-Code Handoff, Figma Variables & Token Pipeline
+
 # Design-to-Code Handoff, Figma Variables & Token Pipeline
 
 Hilangkan jurang antara Figma dan repositori produksi melalui pipeline **Design Tokens** otomatis berbasis standar **W3C DTCG** (*Design Tokens Community Group*), sehingga perubahan warna, radius, atau spacing di Figma mengalir ke Web, iOS, dan Android via Pull Request teruji.

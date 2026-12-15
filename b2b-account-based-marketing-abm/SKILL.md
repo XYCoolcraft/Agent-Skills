@@ -1,11 +1,9 @@
 ---
 name: b2b-account-based-marketing-abm
-title: B2B Account-Based Marketing (ABM) & Multi-Thread Pipeline
-category: business
-weight: 3
-summary: Playbook pemasaran dan penjualan B2B bernilai kontrak tinggi (ACV besar): seleksi Ideal Customer Profile (ICP), pemetaan Buying Committee, tiering ABM 1:1/1:Few/1:Many, dan metrik pipeline.
-triggers: account based marketing, abm b2b, buying committee, b2b pipeline, ideal customer profile, enterprise marketing, multi threading sales
+description: "B2B Account-Based Marketing (ABM) & Multi-Thread Pipeline"
 ---
+
+# B2B Account-Based Marketing (ABM) & Multi-Thread Pipeline
 
 # B2B Account-Based Marketing (ABM) & Multi-Thread Pipeline
 

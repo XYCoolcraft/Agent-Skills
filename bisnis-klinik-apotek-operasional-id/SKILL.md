@@ -1,11 +1,9 @@
 ---
 name: bisnis-klinik-apotek-operasional-id
-title: Bisnis Klinik & Apotek: Operasional, Stok FEFO & Tata Kelola Layanan
-category: business
-weight: 3
-summary: Playbook manajemen bisnis klinik pratama/utama dan apotek Indonesia: perizinan operasional, sistem FEFO & kontrol obat kadaluarsa, skema bagi hasil dokter, klaim BPJS, dan KPI layanan.
-triggers: bisnis klinik, bisnis apotek, manajemen klinik, stok obat fefo, bagi hasil dokter, operasional apotek, rekam medis elektronik
+description: "Bisnis Klinik & Apotek: Operasional, Stok FEFO & Tata Kelola Layanan"
 ---
+
+# Bisnis Klinik & Apotek: Operasional, Stok FEFO & Tata Kelola Layanan
 
 # Bisnis Klinik & Apotek: Operasional, Stok FEFO & Tata Kelola Layanan
 

@@ -1,11 +1,9 @@
 ---
 name: synthetic-data-distillation
-title: Synthetic Data Generation & Knowledge Distillation
-category: ai
-weight: 3
-summary: Pipeline pembuatan data sintetis berkualitas tinggi & distilasi model frontier ke model kecil (3B–14B): Evol-Instruct, rejection sampling, deduplikasi semantik, dan pencegahan model collapse.
-triggers: synthetic data, knowledge distillation, data sintetis, evol instruct, rejection sampling, model collapse, teacher student llm
+description: "Synthetic Data Generation & Knowledge Distillation"
 ---
+
+# Synthetic Data Generation & Knowledge Distillation
 
 # Synthetic Data Generation & Knowledge Distillation
 

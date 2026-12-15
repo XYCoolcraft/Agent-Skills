@@ -1,11 +1,9 @@
 ---
 name: koperasi-bumdes-tata-kelola-id
-title: Koperasi & BUMDes: Tata Kelola, RAT, SHU & Unit Usaha Desa
-category: business
-weight: 3
-summary: Playbook tata kelola profesional Koperasi (UU 25/1992 & Permenkop) dan BUMDes (PP 11/2021): struktur organ, pelaksanaan RAT, rumus pembagian SHU, dan kesehatan unit usaha.
-triggers: koperasi indonesia, bumdes, rat koperasi, pembagian shu, tata kelola koperasi, koperasi simpan pinjam, badan usaha milik desa
+description: "Koperasi & BUMDes: Tata Kelola, RAT, SHU & Unit Usaha Desa"
 ---
+
+# Koperasi & BUMDes: Tata Kelola, RAT, SHU & Unit Usaha Desa
 
 # Koperasi & BUMDes: Tata Kelola, RAT, SHU & Unit Usaha Desa
 

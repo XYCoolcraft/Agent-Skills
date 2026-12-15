@@ -1,11 +1,10 @@
 ---
 name: audio-podcast-production
-title: Produksi Audio, Podcast & Mastering Suara (FFmpeg/DAW)
-category: media
-weight: 2
-summary: Rantai olah vokal (HPF, noise reduction, EQ, compressor, de-esser, loudnorm -16/-14 LUFS), chapter & metadata.
-triggers: podcast, mastering audio, edit audio, bersihkan suara, noise reduction, hilangkan noise, lufs, voice over, voiceover, equalizer audio, kompresor audio
+description: "Produksi Audio, Podcast & Mastering Suara (FFmpeg/DAW)"
 ---
+
+# Produksi Audio, Podcast & Mastering Suara (FFmpeg/DAW)
+
 # Produksi Audio, Voice-Over & Mastering Podcast Profesional
 
 Hasilkan suara vokal yang jernih, hangat, konsisten volumenya di semua perangkat (earphone, speaker HP, mobil), dan bebas noise mengganggu.

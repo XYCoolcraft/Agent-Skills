@@ -1,11 +1,9 @@
 ---
 name: grant-proposal-research-id
-title: Proposal Hibah Riset, Beasiswa & Pendanaan Indonesia
-category: writing
-weight: 3
-summary: Penyusunan proposal hibah kompetitif Indonesia (BRIN, Kemdiktisaintek, LPDP, CSR, NGO/Donor): latar belakang berbasis data, logframe, metodologi, dan RAB.
-triggers: proposal hibah, hibah riset, proposal lpdp, proposal brin, proposal pendanaan, proposal csr, logframe, rab penelitian
+description: "Proposal Hibah Riset, Beasiswa & Pendanaan Indonesia"
 ---
+
+# Proposal Hibah Riset, Beasiswa & Pendanaan Indonesia
 
 # Proposal Hibah Riset, Beasiswa & Pendanaan Indonesia
 

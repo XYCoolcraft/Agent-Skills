@@ -1,11 +1,9 @@
 ---
 name: printing-sablon-konveksi-production-ops
-title: Bisnis Printing, Sablon & Konveksi: Penjadwalan Produksi, Waste & QC
-category: business
-weight: 3
-summary: Playbook operasional percetakan, sablon DTF/plastisol, dan konveksi garmen: perhitungan konsumsi kain/bahan, penjadwalan SPK anti-telat, kontrol reject/waste, dan skema upah borongan.
-triggers: bisnis konveksi, bisnis percetakan, bisnis sablon, jadwal produksi spk, hitung kebutuhan kain, qc konveksi, upah borongan jahit
+description: "Bisnis Printing, Sablon & Konveksi: Penjadwalan Produksi, Waste & QC"
 ---
+
+# Bisnis Printing, Sablon & Konveksi: Penjadwalan Produksi, Waste & QC
 
 # Bisnis Printing, Sablon & Konveksi: Penjadwalan Produksi, Waste & QC
 

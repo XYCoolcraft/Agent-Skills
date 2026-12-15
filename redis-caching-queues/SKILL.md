@@ -1,11 +1,10 @@
 ---
 name: redis-caching-queues
-title: Redis Caching, Rate Limiting & Job Queues
-category: code
-weight: 2
-summary: Pola cache-aside, TTL & stampede protection, sliding-window rate limit, BullMQ background jobs.
-triggers: redis, caching, cache-aside, bullmq, job queue, background job, worker queue, rate limiter, distributed lock, memcached
+description: "Redis Caching, Rate Limiting & Job Queues"
 ---
+
+# Redis Caching, Rate Limiting & Job Queues
+
 # Redis: Caching Cerdas, Rate Limiting & Antrean Pekerjaan (Job Queues)
 
 Gunakan Redis secara tepat untuk mempercepat aplikasi, melindungi endpoint dari lonjakan trafik, dan memindahkan pekerjaan berat ke worker latar belakang.

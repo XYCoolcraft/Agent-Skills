@@ -1,11 +1,9 @@
 ---
 name: structural-civil-engineering-calc
-title: Structural & Civil Engineering Calculations (SNI / Eurocode / ACI)
-category: general
-weight: 3
-summary: Perhitungan mekanika struktur & teknik sipil terverifikasi: kombinasi beban LRFD (SNI 1727/1726), analisis balok/kolom beton bertulang (SNI 2847/ACI 318), baja (SNI 1729/AISC), dan daya dukung fondasi.
-triggers: structural engineering, civil engineering, sni 2847, aci 318, beton bertulang, balok kolom, daya dukung fondasi, analisis struktur
+description: "Structural & Civil Engineering Calculations (SNI / Eurocode / ACI)"
 ---
+
+# Structural & Civil Engineering Calculations (SNI / Eurocode / ACI)
 
 # Structural & Civil Engineering Calculations (SNI / Eurocode / ACI)
 

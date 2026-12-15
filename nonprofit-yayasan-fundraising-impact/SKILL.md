@@ -1,11 +1,9 @@
 ---
 name: nonprofit-yayasan-fundraising-impact
-title: Yayasan & Nonprofit: Tata Kelola, Fundraising Donor & Impact Measurement
-category: business
-weight: 3
-summary: Playbook manajemen Yayasan/NGO Indonesia: tata kelola Pembina-Pengurus-Pengawas (UU Yayasan), akuntansi ISAK 335, strategi diversifikasi fundraising, dan pengukuran dampak (Theory of Change & SROI).
-triggers: yayasan nonprofit, fundraising donor, isak 335, theory of change, sroi impact, proposal hibah ngo, tata kelola yayasan
+description: "Yayasan & Nonprofit: Tata Kelola, Fundraising Donor & Impact Measurement"
 ---
+
+# Yayasan & Nonprofit: Tata Kelola, Fundraising Donor & Impact Measurement
 
 # Yayasan & Nonprofit: Tata Kelola, Fundraising Donor & Impact Measurement
 

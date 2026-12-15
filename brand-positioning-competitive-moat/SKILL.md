@@ -1,11 +1,9 @@
 ---
 name: brand-positioning-competitive-moat
-title: Brand Positioning, Category Design & Competitive Moat
-category: business
-weight: 3
-summary: Kerangka membangun posisi merek yang tak tergantikan dan parit kompetitif (7 Powers): April Dunford positioning canvas, diferensiasi tajam, strategi anti-perang harga, dan arsitektur pesan.
-triggers: brand positioning, competitive moat, diferensiasi produk, category design, perang harga, unique value proposition, 7 powers
+description: "Brand Positioning, Category Design & Competitive Moat"
 ---
+
+# Brand Positioning, Category Design & Competitive Moat
 
 # Brand Positioning, Category Design & Competitive Moat
 

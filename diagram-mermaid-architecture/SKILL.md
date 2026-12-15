@@ -1,11 +1,10 @@
 ---
 name: diagram-mermaid-architecture
-title: Diagram Arsitektur & Alur Teknis (Mermaid)
-category: code
-weight: 2
-summary: Flowchart, sequence diagram, ERD, state machine, C4, Gantt dengan sintaks Mermaid bebas error render.
-triggers: mermaid, diagram arsitektur, architecture diagram, flowchart, sequence diagram, state diagram, gantt chart, diagram alur, buat diagram, bikin diagram
+description: "Diagram Arsitektur & Alur Teknis (Mermaid)"
 ---
+
+# Diagram Arsitektur & Alur Teknis (Mermaid)
+
 # Pembuatan Diagram Teknis & Arsitektur dengan Mermaid
 
 Visualisasikan alur sistem, interaksi API, skema database, dan jadwal proyek menggunakan diagram Mermaid yang langsung ter-render bersih tanpa error sintaks.

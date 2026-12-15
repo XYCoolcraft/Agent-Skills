@@ -1,11 +1,10 @@
 ---
 name: kotlin-multiplatform-kmp-mobile
-title: Kotlin Multiplatform (KMP) & Compose Multiplatform
-category: code
-weight: 3
-summary: Arsitektur lintas platform Android & iOS dengan KMP: commonMain shared logic, expect/actual, Ktor, SQLDelight/Room KMP, SKIE/KMP-NativeCoroutines, dan Compose MP.
-triggers: kotlin multiplatform, kmp mobile, compose multiplatform, expect actual kotlin, sqldelight kmp, ktor client kmp, skie kotlin, commonMain
+description: "Kotlin Multiplatform (KMP) & Compose Multiplatform"
 ---
+
+# Kotlin Multiplatform (KMP) & Compose Multiplatform
+
 # Kotlin Multiplatform (KMP) & Compose Multiplatform
 
 Bagikan logika bisnis, networking, database lokal, dan (opsional) UI secara native ke Android dan iOS dengan **Kotlin Multiplatform (KMP)** tanpa mengorbankan performa native maupun ergonomi Swift/Kotlin.

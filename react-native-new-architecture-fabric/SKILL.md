@@ -1,11 +1,10 @@
 ---
 name: react-native-new-architecture-fabric
-title: React Native New Architecture: Fabric, JSI & TurboModules
-category: code
-weight: 3
-summary: Engineering React Native 0.76+ New Architecture: JSI sinkron tanpa JSON bridge, TurboModules Codegen, Fabric native components, Reanimated worklets, dan Hermes.
-triggers: react native new architecture, fabric react native, turbomodules, jsi react native, react native codegen, reanimated worklet, hermes bytecode, nitro modules
+description: "React Native New Architecture: Fabric, JSI & TurboModules"
 ---
+
+# React Native New Architecture: Fabric, JSI & TurboModules
+
 # React Native New Architecture: Fabric, JSI & TurboModules
 
 Manfaatkan penuh **New Architecture** React Native (default sejak RN 0.76+) untuk menghilangkan bottleneck JSON serialization bridge lama, mencapai startup lebih cepat dengan Hermes, dan menulis modul native sinkron berkinerja tinggi.

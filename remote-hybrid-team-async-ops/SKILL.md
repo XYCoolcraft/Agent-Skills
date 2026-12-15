@@ -1,11 +1,9 @@
 ---
 name: remote-hybrid-team-async-ops
-title: Remote & Hybrid Team Culture, Async Ops & Documentation Hygiene
-category: business
-weight: 3
-summary: Playbook mengelola tim remote dan hybrid produktif: protokol komunikasi sinkron vs asinkron, handbook & dokumentasi tertulis, pencegahan meeting fatigue, dan evaluasi berbasis output.
-triggers: remote work, hybrid team, async ops, budaya kerja remote, meeting fatigue, dokumentasi tim, wfh sop
+description: "Remote & Hybrid Team Culture, Async Ops & Documentation Hygiene"
 ---
+
+# Remote & Hybrid Team Culture, Async Ops & Documentation Hygiene
 
 # Remote & Hybrid Team Culture, Async Ops & Documentation Hygiene
 

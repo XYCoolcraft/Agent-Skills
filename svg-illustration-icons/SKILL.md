@@ -1,12 +1,10 @@
 ---
 name: svg-illustration-icons
-title: SVG: ilustrasi, ikon, dan logo buatan sendiri
-category: design
-weight: 2
-summary: Menggambar vektor dari kode: grid ikon, stroke konsisten, ilustrasi datar, pola, filter, animasi path.
-triggers: svg, ikon, icon set, ilustrasi, illustration, logo, vektor, vector, favicon, maskot, mascot, gambar vektor, buat logo, pola background, pattern
-always_with: web
+description: "SVG: ilustrasi, ikon, dan logo buatan sendiri"
 ---
+
+# SVG: ilustrasi, ikon, dan logo buatan sendiri
+
 # Pembuatan SVG Vektor, Set Ikon & Ilustrasi Presisi dari Kode
 
 Gambar ikon, logo, diagram, dan ilustrasi vektor langsung dengan SVG bersih—tajam di ukuran berapa pun, ringan, mudah diwarnai lewat CSS, dan bebas cacat geometri.

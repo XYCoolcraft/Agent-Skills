@@ -1,11 +1,9 @@
 ---
 name: hukum-ketenagakerjaan-cipta-kerja-id
-title: Hukum Ketenagakerjaan UU Cipta Kerja & Hubungan Industrial (Edukatif)
-category: business
-weight: 3
-summary: Panduan edukatif ketenagakerjaan Indonesia (UU Cipta Kerja, PP 35/2021, PP 36/2021): PKWT vs PKWTT, kompensasi PKWT, PHK & pesangon, SP1-3, dan kepatuhan PP/PKB.
-triggers: uu cipta kerja, pkwt, pkwtt, pesangon phk, uang kompensasi pkwt, surat peringatan, hukum ketenagakerjaan, peraturan perusahaan
+description: "Hukum Ketenagakerjaan UU Cipta Kerja & Hubungan Industrial (Edukatif)"
 ---
+
+# Hukum Ketenagakerjaan UU Cipta Kerja & Hubungan Industrial (Edukatif)
 
 # Hukum Ketenagakerjaan UU Cipta Kerja & Hubungan Industrial (Edukatif)
 

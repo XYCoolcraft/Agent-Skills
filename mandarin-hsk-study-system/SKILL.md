@@ -1,11 +1,9 @@
 ---
 name: mandarin-hsk-study-system
-title: Mandarin HSK 1–6 Study System, Tones, Hanzi & Fluency
-category: general
-weight: 3
-summary: Strategi belajar bahasa Mandarin menuju HSK 1–6 (dan HSK 3.0): akurasi 4 nada + tone sandhi, pengenalan komponen Hanzi, tata bahasa SVO/ba-bei, dan latihan mendengar.
-triggers: bahasa mandarin, persiapan hsk, belajar hanzi, nada mandarin, hsk 4 hsk 5, pinyin mandarin
+description: "Mandarin HSK 1–6 Study System, Tones, Hanzi & Fluency"
 ---
+
+# Mandarin HSK 1–6 Study System, Tones, Hanzi & Fluency
 
 # Mandarin HSK 1–6 Study System, Tones, Hanzi & Fluency
 

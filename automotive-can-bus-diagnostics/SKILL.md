@@ -1,11 +1,9 @@
 ---
 name: automotive-can-bus-diagnostics
-title: Automotive CAN Bus, OBD-II, UDS Diagnostics & J1939 Engineering
-category: general
-weight: 3
-summary: Rekayasa jaringan kendaraan & diagnostik CAN/CAN-FD: lapisan fisik & arbitrase bus, decoding DBC, protokol OBD-II/UDS (ISO 14229) & J1939, telemetri Python-CAN, dan keamanan otomotif.
-triggers: can bus, obd2, uds iso 14229, dbc file, j1939, python-can, automotive diagnostics, can-fd
+description: "Automotive CAN Bus, OBD-II, UDS Diagnostics & J1939 Engineering"
 ---
+
+# Automotive CAN Bus, OBD-II, UDS Diagnostics & J1939 Engineering
 
 # Automotive CAN Bus, OBD-II, UDS Diagnostics & J1939 Engineering
 

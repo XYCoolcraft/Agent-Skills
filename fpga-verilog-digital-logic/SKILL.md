@@ -1,11 +1,9 @@
 ---
 name: fpga-verilog-digital-logic
-title: FPGA, SystemVerilog/Verilog RTL Design & Timing Closure
-category: code
-weight: 3
-summary: Desain perangkat keras digital sintetis di FPGA (Vivado/Quartus/Yosys): RTL SystemVerilog bebas latch, Clock Domain Crossing (CDC), FSM aman, Static Timing Analysis (STA), dan testbench verifikasi.
-triggers: fpga, verilog, systemverilog, rtl design, clock domain crossing, timing closure, vivado, axi stream, digital logic
+description: "FPGA, SystemVerilog/Verilog RTL Design & Timing Closure"
 ---
+
+# FPGA, SystemVerilog/Verilog RTL Design & Timing Closure
 
 # FPGA, SystemVerilog/Verilog RTL Design & Timing Closure
 

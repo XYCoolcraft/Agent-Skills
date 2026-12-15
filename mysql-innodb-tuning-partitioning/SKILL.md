@@ -1,11 +1,9 @@
 ---
 name: mysql-innodb-tuning-partitioning
-title: MySQL 8 / InnoDB Performance Tuning & Partitioning
-category: data
-weight: 3
-summary: Optimasi MySQL 8/InnoDB produksi: buffer pool, clustered primary key, covering index, deadlock analysis, range partitioning, dan online schema change (gh-ost).
-triggers: mysql, innodb, buffer pool, mysql tuning, deadlock mysql, gh-ost, pt-online-schema-change, mysql partitioning
+description: "MySQL 8 / InnoDB Performance Tuning & Partitioning"
 ---
+
+# MySQL 8 / InnoDB Performance Tuning & Partitioning
 
 # MySQL 8 / InnoDB Performance Tuning & Partitioning
 

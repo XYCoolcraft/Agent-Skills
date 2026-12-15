@@ -1,11 +1,10 @@
 ---
 name: typescript-strict
-title: TypeScript yang ketat dan ekspresif
-category: code
-weight: 1
-summary: tsconfig strict, tipe sempit, generics, discriminated union, zod, tipe API.
-triggers: typescript, tsconfig, tipe data ts, generics, interface vs type, zod, type error ts, ts error, strict mode
+description: "TypeScript yang ketat dan ekspresif"
 ---
+
+# TypeScript yang ketat dan ekspresif
+
 # TypeScript Ketat, Aman & Ekspresif (Zero-`any`)
 
 Manfaatkan sistem tipe TypeScript untuk menangkap bug di waktu kompilasi, membuat kontrak data eksplisit, dan menjaga autocomplete IDE tetap tajam tanpa boilerplate berlebihan.

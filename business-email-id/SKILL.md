@@ -1,11 +1,10 @@
 ---
 name: business-email-id
-title: Surat, email, dan komunikasi bisnis
-category: writing
-weight: 2
-summary: Email profesional, penawaran, follow-up, surat resmi, balasan komplain, WhatsApp bisnis.
-triggers: email, surat, surat lamaran, surat resmi, penawaran, proposal bisnis, follow up, balasan komplain, komplain pelanggan, pesan whatsapp bisnis, undangan, surat pengunduran diri, cover letter, lamaran kerja, cv, resume, riwayat hidup
+description: "Surat, email, dan komunikasi bisnis"
 ---
+
+# Surat, email, dan komunikasi bisnis
+
 # Komunikasi Bisnis, Email & Surat Resmi Bahasa Indonesia
 
 Tulis komunikasi profesional yang ringkas, sopan, terstruktur, dan langsung menggerakkan penerima untuk bertindak—tanpa basa-basi bertele-tele atau terjemahan kaku dari bahasa Inggris.

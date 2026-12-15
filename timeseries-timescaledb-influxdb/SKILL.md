@@ -1,11 +1,9 @@
 ---
 name: timeseries-timescaledb-influxdb
-title: TimescaleDB & InfluxDB Time-Series Database Engineering
-category: data
-weight: 3
-summary: Arsitektur time-series produksi dengan TimescaleDB (hypertables, compression, continuous aggregates) dan InfluxDB v3/v2 (line protocol, tag cardinality, retention).
-triggers: timescaledb, influxdb, hypertable, continuous aggregate, time series database, time_bucket, flux influx, line protocol
+description: "TimescaleDB & InfluxDB Time-Series Database Engineering"
 ---
+
+# TimescaleDB & InfluxDB Time-Series Database Engineering
 
 # TimescaleDB & InfluxDB Time-Series Database Engineering
 

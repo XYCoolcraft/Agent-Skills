@@ -1,11 +1,9 @@
 ---
 name: prompt-injection-ai-redteaming
-title: Prompt Injection Defense, Guardrails & AI Red-Teaming
-category: ai
-weight: 3
-summary: Keamanan aplikasi LLM end-to-end sesuai OWASP LLM Top 10: pertahanan indirect prompt injection, pemisahan data-instruksi, privilege sandboxing, dan protokol red-teaming.
-triggers: prompt injection, ai red teaming, jailbreak defense, llm security, owasp llm, guardrails ai, indirect injection
+description: "Prompt Injection Defense, Guardrails & AI Red-Teaming"
 ---
+
+# Prompt Injection Defense, Guardrails & AI Red-Teaming
 
 # Prompt Injection Defense, Guardrails & AI Red-Teaming
 

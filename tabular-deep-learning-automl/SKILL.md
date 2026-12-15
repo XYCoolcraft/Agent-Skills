@@ -1,11 +1,9 @@
 ---
 name: tabular-deep-learning-automl
-title: Tabular Deep Learning, Foundation Models & Production AutoML
-category: ai
-weight: 3
-summary: Pemodelan data tabular mutakhir: komparasi GBDT vs TabPFN/FT-Transformer/RealMLP, AutoGluon multi-layer stacking, ensembling terkalibrasi, dan strategi validasi bebas kebocoran.
-triggers: tabular deep learning, automl, autogluon, tabpfn, ft-transformer, realmlp, stacking ensemble, tabular ml
+description: "Tabular Deep Learning, Foundation Models & Production AutoML"
 ---
+
+# Tabular Deep Learning, Foundation Models & Production AutoML
 
 # Tabular Deep Learning, Foundation Models & Production AutoML
 

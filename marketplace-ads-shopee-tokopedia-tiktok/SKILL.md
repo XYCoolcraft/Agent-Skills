@@ -1,11 +1,9 @@
 ---
 name: marketplace-ads-shopee-tokopedia-tiktok
-title: Marketplace Ads Optimization (Shopee, Tokopedia & TikTok Shop)
-category: business
-weight: 3
-summary: Playbook optimasi iklan marketplace Indonesia (Shopee Ads, TopAds Tokopedia, GMV Max TikTok Shop): struktur kampanye, perhitungan ACOS/TACOS/ROAS impas, keyword bidding, dan optimasi listing.
-triggers: shopee ads, topads tokopedia, tiktok shop ads, gmv max, roas marketplace, acos tacos, iklan marketplace
+description: "Marketplace Ads Optimization (Shopee, Tokopedia & TikTok Shop)"
 ---
+
+# Marketplace Ads Optimization (Shopee, Tokopedia & TikTok Shop)
 
 # Marketplace Ads Optimization (Shopee, Tokopedia & TikTok Shop)
 

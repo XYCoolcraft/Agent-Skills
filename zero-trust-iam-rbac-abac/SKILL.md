@@ -1,11 +1,9 @@
 ---
 name: zero-trust-iam-rbac-abac
-title: Zero Trust Architecture, IAM, RBAC, ABAC & ReBAC
-category: security
-weight: 4
-summary: Perancangan sistem otorisasi Zero Trust skala enterprise: RBAC, ABAC, ReBAC (OpenFGA/SpiceDB), mTLS, short-lived tokens, dan prinsip least privilege.
-triggers: zero trust, rbac, abac, rebac, openfga, spicedb, mtls, least privilege, iam policy, authorization engine
+description: "Zero Trust Architecture, IAM, RBAC, ABAC & ReBAC"
 ---
+
+# Zero Trust Architecture, IAM, RBAC, ABAC & ReBAC
 
 # Zero Trust Architecture, IAM, RBAC, ABAC & ReBAC
 

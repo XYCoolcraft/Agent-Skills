@@ -1,11 +1,10 @@
 ---
 name: etl-data-pipeline
-title: Data Engineering, ETL/ELT & Pemrosesan Skala Besar
-category: code
-weight: 2
-summary: Pipeline idempoten, DuckDB/Polars, validasi kontrak data, muat inkremental, Parquet, partisi.
-triggers: etl, elt, data pipeline, duckdb, polars, parquet, airflow, dbt, data warehouse, data engineering, ingest data, sinkronisasi data
+description: "Data Engineering, ETL/ELT & Pemrosesan Skala Besar"
 ---
+
+# Data Engineering, ETL/ELT & Pemrosesan Skala Besar
+
 # Perancangan Pipeline Data (ETL / ELT) yang Idempoten & Tangguh
 
 Bangun alur pengolahan data dari sumber mentah hingga tabel siap analitik yang cepat, hemat memori, dapat dijalankan ulang dengan aman, dan tervalidasi kualitasnya.

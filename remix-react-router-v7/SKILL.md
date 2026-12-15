@@ -1,11 +1,10 @@
 ---
 name: remix-react-router-v7
-title: Remix & React Router v7 Full-Stack Web Standards
-category: code
-weight: 3
-summary: Arsitektur full-stack React Router v7 / Remix: nested routes, loader/action, useFetcher, optimistic UI, streaming defer, dan HTTP caching.
-triggers: remix run, react router v7, react-router v7, useFetcher, clientLoader, route loader action, remix form, ErrorBoundary route
+description: "Remix & React Router v7 Full-Stack Web Standards"
 ---
+
+# Remix & React Router v7 Full-Stack Web Standards
+
 # Remix & React Router v7 Full-Stack Web Standards
 
 Bangun aplikasi React full-stack berbasis standar Web Fetch API (`Request`, `Response`, `FormData`, `Headers`) dengan mutasi tanpa boilerplate state management dan pemuatan data paralel tanpa waterfall.

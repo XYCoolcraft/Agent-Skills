@@ -1,11 +1,10 @@
 ---
 name: jetpack-compose-animations-ui
-title: Jetpack Compose Animations, Custom Layouts & Performance
-category: code
-weight: 3
-summary: Engineering UI Android Jetpack Compose tingkat lanjut: stability/skippability, deferring state reads, GraphicsLayer animations, Custom Layout, dan Baseline Profiles.
-triggers: jetpack compose animation, compose performance, Modifier.graphicsLayer, Animatable compose, derivedStateOf, compose stability, rememberLazyListState, baseline profile compose
+description: "Jetpack Compose Animations, Custom Layouts & Performance"
 ---
+
+# Jetpack Compose Animations, Custom Layouts & Performance
+
 # Jetpack Compose Animations, Custom Layouts & Performance
 
 Bangun antarmuka Android Jetpack Compose yang berjalan mulus 60–120 FPS di perangkat kelas menengah sekalipun dengan menguasai tiga fase rendering Compose (*Composition -> Layout -> Drawing*) dan menghindari rekomposisi tak perlu.

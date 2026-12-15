@@ -1,11 +1,9 @@
 ---
 name: backup-disaster-recovery-drills
-title: Backup Strategy & Disaster Recovery (RPO/RTO) Drills
-category: ops
-weight: 4
-summary: Desain backup tahan ransomware (aturan 3-2-1-1-0) dan pengujian Disaster Recovery (RPO/RTO): PITR database, immutable cross-region backup, restore automation, dan DR game days.
-triggers: disaster recovery, backup drill, rpo rto, 3-2-1 backup, pitr restore, immutable backup, ransomware recovery, dr plan
+description: "Backup Strategy & Disaster Recovery (RPO/RTO) Drills"
 ---
+
+# Backup Strategy & Disaster Recovery (RPO/RTO) Drills
 
 # Backup Strategy & Disaster Recovery (RPO/RTO) Drills
 

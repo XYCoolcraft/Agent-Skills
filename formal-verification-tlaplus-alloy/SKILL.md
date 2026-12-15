@@ -1,11 +1,9 @@
 ---
 name: formal-verification-tlaplus-alloy
-title: Formal Verification, Model Checking & Specification (TLA+ / Alloy)
-category: code
-weight: 3
-summary: Verifikasi formal protokol konkuren & sistem kritis sebelum menulis kode: spesifikasi TLA+ / PlusCal, model checking TLC (Safety & Liveness invariants), Alloy relational modeling, dan analisis counterexample.
-triggers: tla+, formal verification, alloy analyzer, model checking, pluscal, safety liveness invariant, tlc model checker
+description: "Formal Verification, Model Checking & Specification (TLA+ / Alloy)"
 ---
+
+# Formal Verification, Model Checking & Specification (TLA+ / Alloy)
 
 # Formal Verification, Model Checking & Specification (TLA+ / Alloy)
 

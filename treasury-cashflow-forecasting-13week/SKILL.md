@@ -1,11 +1,9 @@
 ---
 name: treasury-cashflow-forecasting-13week
-title: Treasury, Manajemen Likuiditas & Cashflow Forecasting 13-Week
-category: business
-weight: 3
-summary: Sistem manajemen kas mingguan (13-Week Direct Cash Flow Forecast), pengelolaan working capital, credit line, kas minimum buffer, dan protokol krisis likuiditas.
-triggers: cashflow forecast, 13 week cashflow, treasury, manajemen kas, arus kas mingguan, runway bisnis, likuiditas perusahaan
+description: "Treasury, Manajemen Likuiditas & Cashflow Forecasting 13-Week"
 ---
+
+# Treasury, Manajemen Likuiditas & Cashflow Forecasting 13-Week
 
 # Treasury, Manajemen Likuiditas & Cashflow Forecasting 13-Week
 

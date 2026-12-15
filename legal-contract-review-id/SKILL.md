@@ -1,11 +1,10 @@
 ---
 name: legal-contract-review-id
-title: Kerangka Review & Penyusunan Draf Kontrak/Kebijakan Umum
-category: writing
-weight: 2
-summary: Klausul esensial MoU/NDA/Perjanjian Kerja/Freelance, ToS, Privacy Policy, red flags risiko, disclaimer non-advokat.
-triggers: kontrak, perjanjian, mou, nda, surat perjanjian, terms of service, syarat dan ketentuan, privacy policy, kebijakan privasi, klausul hukum, perjanjian kerjasama, kontrak freelance
+description: "Kerangka Review & Penyusunan Draf Kontrak/Kebijakan Umum"
 ---
+
+# Kerangka Review & Penyusunan Draf Kontrak/Kebijakan Umum
+
 # Kerangka Review & Penyusunan Draf Kontrak / Kebijakan Umum
 
 Bantu pengguna memahami struktur perjanjian umum, mengidentifikasi klausul berisiko (*red flags*), dan menyusun draf awal yang rapi untuk ditinjau bersama profesional hukum.

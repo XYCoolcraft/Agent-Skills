@@ -1,11 +1,9 @@
 ---
 name: container-hardening-distroless-falco
-title: Container Security Hardening (Distroless, Rootless & Falco)
-category: security
-weight: 4
-summary: Pengamanan container end-to-end: multi-stage Distroless/Chainguard images, non-root & readOnlyRootFilesystem, seccomp/drop capabilities, image signing (Cosign), dan runtime Falco.
-triggers: container hardening, distroless, falco, rootless docker, trivy, cosign, readonlyrootfilesystem, seccomp container
+description: "Container Security Hardening (Distroless, Rootless & Falco)"
 ---
+
+# Container Security Hardening (Distroless, Rootless & Falco)
 
 # Container Security Hardening (Distroless, Rootless & Falco)
 

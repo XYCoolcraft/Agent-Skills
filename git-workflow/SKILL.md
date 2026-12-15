@@ -1,11 +1,10 @@
 ---
 name: git-workflow
-title: Git & kolaborasi kode
-category: code
-weight: 1
-summary: Branch, commit bermakna, rebase vs merge, resolusi konflik, pemulihan, .gitignore.
-triggers: git, github, gitlab, commit, branch, merge conflict, konflik merge, rebase, pull request, git push, git pull, repository, repo, gitignore, git revert, git reset, upload ke github
+description: "Git & kolaborasi kode"
 ---
+
+# Git & kolaborasi kode
+
 # Git Workflow & Kolaborasi Kode yang Aman
 
 Kelola riwayat kode secara bersih, mudah ditelusuri, dan aman dari kehilangan pekerjaan.

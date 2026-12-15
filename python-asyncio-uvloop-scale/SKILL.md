@@ -1,11 +1,9 @@
 ---
 name: python-asyncio-uvloop-scale
-title: Python asyncio, uvloop & High-Concurrency I/O Engineering
-category: code
-weight: 3
-summary: Skalabilitas backend async Python (FastAPI/Starlette/aiohttp): uvloop, mencegah event loop blocking, TaskGroup & cancellation safety, connection pooling, dan backpressure.
-triggers: asyncio, uvloop, python async, event loop blocking python, taskgroup, httpx async, asyncpg, uvicorn workers
+description: "Python asyncio, uvloop & High-Concurrency I/O Engineering"
 ---
+
+# Python asyncio, uvloop & High-Concurrency I/O Engineering
 
 # Python asyncio, uvloop & High-Concurrency I/O Engineering
 

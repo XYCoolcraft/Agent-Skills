@@ -1,11 +1,9 @@
 ---
 name: llm-evaluation-benchmarks
-title: LLM Evaluation, Evals Pipeline & Quality Gates
-category: ai
-weight: 4
-summary: Membangun sistem evaluasi LLM yang objektif: golden dataset, deterministic assertions, LLM-as-a-Judge terkalibrasi, RAG metrics, dan CI regression gate.
-triggers: llm eval, evaluasi llm, llm as a judge, ragas, eval dataset, benchmark ai, hallucination rate
+description: "LLM Evaluation, Evals Pipeline & Quality Gates"
 ---
+
+# LLM Evaluation, Evals Pipeline & Quality Gates
 
 # LLM Evaluation, Evals Pipeline & Quality Gates
 

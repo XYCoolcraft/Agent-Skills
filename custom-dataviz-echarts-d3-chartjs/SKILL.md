@@ -1,11 +1,10 @@
 ---
 name: custom-dataviz-echarts-d3-chartjs
-title: Custom Data Visualization: D3.js, Apache ECharts & Chart.js
-category: code
-weight: 3
-summary: Engineering visualisasi data kustom produksi: D3.js scales/SVG-Canvas hybrid, Apache ECharts 100K titik Canvas/dataZoom, Chart.js tree-shaking, dan aksesibilitas.
-triggers: d3.js, apache echarts, chart.js, echarts option, d3 scaleLinear, lttb downsampling, custom data visualization, svg canvas chart
+description: "Custom Data Visualization: D3.js, Apache ECharts & Chart.js"
 ---
+
+# Custom Data Visualization: D3.js, Apache ECharts & Chart.js
+
 # Custom Data Visualization: D3.js, Apache ECharts & Chart.js
 
 Pilih engine visualisasi yang sesuai volume data dan tingkat kustomisasi, bangun grafik responsif yang tajam pada HiDPI, tetap 60 FPS pada puluhan ribu titik data, serta aksesibel bagi pengguna tunanetra warna maupun pembaca layar.

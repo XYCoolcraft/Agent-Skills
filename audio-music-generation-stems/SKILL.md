@@ -1,11 +1,9 @@
 ---
 name: audio-music-generation-stems
-title: Audio/Music Generation, Stem Separation & Neural Audio Codecs
-category: ai
-weight: 3
-summary: Rekayasa AI audio & musik: pemisahan stem (HTDemucs/BS-RoFormer), neural audio codecs (EnCodec/DAC), model generatif (MusicGen/AudioLDM/Stable Audio), loudness mastering, dan evaluasi FAD.
-triggers: stem separation, demucs, musicgen, neural audio codec, audio generation, bs-roformer, fade audio, vocal isolation
+description: "Audio/Music Generation, Stem Separation & Neural Audio Codecs"
 ---
+
+# Audio/Music Generation, Stem Separation & Neural Audio Codecs
 
 # Audio/Music Generation, Stem Separation & Neural Audio Codecs
 

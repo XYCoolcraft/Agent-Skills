@@ -1,11 +1,10 @@
 ---
 name: figma-plugin-api-automation
-title: Figma Plugin API, Widget API & Design Automation
-category: code
-weight: 3
-summary: Engineering Figma Plugin & Widget produksi: sandbox/UI postMessage, dynamic-page async API, Variables & Styles sync, font loading, dan manifest networkAccess.
-triggers: figma plugin, figma widget api, figma.ui.postMessage, loadFontAsync, figma variables api, figma manifest.json, figma automation, documentAccess
+description: "Figma Plugin API, Widget API & Design Automation"
 ---
+
+# Figma Plugin API, Widget API & Design Automation
+
 # Figma Plugin API, Widget API & Design Automation
 
 Bangun plugin dan widget Figma yang andal untuk mengotomatisasi sinkronisasi design token, audit aksesibilitas, generasi layout massal, dan ekspor aset tanpa membekukan kanvas desainer.

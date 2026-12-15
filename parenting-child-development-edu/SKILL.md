@@ -1,11 +1,9 @@
 ---
 name: parenting-child-development-edu
-title: Parenting Praktis, Tahap Tumbuh Kembang & Stimulasi Anak
-category: general
-weight: 3
-summary: Panduan pengasuhan berbasis bukti dan tahap perkembangan anak (0–12 tahun): pengasuhan otoritatif, regulasi emosi & tantrum, disiplin positif, dan stimulasi bermain.
-triggers: parenting anak, tumbuh kembang anak, hadapi tantrum, disiplin positif, stimulasi balita, pola asuh anak
+description: "Parenting Praktis, Tahap Tumbuh Kembang & Stimulasi Anak"
 ---
+
+# Parenting Praktis, Tahap Tumbuh Kembang & Stimulasi Anak
 
 # Parenting Praktis, Tahap Tumbuh Kembang & Stimulasi Anak
 

@@ -1,11 +1,9 @@
 ---
 name: screenwriting-film-script-structure
-title: Screenwriting & Film Script Structure (3-Act / Save the Cat)
-category: writing
-weight: 3
-summary: Penulisan skenario film dan serial standar industri: struktur 3 babak, Save the Cat 15 beats, format Fountain/Final Draft, dan subteks dialog visual.
-triggers: skenario film, screenwriting, naskah film, save the cat, struktur 3 babak, beat sheet
+description: "Screenwriting & Film Script Structure (3-Act / Save the Cat)"
 ---
+
+# Screenwriting & Film Script Structure (3-Act / Save the Cat)
 
 # Screenwriting & Film Script Structure (3-Act / Save the Cat)
 

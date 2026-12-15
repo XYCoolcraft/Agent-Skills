@@ -1,11 +1,9 @@
 ---
 name: pulumi-iac-typescript-python
-title: Pulumi Infrastructure as Code (TypeScript & Python)
-category: ops
-weight: 3
-summary: Manajemen infrastruktur cloud dengan Pulumi: ComponentResource, stack isolation, state backend S3/GCS, CrossGuard policy, dan unit/integration testing.
-triggers: pulumi, pulumi up, componentresource, pulumi stack, iac typescript, iac python, crossguard, pulumi state
+description: "Pulumi Infrastructure as Code (TypeScript & Python)"
 ---
+
+# Pulumi Infrastructure as Code (TypeScript & Python)
 
 # Pulumi Infrastructure as Code (TypeScript & Python)
 

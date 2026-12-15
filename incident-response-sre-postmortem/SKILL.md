@@ -1,11 +1,9 @@
 ---
 name: incident-response-sre-postmortem
-title: SRE Incident Response, SLOs & Blameless Postmortems
-category: ops
-weight: 3
-summary: Manajemen insiden produksi profesional: klasifikasi SEV, protokol Incident Commander, error budget/SLO, runbook, dan blameless postmortem.
-triggers: postmortem, incident response, sre, error budget, slo, runbook, downtime outage, root cause analysis
+description: "SRE Incident Response, SLOs & Blameless Postmortems"
 ---
+
+# SRE Incident Response, SLOs & Blameless Postmortems
 
 # SRE Incident Response, SLOs & Blameless Postmortems
 

@@ -1,11 +1,9 @@
 ---
 name: growth-engineering-plg-loops
-title: Product-Led Growth (PLG), Activation & Viral Loops
-category: business
-weight: 3
-summary: Rekayasa pertumbuhan berbasis produk (PLG): Time-to-Value, Aha Moment, referral & content growth loops, programmatic SEO, dan siklus retensi.
-triggers: product led growth, plg, growth loop, activation rate, aha moment, referral loop, retention hook
+description: "Product-Led Growth (PLG), Activation & Viral Loops"
 ---
+
+# Product-Led Growth (PLG), Activation & Viral Loops
 
 # Product-Led Growth (PLG), Activation & Viral Loops
 

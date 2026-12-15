@@ -1,11 +1,10 @@
 ---
 name: microservices-event-driven
-title: Arsitektur Microservices & Event-Driven
-category: code
-weight: 2
-summary: Modular monolith vs microservices, message broker, idempotency, outbox pattern, saga, circuit breaker.
-triggers: microservices, microservice, event driven, event-driven, kafka, rabbitmq, message queue, saga pattern, outbox pattern, distributed system, sistem terdistribusi, cqrs
+description: "Arsitektur Microservices & Event-Driven"
 ---
+
+# Arsitektur Microservices & Event-Driven
+
 # Arsitektur Sistem Terdistribusi, Microservices & Event-Driven
 
 Rancang sistem terdistribusi yang tangguh terhadap kegagalan parsial—dan jujur menilai kapan *Modular Monolith* jauh lebih tepat sebelum memecah layanan.

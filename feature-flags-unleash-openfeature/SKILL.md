@@ -1,11 +1,9 @@
 ---
 name: feature-flags-unleash-openfeature
-title: Feature Flags & Progressive Delivery (OpenFeature, Unleash, LaunchDarkly)
-category: ops
-weight: 3
-summary: Manajemen feature flags produksi: OpenFeature vendor-neutral SDK, Unleash/LaunchDarkly gradual rollout, consistent hashing, kill switches, dan mitigasi flag debt.
-triggers: feature flag, feature toggle, openfeature, unleash, launchdarkly, gradual rollout, kill switch, flag debt
+description: "Feature Flags & Progressive Delivery (OpenFeature, Unleash, LaunchDarkly)"
 ---
+
+# Feature Flags & Progressive Delivery (OpenFeature, Unleash, LaunchDarkly)
 
 # Feature Flags & Progressive Delivery (OpenFeature, Unleash, LaunchDarkly)
 

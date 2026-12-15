@@ -1,11 +1,10 @@
 ---
 name: flutter-riverpod-bloc-platform-channels
-title: Flutter Riverpod, BLoC & Native Platform Channels
-category: code
-weight: 3
-summary: Arsitektur Flutter skala produksi: Riverpod AsyncNotifier, BLoC concurrency transformers, Pigeon type-safe Platform Channels, dan Isolates anti-jank.
-triggers: flutter riverpod, flutter bloc, AsyncNotifier, platform channel flutter, MethodChannel, pigeon flutter, flutter isolate, EventChannel
+description: "Flutter Riverpod, BLoC & Native Platform Channels"
 ---
+
+# Flutter Riverpod, BLoC & Native Platform Channels
+
 # Flutter Riverpod, BLoC & Native Platform Channels
 
 Rancang aplikasi Flutter yang terstruktur rapi, mudah diuji unit, bebas frame drop (*jank* 16ms/8ms), dan terintegrasi bersih dengan SDK native Android (Kotlin) serta iOS (Swift).

@@ -1,11 +1,9 @@
 ---
 name: cryptography-zero-knowledge-zk
-title: Zero-Knowledge Proofs (ZK-SNARK/STARK), Circom, Noir & Halo2
-category: code
-weight: 3
-summary: Rekayasa sirkuit Zero-Knowledge Proofs yang aman secara kriptografis: R1CS/PLONKish arithmetization, Circom & Noir, pencegahan under-constrained circuit bugs, Poseidon hash, dan verifikasi on-chain.
-triggers: zero knowledge proof, zk snark, zk stark, circom, noir lang, halo2, groth16, plonk, r1cs
+description: "Zero-Knowledge Proofs (ZK-SNARK/STARK), Circom, Noir & Halo2"
 ---
+
+# Zero-Knowledge Proofs (ZK-SNARK/STARK), Circom, Noir & Halo2
 
 # Zero-Knowledge Proofs (ZK-SNARK/STARK), Circom, Noir & Halo2
 

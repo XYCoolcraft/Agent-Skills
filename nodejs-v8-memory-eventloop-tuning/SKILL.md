@@ -1,11 +1,9 @@
 ---
 name: nodejs-v8-memory-eventloop-tuning
-title: Node.js V8 Memory, Garbage Collection & Event Loop Tuning
-category: code
-weight: 3
-summary: Optimasi produksi Node.js: diagnosis event loop lag, heap snapshot & memory leak hunting, tuning --max-old-space-size di container, worker_threads, dan libuv threadpool.
-triggers: node.js memory leak, v8 heap, event loop lag, max-old-space-size, heap snapshot, clinic.js, uv_threadpool_size, node profiling
+description: "Node.js V8 Memory, Garbage Collection & Event Loop Tuning"
 ---
+
+# Node.js V8 Memory, Garbage Collection & Event Loop Tuning
 
 # Node.js V8 Memory, Garbage Collection & Event Loop Tuning
 

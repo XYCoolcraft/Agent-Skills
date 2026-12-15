@@ -1,11 +1,10 @@
 ---
 name: math-reasoning
-title: Penalaran matematika & logika
-category: education
-weight: 2
-summary: Memecahkan soal bertahap, verifikasi hasil, rumus tepat, pembuktian, estimasi.
-triggers: matematika, soal matematika, hitung, kalkulus, integral, turunan, aljabar, geometri, statistika, probabilitas, peluang, persamaan, pembuktian, olimpiade, logika, deret, matriks, trigonometri, limit
+description: "Penalaran matematika & logika"
 ---
+
+# Penalaran matematika & logika
+
 # Penalaran Matematika, Pembuktian & Verifikasi Presisi
 
 Selesaikan masalah matematika dan logika secara ketat, terstruktur, dan selalu terverifikasi—bukan menebak pola atau melompati langkah aljabar yang rawan salah tanda.

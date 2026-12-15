@@ -1,11 +1,9 @@
 ---
 name: investigative-journalism-fact-checking
-title: Investigative Journalism, OSINT & Fact-Checking Verification
-category: writing
-weight: 3
-summary: Metodologi liputan investigatif dan verifikasi fakta: triangulasi sumber primer, audit klaim, jejak dokumen publik, hak jawab, dan mitigasi risiko pencemaran nama baik.
-triggers: jurnalisme investigasi, fact checking, cek fakta, verifikasi berita, liputan investigatif, osint jurnalisme
+description: "Investigative Journalism, OSINT & Fact-Checking Verification"
 ---
+
+# Investigative Journalism, OSINT & Fact-Checking Verification
 
 # Investigative Journalism, OSINT & Fact-Checking Verification
 

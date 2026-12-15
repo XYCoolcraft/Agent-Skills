@@ -1,11 +1,9 @@
 ---
 name: voice-ai-stt-tts-realtime
-title: Real-Time Voice AI Pipelines (STT, LLM, TTS & Barge-In)
-category: ai
-weight: 4
-summary: Membangun agen suara AI real-time berlatensi sub-detik: WebRTC/LiveKit, VAD, streaming STT/TTS, sentence chunking, dan penanganan barge-in.
-triggers: voice ai, realtime voice, livekit, deepgram, elevenlabs, whisper streaming, barge-in, vad silero, agen suara
+description: "Real-Time Voice AI Pipelines (STT, LLM, TTS & Barge-In)"
 ---
+
+# Real-Time Voice AI Pipelines (STT, LLM, TTS & Barge-In)
 
 # Real-Time Voice AI Pipelines (STT, LLM, TTS & Barge-In)
 

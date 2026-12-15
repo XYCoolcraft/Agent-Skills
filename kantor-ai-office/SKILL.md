@@ -1,11 +1,10 @@
 ---
 name: kantor-ai-office
-title: Kantor AI 3D (agen AI bekerja di kantor isometrik)
-category: media
-weight: 4
-summary: Kantor 3D isometrik berisi agen AI (riset/admin/konten) yang jadwal, tugas, dan laporannya sesuai bisnis pengguna; dasar dunia City Ai.
-triggers: kantor ai, kantor 3d, kantor agen, ai office, office 3d, agen ai kantor, dashboard agen 3d, kantor virtual, visualisasi agen, /kantor[^.!?\n]*?(ai|agen|3d)/i, /(buat|bikin)[^.!?\n]*?kantor/i
+description: "Kantor AI 3D (agen AI bekerja di kantor isometrik)"
 ---
+
+# Kantor AI 3D (agen AI bekerja di kantor isometrik)
+
 # Kantor AI 3 Agen — kantor isometrik 3D untuk agen AI
 
 Tujuan: dalam satu sesi pengguna punya kantor 3D (React + Three.js, bentuk sederhana tanpa model luar, ringan di HP) berisi 3 agen yang nama, tugas, jadwal, dan laporannya sesuai bisnisnya; bisa dibuka di browser dan direkam jadi video. Template MIT ada di `reference/kantor-ai-office/` (salin ke folder kerja; tidak perlu `git clone`).
@@ -38,3 +37,43 @@ Agen sungguhan (cron, n8n, skrip) cukup menulis ulang `src/laporan.json` tiap se
 ## Aturan
 Jangan menulis nominal uang/nomor rekening/data pribadi di `laporan.json` bila video dibagikan; jangan menambah teks atau klaim di layar yang tidak diminta; bentuk 3D tetap sederhana, tanpa aset luar. Selesai = tes lulus, build sukses, dan sudah dilihat di browser.
 Logika inti (`src/office.ts`): `agentDoing(key, hari, jam)` menentukan siapa sedang apa (kerja/laporan/belajar/siaga/pulang) dari `JADWAL`; `officeDesks()` menggabungkannya dengan `laporan.json`. Pola yang sama dipakai dunia **City Ai**.
+
+## Berkas & Subfolder Pendukung (`reference/kantor-ai-office/`)
+- `AGENTS.md`
+- `index.html`
+- `package.json`
+- `README.md`
+- `scripts/rekam.mjs`
+- `scripts/test.mjs`
+- `src/App.tsx`
+- `src/config.ts`
+- `src/gaya/alat.ts`
+- `src/gaya/angkringan.ts`
+- `src/gaya/asli.ts`
+- `src/gaya/bakso.ts`
+- `src/gaya/clay.ts`
+- `src/gaya/daftar.ts`
+- `src/gaya/diorama.ts`
+- `src/gaya/felt.ts`
+- `src/gaya/gedung30.ts`
+- `src/gaya/hologram.ts`
+- `src/gaya/index.ts`
+- `src/gaya/kakilima.ts`
+- `src/gaya/kayu.ts`
+- `src/gaya/menara.ts`
+- `src/gaya/pecellele.ts`
+- `src/gaya/pulau.ts`
+- `src/gaya/stickman.ts`
+- `src/gaya/taman.ts`
+- `src/gaya/tipe.ts`
+- `src/gaya/toko.ts`
+- `src/gaya/vinyl.ts`
+- `src/gaya/voxel.ts`
+- `src/laporan.json`
+- `src/main.tsx`
+- `src/office.ts`
+- `src/OfficeScene.tsx`
+- `src/styles.css`
+- `tsconfig.json`
+- `vite.config.ts`
+

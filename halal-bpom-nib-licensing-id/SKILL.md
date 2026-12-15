@@ -1,11 +1,9 @@
 ---
 name: halal-bpom-nib-licensing-id
-title: Alur Perizinan Usaha Indonesia (OSS NIB, Halal, BPOM & HAKI)
-category: business
-weight: 3
-summary: Panduan praktis legalitas produk & usaha di Indonesia: OSS RBA (NIB/KBLI), Sertifikasi Halal BPJPH (Self-Declare vs Reguler), SPP-IRT/BPOM MD/ML, dan Merek DJKI.
-triggers: oss rba, buat nib, sertifikat halal, bpjph, izin bpom, spp-irt, daftar merek djki, haki merek
+description: "Alur Perizinan Usaha Indonesia (OSS NIB, Halal, BPOM & HAKI)"
 ---
+
+# Alur Perizinan Usaha Indonesia (OSS NIB, Halal, BPOM & HAKI)
 
 # Alur Perizinan Usaha Indonesia (OSS NIB, Halal, BPOM & HAKI)
 

@@ -1,11 +1,9 @@
 ---
 name: audio-dsp-signal-processing
-title: Audio DSP, Digital Filters & Real-Time Signal Processing
-category: code
-weight: 3
-summary: Pemrosesan sinyal audio & DSP presisi: teorema Nyquist, FFT/STFT, desain filter FIR/IIR, pengukuran loudness LUFS, dan pemrosesan real-time bebas glitch.
-triggers: audio dsp, signal processing, fft stft, fir iir filter, lufs loudness, nyquist aliasing, real-time audio
+description: "Audio DSP, Digital Filters & Real-Time Signal Processing"
 ---
+
+# Audio DSP, Digital Filters & Real-Time Signal Processing
 
 # Audio DSP, Digital Filters & Real-Time Signal Processing
 

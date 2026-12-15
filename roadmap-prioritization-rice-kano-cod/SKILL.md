@@ -1,11 +1,9 @@
 ---
 name: roadmap-prioritization-rice-kano-cod
-title: Roadmap Prioritization: RICE, Kano Model & Cost of Delay (WSJF)
-category: business
-weight: 3
-summary: Kerangka prioritas roadmap produk & proyek objektif: skoring RICE, Cost of Delay / WSJF, Kano Model, alokasi portfolio (Now-Next-Later), dan cara menolak permintaan pemangku kepentingan secara elegan.
-triggers: roadmap prioritization, rice score, kano model, cost of delay, wsjf, prioritas fitur, product roadmap, now next later
+description: "Roadmap Prioritization: RICE, Kano Model & Cost of Delay (WSJF)"
 ---
+
+# Roadmap Prioritization: RICE, Kano Model & Cost of Delay (WSJF)
 
 # Roadmap Prioritization: RICE, Kano Model & Cost of Delay (WSJF)
 

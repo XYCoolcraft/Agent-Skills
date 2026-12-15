@@ -1,11 +1,10 @@
 ---
 name: terraform-iac-cloud
-title: Infrastructure as Code (Terraform & OpenTofu)
-category: code
-weight: 2
-summary: Modul reusable, remote state + locking, plan sebelum apply, pemisahan environment, anti-drift.
-triggers: terraform, opentofu, infrastructure as code, iac, tfvars, terraform plan, terraform state, aws terraform, gcp terraform
+description: "Infrastructure as Code (Terraform & OpenTofu)"
 ---
+
+# Infrastructure as Code (Terraform & OpenTofu)
+
 # Infrastructure as Code (Terraform / OpenTofu) yang Aman & Modular
 
 Kelola infrastruktur cloud secara deklaratif, dapat diaudit di Git, dan aman dari kesalahan penghapusan resource produksi.

@@ -1,11 +1,10 @@
 ---
 name: docker-devops
-title: Docker, deploy, dan operasi server
-category: code
-weight: 2
-summary: Dockerfile multi-stage, compose, Nginx/Caddy, systemd, CI, backup, pemantauan.
-triggers: docker, dockerfile, docker compose, deploy, deployment, vps, nginx, caddy, systemd, pm2, ci cd, github actions, server linux, ssl, https, reverse proxy, railway, render.com
+description: "Docker, deploy, dan operasi server"
 ---
+
+# Docker, deploy, dan operasi server
+
 # Docker, Deployment & Operasi Server Produksi
 
 Siapkan konfigurasi container dan deployment yang kecil, cepat di-build, aman (non-root), mudah di-rollback, dan tangguh menghadapi restart server.

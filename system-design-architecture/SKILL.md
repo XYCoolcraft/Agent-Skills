@@ -1,11 +1,9 @@
 ---
 name: system-design-architecture
-title: System Design & Distributed Architecture
-category: code
-weight: 4
-summary: Perancangan arsitektur sistem terdistribusi skala besar: estimasi kapasitas, partisi data, caching, replikasi, konsistensi, dan high availability.
-triggers: system design, arsitektur sistem, distributed system, high availability, sharding, load balancer, back-of-the-envelope, skalabilitas
+description: "System Design & Distributed Architecture"
 ---
+
+# System Design & Distributed Architecture
 
 # System Design & Distributed Architecture
 

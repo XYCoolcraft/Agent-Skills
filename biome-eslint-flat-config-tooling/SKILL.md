@@ -1,11 +1,10 @@
 ---
 name: biome-eslint-flat-config-tooling
-title: Biome, ESLint Flat Config & Monorepo Lint Governance
-category: code
-weight: 3
-summary: Konfigurasi linting & formatting modern: Biome biome.json cepat berbasis Rust, ESLint v9 Flat Config (eslint.config.mjs), type-aware rules, dan pre-commit.
-triggers: biome.json, biomejs, eslint flat config, eslint.config.mjs, typescript-eslint, oxlint, lint-staged, formatter linter
+description: "Biome, ESLint Flat Config & Monorepo Lint Governance"
 ---
+
+# Biome, ESLint Flat Config & Monorepo Lint Governance
+
 # Biome, ESLint Flat Config & Monorepo Lint Governance
 
 Bangun sistem linting dan formatting ultra-cepat yang konsisten di seluruh monorepo tanpa konflik antar-aturan formatter vs linter dan tanpa memperlambat alur kerja developer.

@@ -1,11 +1,9 @@
 ---
 name: embedded-esp32-iot-firmware
-title: Embedded Systems, ESP32 & IoT Firmware
-category: code
-weight: 3
-summary: Pengembangan firmware ESP32/Arduino/STM32 andal: FreeRTOS, MQTT/BLE, manajemen daya deep sleep, OTA update, dan watchdog.
-triggers: esp32, arduino, stm32, firmware, iot, mqtt, freertos, mikrokontroler, sensor
+description: "Embedded Systems, ESP32 & IoT Firmware"
 ---
+
+# Embedded Systems, ESP32 & IoT Firmware
 
 # Embedded Systems, ESP32 & IoT Firmware
 

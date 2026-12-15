@@ -1,11 +1,9 @@
 ---
 name: renewable-energy-solar-pv-sizing
-title: Renewable Energy Engineering & Solar PV System Sizing
-category: general
-weight: 3
-summary: Perancangan sistem PLTS (On-Grid, Hybrid, Off-Grid) berstandar IEC/PUIL: perhitungan PSH & Performance Ratio, sizing array & string MPPT tegangan suhu ekstrem, kapasitas baterai, dan LCOE/ROI.
-triggers: solar pv sizing, plts, photovoltaic, inverter mppt, off grid solar, performance ratio pv, solar battery sizing, pvsyst
+description: "Renewable Energy Engineering & Solar PV System Sizing"
 ---
+
+# Renewable Energy Engineering & Solar PV System Sizing
 
 # Renewable Energy Engineering & Solar PV System Sizing
 

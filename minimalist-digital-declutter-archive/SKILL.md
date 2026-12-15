@@ -1,11 +1,9 @@
 ---
 name: minimalist-digital-declutter-archive
-title: Digital Declutter Minimalis, Strategi Backup 3-2-1 & Pengarsipan Jangka Panjang
-category: general
-weight: 3
-summary: Merapikan kekacauan berkas digital, foto, dan email secara permanen: taksonomi folder datar, konvensi penamaan ISO, strategi backup 3-2-1-1, dan pembersihan notifikasi.
-triggers: digital declutter, backup 3-2-1, merapikan file, arsip digital, bersihkan penyimpanan cloud, inbox zero
+description: "Digital Declutter Minimalis, Strategi Backup 3-2-1 & Pengarsipan Jangka Panjang"
 ---
+
+# Digital Declutter Minimalis, Strategi Backup 3-2-1 & Pengarsipan Jangka Panjang
 
 # Digital Declutter Minimalis, Strategi Backup 3-2-1 & Pengarsipan Jangka Panjang
 

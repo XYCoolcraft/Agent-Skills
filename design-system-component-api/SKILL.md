@@ -1,11 +1,9 @@
 ---
 name: design-system-component-api
-title: Design System Architecture & Component API Design
-category: design
-weight: 3
-summary: Merancang Design System yang tahan lama: API komponen polimorfik/compound, aksesibilitas keyboard, token semantik, dan tata kelola versi.
-triggers: design system, component api, compound component, storybook, radix ui, headless ui, component library
+description: "Design System Architecture & Component API Design"
 ---
+
+# Design System Architecture & Component API Design
 
 # Design System Architecture & Component API Design
 

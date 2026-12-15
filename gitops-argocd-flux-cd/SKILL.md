@@ -1,11 +1,9 @@
 ---
 name: gitops-argocd-flux-cd
-title: ArgoCD & Flux GitOps Continuous Delivery
-category: ops
-weight: 3
-summary: Implementasi GitOps produksi dengan ArgoCD dan Flux v2: App-of-Apps, ApplicationSet, sync waves, drift detection, multi-cluster, dan promosi environment.
-triggers: argocd, fluxcd, flux gitops, gitops, applicationset, sync wave, drift detection, argo rollouts
+description: "ArgoCD & Flux GitOps Continuous Delivery"
 ---
+
+# ArgoCD & Flux GitOps Continuous Delivery
 
 # ArgoCD & Flux GitOps Continuous Delivery
 

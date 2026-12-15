@@ -1,11 +1,10 @@
 ---
 name: editorial-motion-film
-title: Film motion editorial (ilustrasi ukiran, satu warna aksen, penutup merek)
-category: design
-weight: 4
-summary: Gaya video motion putih bersih bergambar ukiran hitam-putih, satu warna aksen, array radial/zoetrope, tipografi kinetik, penutup logo.
-triggers: film motion, motion editorial, video editorial, editorial motion, iklan animasi, video brand, brand film, zoetrope, muybridge, ilustrasi ukiran, engraving, keep thinking, create beyond, video promosi produk ai, animasi merek, sign-off, 9:16 motion, video vertikal animasi
+description: "Film motion editorial (ilustrasi ukiran, satu warna aksen, penutup merek)"
 ---
+
+# Film motion editorial (ilustrasi ukiran, satu warna aksen, penutup merek)
+
 # Film Motion Editorial (Ukiran Hitam-Putih, Aksen Tunggal, Koreografi Zoetrope)
 
 Ciptakan film motion brand bergaya editorial kelas studio (terinspirasi iklan teknologi minimalis seperti Anthropic/Apple/editorial cetak): kanvas putih kertas hangat, ilustrasi ukiran/hatching hitam pekat, **satu warna aksen ikonik**, tipografi serif-editorial tajam, dan transisi mekanis ala zoetrope/Muybridge.

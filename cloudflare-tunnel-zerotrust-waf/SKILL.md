@@ -1,11 +1,9 @@
 ---
 name: cloudflare-tunnel-zerotrust-waf
-title: Cloudflare Tunnel, Zero Trust Access & WAF Rules
-category: security
-weight: 4
-summary: Pengamanan origin dan akses internal dengan Cloudflare Tunnel (cloudflared), Zero Trust Access (IdP/mTLS/WARP), WAF custom rules, dan rate limiting.
-triggers: cloudflare tunnel, cloudflared, cloudflare zero trust, cloudflare access, cloudflare waf, origin certificate, argo tunnel
+description: "Cloudflare Tunnel, Zero Trust Access & WAF Rules"
 ---
+
+# Cloudflare Tunnel, Zero Trust Access & WAF Rules
 
 # Cloudflare Tunnel, Zero Trust Access & WAF Rules
 

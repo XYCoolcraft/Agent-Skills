@@ -1,11 +1,10 @@
 ---
 name: web-performance
-title: Performa web & optimasi
-category: code
-weight: 2
-summary: Core Web Vitals, bundel, gambar, caching, render-blocking, profil.
-triggers: performa web, web performance, lambat, loading lama, optimasi, core web vitals, lighthouse, page speed, lcp, cls, bundle size, kompres gambar, caching, cdn, lazy load
+description: "Performa web & optimasi"
 ---
+
+# Performa web & optimasi
+
 # Optimasi Performa Web & Core Web Vitals
 
 Diagnosis dan percepat situs/aplikasi web secara terukur berbasis profil nyata, dengan target lulus Core Web Vitals (**LCP ≤ 2.5s**, **INP ≤ 200ms**, **CLS ≤ 0.1**) pada perangkat mobile menengah.

@@ -1,11 +1,9 @@
 ---
 name: sentry-error-tracking-profiling
-title: Sentry Error Tracking, Release Health & Profiling
-category: ops
-weight: 3
-summary: Implementasi produksi Sentry: source maps/debug symbols, PII scrubbing, fingerprinting, release health, alerting anti-noise, dan continuous profiling.
-triggers: sentry, sentry.init, source maps sentry, error tracking, sentry profiling, sentry release, crash reporting
+description: "Sentry Error Tracking, Release Health & Profiling"
 ---
+
+# Sentry Error Tracking, Release Health & Profiling
 
 # Sentry Error Tracking, Release Health & Profiling
 

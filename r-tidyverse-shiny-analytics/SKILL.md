@@ -1,11 +1,9 @@
 ---
 name: r-tidyverse-shiny-analytics
-title: R Statistical Computing, Tidyverse, Tidymodels & Production Shiny
-category: data
-weight: 3
-summary: Analitik statistik & aplikasi web interaktif dengan R modern: dplyr/data.table, ggplot2 publikasi, tidymodels, arsitektur Shiny modular (golem/bslib/async), dan manajemen lingkungan renv.
-triggers: r tidyverse, shiny app, ggplot2, tidymodels, dplyr, data.table, r statistics, golem shiny
+description: "R Statistical Computing, Tidyverse, Tidymodels & Production Shiny"
 ---
+
+# R Statistical Computing, Tidyverse, Tidymodels & Production Shiny
 
 # R Statistical Computing, Tidyverse, Tidymodels & Production Shiny
 

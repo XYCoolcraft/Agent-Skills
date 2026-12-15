@@ -1,11 +1,9 @@
 ---
 name: conflict-resolution-difficult-conversations
-title: Conflict Resolution, Mediasi Tim & Difficult Conversations
-category: business
-weight: 3
-summary: Playbook menyelesaikan konflik kerja, gesekan antar-divisi, dan percakapan sulit (kinerja rendah, PHK, komplain berat): kerangka SBI, NVC, Crucial Conversations, dan protokol mediasi.
-triggers: conflict resolution, konflik tim, difficult conversations, feedback karyawan, mediasi konflik, crucial conversations, sbi feedback
+description: "Conflict Resolution, Mediasi Tim & Difficult Conversations"
 ---
+
+# Conflict Resolution, Mediasi Tim & Difficult Conversations
 
 # Conflict Resolution, Mediasi Tim & Difficult Conversations
 

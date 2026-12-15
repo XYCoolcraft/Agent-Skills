@@ -1,11 +1,9 @@
 ---
 name: market-sizing-tam-sam-som-intel
-title: Market Sizing (TAM/SAM/SOM) & Competitive Intelligence
-category: business
-weight: 3
-summary: Metodologi riset ukuran pasar bottom-up & top-down (TAM/SAM/SOM) yang tahan uji investor, plus kerangka Competitive Intelligence (Battlecards, Win/Loss Analysis, Feature-Price Matrix).
-triggers: market sizing, tam sam som, riset pasar, analisis kompetitor, competitive intelligence, battlecard sales, pangsa pasar
+description: "Market Sizing (TAM/SAM/SOM) & Competitive Intelligence"
 ---
+
+# Market Sizing (TAM/SAM/SOM) & Competitive Intelligence
 
 # Market Sizing (TAM/SAM/SOM) & Competitive Intelligence
 

@@ -1,11 +1,9 @@
 ---
 name: llm-cost-caching-optimization
-title: LLM Cost, Latency & Prompt Caching Optimization
-category: ai
-weight: 3
-summary: Optimasi biaya dan latensi aplikasi LLM produksi: prefix prompt caching, semantic caching, model routing berjenjang, dan kompresi konteks.
-triggers: llm cost, prompt caching, hemat token, optimasi biaya ai, model routing, semantic cache, ttft latency
+description: "LLM Cost, Latency & Prompt Caching Optimization"
 ---
+
+# LLM Cost, Latency & Prompt Caching Optimization
 
 # LLM Cost, Latency & Prompt Caching Optimization
 

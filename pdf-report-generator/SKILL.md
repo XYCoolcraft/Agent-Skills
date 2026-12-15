@@ -1,11 +1,10 @@
 ---
 name: pdf-report-generator
-title: Pembuatan Dokumen PDF Profesional & Print Layout
-category: office
-weight: 3
-summary: Desain HTML→PDF (@page, margin, header/footer, pagination), ReportLab/WeasyPrint, tabel rapi, cek visual.
-triggers: buat pdf, bikin pdf, generate pdf, laporan pdf, export pdf, ekspor pdf, invoice pdf, proposal pdf, weasyprint, reportlab, html to pdf, print css
+description: "Pembuatan Dokumen PDF Profesional & Print Layout"
 ---
+
+# Pembuatan Dokumen PDF Profesional & Print Layout
+
 # Pembuatan Dokumen PDF Profesional (Layout Cetak & Paginasi Bersih)
 
 Hasilkan PDF siap cetak maupun dibagikan secara digital dengan tipografi tajam, hierarki warna terkendali, margin lega, dan nol tabel terpotong canggung di tengah halaman.

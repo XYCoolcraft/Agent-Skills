@@ -1,11 +1,10 @@
 ---
 name: cli-tool-builder
-title: Membangun alat CLI
-category: code
-weight: 2
-summary: Argumen, subperintah, bantuan, kode keluar, stdin/stdout, warna, instalasi.
-triggers: cli, command line, command-line, terminal tool, alat baris perintah, script bash, shell script, argparse, commander, npm bin, perintah terminal, buat cli, buat script
+description: "Membangun alat CLI"
 ---
+
+# Membangun alat CLI
+
 # Membangun Alat Baris Perintah (CLI) Berstandar Produksi
 
 Rancang CLI (Node.js, Python, Bash, Go, atau Rust) yang mengikuti konvensi UNIX/POSIX, nyaman untuk manusia, sekaligus bersih untuk di-pipe ke skrip otomasi.

@@ -1,11 +1,9 @@
 ---
 name: powerbi-dax-data-modeling
-title: Power BI Star Schema Data Modeling & Advanced DAX
-category: data
-weight: 3
-summary: Rekayasa analitik Power BI berkinerja tinggi: Star Schema VertiPaq, evaluasi Filter vs Row Context, CALCULATE/Time Intelligence, Calculation Groups, dan optimasi DAX Studio.
-triggers: power bi, dax, star schema, vertipaq, calculate dax, time intelligence, power query, dax studio
+description: "Power BI Star Schema Data Modeling & Advanced DAX"
 ---
+
+# Power BI Star Schema Data Modeling & Advanced DAX
 
 # Power BI Star Schema Data Modeling & Advanced DAX
 

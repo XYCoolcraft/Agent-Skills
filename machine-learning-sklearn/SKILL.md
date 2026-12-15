@@ -1,11 +1,10 @@
 ---
 name: machine-learning-sklearn
-title: Machine Learning Tabular (Scikit-Learn, XGBoost & Evaluasi)
-category: code
-weight: 3
-summary: Pipeline anti-data-leakage, cross-validation, feature engineering, metrik imbalanced, interpretabilitas.
-triggers: machine learning, scikit-learn, sklearn, xgboost, lightgbm, catboost, klasifikasi, prediksi ml, random forest, cross validation, feature engineering, model prediksi
+description: "Machine Learning Tabular (Scikit-Learn, XGBoost & Evaluasi)"
 ---
+
+# Machine Learning Tabular (Scikit-Learn, XGBoost & Evaluasi)
+
 # Pipeline Machine Learning Tabular Anti-Leakage
 
 Bangun model ML tabular (klasifikasi, regresi, peramalan, clustering) yang generalisasinya nyata di data baru—bukan skor palsu akibat *data leakage*.

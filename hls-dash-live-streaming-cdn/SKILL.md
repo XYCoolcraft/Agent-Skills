@@ -1,11 +1,9 @@
 ---
 name: hls-dash-live-streaming-cdn
-title: Video Streaming Pipeline (HLS, DASH, ABR & CDN)
-category: media
-weight: 3
-summary: Arsitektur streaming video VOD dan Live skala besar: FFmpeg ABR encoding ladder, HLS/CMAF segmentasi, CDN caching, dan proteksi signed URL.
-triggers: hls streaming, m3u8, dash video, abr ladder, live streaming rtmp, cmaf, video vod cdn, hls.js
+description: "Video Streaming Pipeline (HLS, DASH, ABR & CDN)"
 ---
+
+# Video Streaming Pipeline (HLS, DASH, ABR & CDN)
 
 # Video Streaming Pipeline (HLS, DASH, ABR & CDN)
 

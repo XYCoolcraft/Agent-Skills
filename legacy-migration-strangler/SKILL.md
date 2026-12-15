@@ -1,11 +1,9 @@
 ---
 name: legacy-migration-strangler
-title: Legacy System Migration & Zero-Downtime Cutover
-category: code
-weight: 3
-summary: Strategi migrasi sistem legacy tanpa downtime: Strangler Fig, Expand-and-Contract schema DB, dual-write, shadow traffic, dan rollback aman.
-triggers: legacy migration, strangler fig, zero downtime migration, migrasi database, expand and contract, dual write, migrasi sistem lama
+description: "Legacy System Migration & Zero-Downtime Cutover"
 ---
+
+# Legacy System Migration & Zero-Downtime Cutover
 
 # Legacy System Migration & Zero-Downtime Cutover
 

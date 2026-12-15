@@ -1,11 +1,9 @@
 ---
 name: llm-alignment-dpo-rlhf-grpo
-title: LLM Post-Training & Alignment (SFT, DPO, ORPO, GRPO)
-category: ai
-weight: 3
-summary: Fine-tuning & alignment LLM modern: LoRA/QLoRA SFT, Direct Preference Optimization (DPO), SimPO/ORPO, dan Group Relative Policy Optimization (GRPO) berbasis reward terverifikasi.
-triggers: dpo, rlhf, grpo, alignment fine tuning, lora qlora, trl sft, preference optimization, post training llm
+description: "LLM Post-Training & Alignment (SFT, DPO, ORPO, GRPO)"
 ---
+
+# LLM Post-Training & Alignment (SFT, DPO, ORPO, GRPO)
 
 # LLM Post-Training & Alignment (SFT, DPO, ORPO, GRPO)
 

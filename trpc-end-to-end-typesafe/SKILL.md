@@ -1,11 +1,9 @@
 ---
 name: trpc-end-to-end-typesafe
-title: tRPC End-to-End Type-Safe API Architecture
-category: code
-weight: 3
-summary: Arsitektur API TypeScript end-to-end dengan tRPC v11: modular routers, middleware Auth/RBAC, Zod validation, SuperJSON, React Query hydration, dan optimasi batching.
-triggers: trpc, createtrpcrouter, protectedprocedure, trpc middleware, end to end type safety, superjson, trpc batching
+description: "tRPC End-to-End Type-Safe API Architecture"
 ---
+
+# tRPC End-to-End Type-Safe API Architecture
 
 # tRPC End-to-End Type-Safe API Architecture
 

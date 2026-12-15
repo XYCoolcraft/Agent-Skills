@@ -1,11 +1,9 @@
 ---
 name: game-multiplayer-netcode
-title: Multiplayer Game Netcode & Real-Time Synchronization
-category: code
-weight: 3
-summary: Arsitektur netcode game multiplayer responsif dan anti-cheat: authoritative server, client-side prediction, reconciliation, interpolation, dan lag compensation.
-triggers: netcode, multiplayer game, client side prediction, server reconciliation, lag compensation, tick rate, game server
+description: "Multiplayer Game Netcode & Real-Time Synchronization"
 ---
+
+# Multiplayer Game Netcode & Real-Time Synchronization
 
 # Multiplayer Game Netcode & Real-Time Synchronization
 

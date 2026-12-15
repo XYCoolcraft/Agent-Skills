@@ -1,11 +1,9 @@
 ---
 name: motion-graphics-ae-rive-pipeline
-title: Motion Graphics Pipeline (After Effects, Lottie & Rive)
-category: design
-weight: 3
-summary: Pipeline motion graphics modern untuk brand dan produk digital: 12 prinsip animasi, kurva easing, workflow After Effects ke Lottie/Bodymovin, dan state machine Rive.
-triggers: motion graphics, after effects, animasi rive, lottie animation, motion design, bodymovin
+description: "Motion Graphics Pipeline (After Effects, Lottie & Rive)"
 ---
+
+# Motion Graphics Pipeline (After Effects, Lottie & Rive)
 
 # Motion Graphics Pipeline (After Effects, Lottie & Rive)
 

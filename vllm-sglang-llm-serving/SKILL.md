@@ -1,11 +1,9 @@
 ---
 name: vllm-sglang-llm-serving
-title: vLLM & SGLang High-Throughput LLM Serving
-category: ai
-weight: 3
-summary: Arsitektur serving LLM produksi berlatensi rendah: PagedAttention, RadixAttention, continuous batching, tensor parallelism, kuantisasi FP8/AWQ, dan observability SLO.
-triggers: vllm, sglang, pagedattention, radixattention, llm serving, continuous batching, tensor parallel, speculative decoding
+description: "vLLM & SGLang High-Throughput LLM Serving"
 ---
+
+# vLLM & SGLang High-Throughput LLM Serving
 
 # vLLM & SGLang High-Throughput LLM Serving
 

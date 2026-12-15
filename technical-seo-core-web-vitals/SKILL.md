@@ -1,11 +1,9 @@
 ---
 name: technical-seo-core-web-vitals
-title: Technical SEO Engineering & Core Web Vitals
-category: code
-weight: 4
-summary: Rekayasa SEO teknis mendalam: crawlability, JS rendering/SSR, canonicalization, hreflang, schema JSON-LD rich results, dan optimasi LCP/INP/CLS.
-triggers: technical seo, core web vitals, lcp inp cls, crawl budget, canonical seo, schema json-ld, robots sitemap seo
+description: "Technical SEO Engineering & Core Web Vitals"
 ---
+
+# Technical SEO Engineering & Core Web Vitals
 
 # Technical SEO Engineering & Core Web Vitals
 

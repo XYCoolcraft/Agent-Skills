@@ -1,11 +1,10 @@
 ---
 name: progressive-enhancement-zero-js
-title: Progressive Enhancement, HTML-First & Zero-JS Fallbacks
-category: code
-weight: 3
-summary: Arsitektur web tangguh berprinsip HTML-first: native HTML5/CSS primitives (<dialog>, Popover API, <details>), form server fallback, dan resilient feature layering.
-triggers: progressive enhancement, zero-js fallback, popover api, html dialog element, details accordion, html-first, no-js fallback, resilient web design
+description: "Progressive Enhancement, HTML-First & Zero-JS Fallbacks"
 ---
+
+# Progressive Enhancement, HTML-First & Zero-JS Fallbacks
+
 # Progressive Enhancement, HTML-First & Zero-JS Fallbacks
 
 Bangun fitur web yang tetap berfungsi pada lapisan dasar (HTML semantik + HTTP form + CSS) bahkan saat JavaScript gagal diunduh, terblokir jaringan korporat, atau lambat di ponsel murah — lalu tingkatkan (*enhance*) secara halus dengan JS saat tersedia.

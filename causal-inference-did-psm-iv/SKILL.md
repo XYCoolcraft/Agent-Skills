@@ -1,11 +1,9 @@
 ---
 name: causal-inference-did-psm-iv
-title: Causal Inference: DiD, PSM, Instrumental Variables & DAGs
-category: data
-weight: 3
-summary: Estimasi dampak kausal pada data observasional saat A/B test mustahil: Structural Causal Models (DAG), Difference-in-Differences, Propensity Score Matching/IPW, IV/2SLS, dan Synthetic Control.
-triggers: causal inference, difference in differences, propensity score matching, instrumental variable, synthetic control, dowhy, dag causal, 2sls
+description: "Causal Inference: DiD, PSM, Instrumental Variables & DAGs"
 ---
+
+# Causal Inference: DiD, PSM, Instrumental Variables & DAGs
 
 # Causal Inference: DiD, PSM, Instrumental Variables & DAGs
 

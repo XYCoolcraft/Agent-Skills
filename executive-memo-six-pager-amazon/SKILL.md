@@ -1,11 +1,9 @@
 ---
 name: executive-memo-six-pager-amazon
-title: Executive Memo Writing & 6-Pager Narrative (Amazon Style)
-category: business
-weight: 3
-summary: Playbook penulisan dokumen keputusan eksekutif bergaya Amazon (6-Pager Narrative Memo, PR/FAQ Working Backwards, & 1-Pager Brief) yang jernih, berbasis data, dan bebas kata-kata kabur.
-triggers: executive memo, 6 pager amazon, pr faq, memo eksekutif, working backwards, narasi bisnis, proposal direksi
+description: "Executive Memo Writing & 6-Pager Narrative (Amazon Style)"
 ---
+
+# Executive Memo Writing & 6-Pager Narrative (Amazon Style)
 
 # Executive Memo Writing & 6-Pager Narrative (Amazon Style)
 

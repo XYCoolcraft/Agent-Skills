@@ -1,11 +1,9 @@
 ---
 name: saml2-enterprise-sso-federation
-title: SAML 2.0 Enterprise SSO Federation & Hardening
-category: security
-weight: 4
-summary: Implementasi Service Provider (SP) SAML 2.0 untuk B2B Enterprise SSO (Okta, Entra ID, ADFS): XML signature validation, anti-XSW, JIT provisioning, SCIM, dan cert rotation.
-triggers: saml, saml 2.0, enterprise sso, idp metadata, acs url, xml signature wrapping, scim provisioning, okta saml
+description: "SAML 2.0 Enterprise SSO Federation & Hardening"
 ---
+
+# SAML 2.0 Enterprise SSO Federation & Hardening
 
 # SAML 2.0 Enterprise SSO Federation & Hardening
 

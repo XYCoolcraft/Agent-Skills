@@ -1,11 +1,10 @@
 ---
 name: mapbox-deckgl-geospatial-layers
-title: Mapbox GL JS, MapLibre & Deck.gl WebGL Data Layers
-category: code
-weight: 3
-summary: Visualisasi peta WebGL performa tinggi dengan MapLibre/Mapbox GL JS dan Deck.gl: vector tiles (MVT/PMTiles), MapboxOverlay interleaved, clustering, dan GPU layers.
-triggers: mapbox gl js, maplibre gl, deck.gl, deckgl, pmtiles, vector tiles, MapboxOverlay, geospatial webgl
+description: "Mapbox GL JS, MapLibre & Deck.gl WebGL Data Layers"
 ---
+
+# Mapbox GL JS, MapLibre & Deck.gl WebGL Data Layers
+
 # Mapbox GL JS, MapLibre & Deck.gl WebGL Data Layers
 
 Bangun peta interaktif dan visualisasi data geospasial skala ratusan ribu hingga jutaan titik/poligon di browser dengan **MapLibre GL JS / Mapbox GL JS** dan **Deck.gl** berakselerasi WebGL2/WebGPU.

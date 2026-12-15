@@ -1,11 +1,10 @@
 ---
 name: pwa-offline-first
-title: Progressive Web App (PWA) & Offline-First
-category: code
-weight: 2
-summary: Web App Manifest, Service Worker, strategi cache Workbox, IndexedDB, sinkronisasi offline, instalabilitas.
-triggers: service worker, offline first, offline-first, web app manifest, manifest.json, workbox, indexeddb, installable web app, cache storage, background sync
+description: "Progressive Web App (PWA) & Offline-First"
 ---
+
+# Progressive Web App (PWA) & Offline-First
+
 # Membangun Progressive Web App (PWA) & Arsitektur Offline-First
 
 Ubah aplikasi web menjadi pengalaman setara aplikasi native yang dapat diinstal, terbuka instan, dan tetap berguna meski sinyal internet putus.

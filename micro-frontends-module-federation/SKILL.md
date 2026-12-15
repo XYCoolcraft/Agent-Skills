@@ -1,11 +1,10 @@
 ---
 name: micro-frontends-module-federation
-title: Micro-Frontends & Module Federation v2 Architecture
-category: code
-weight: 3
-summary: Arsitektur Micro-Frontends produksi dengan Module Federation v2: host/remote contract, shared singleton dependencies, CSS isolation, fallback, dan versioning.
-triggers: micro-frontends, micro frontends, module federation, mf v2, ModuleFederationPlugin, remoteEntry, shared singleton, federation runtime
+description: "Micro-Frontends & Module Federation v2 Architecture"
 ---
+
+# Micro-Frontends & Module Federation v2 Architecture
+
 # Micro-Frontends & Module Federation v2 Architecture
 
 Pisahkan pengembangan dan deployment aplikasi web berskala multi-tim secara independen dengan **Module Federation v2** (`@module-federation/enhanced` / Rspack / Vite) sambil menjaga performa bundle, konsistensi UX, dan isolasi kegagalan.

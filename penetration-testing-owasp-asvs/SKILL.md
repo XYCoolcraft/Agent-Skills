@@ -1,11 +1,9 @@
 ---
 name: penetration-testing-owasp-asvs
-title: Defensive Web Security Audit & OWASP ASVS Verification
-category: security
-weight: 4
-summary: Audit keamanan aplikasi web defensif berbasis OWASP ASVS L2/L3: deteksi & remediasi BOLA/IDOR, SSRF, XSS, CSRF, SSTI, dan deserialization.
-triggers: owasp asvs, security audit, ssrf, idor, bola, xss remediation, csrf protection, ssti, audit keamanan web
+description: "Defensive Web Security Audit & OWASP ASVS Verification"
 ---
+
+# Defensive Web Security Audit & OWASP ASVS Verification
 
 # Defensive Web Security Audit & OWASP ASVS Verification
 

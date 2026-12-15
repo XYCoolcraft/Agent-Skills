@@ -1,11 +1,9 @@
 ---
 name: culinary-recipe-dev-food-costing
-title: Pengembangan Resep Kuliner, Standarisasi Gramasi & Food Costing HPP
-category: general
-weight: 3
-summary: Merancang resep kuliner skala rumahan hingga kafe/UMKM F&B: standarisasi gramasi & Baker's Percentage, keseimbangan 5 rasa, hitung HPP/Yield Factor, dan penetapan harga jual.
-triggers: resep kuliner, food costing, hitung hpp makanan, standarisasi resep, harga jual kuliner, baker percentage
+description: "Pengembangan Resep Kuliner, Standarisasi Gramasi & Food Costing HPP"
 ---
+
+# Pengembangan Resep Kuliner, Standarisasi Gramasi & Food Costing HPP
 
 # Pengembangan Resep Kuliner, Standarisasi Gramasi & Food Costing HPP
 

@@ -1,11 +1,9 @@
 ---
 name: grpc-protobuf-services
-title: gRPC & Protocol Buffers Engineering
-category: code
-weight: 3
-summary: Desain layanan gRPC dan skema Protobuf yang tahan evolusi: backward compatibility, streaming RPC, deadlines, interceptors, dan error codes.
-triggers: grpc, protobuf, protocol buffers, .proto, buf.yaml, connectrpc, bidirectional streaming
+description: "gRPC & Protocol Buffers Engineering"
 ---
+
+# gRPC & Protocol Buffers Engineering
 
 # gRPC & Protocol Buffers Engineering
 

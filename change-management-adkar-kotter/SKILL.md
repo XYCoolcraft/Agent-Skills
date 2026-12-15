@@ -1,11 +1,9 @@
 ---
 name: change-management-adkar-kotter
-title: Organizational Change Management (ADKAR & Kotter 8-Step)
-category: business
-weight: 3
-summary: Playbook manajemen perubahan organisasi (transformasi digital, ERP, restrukturisasi, budaya kerja): kerangka Prosci ADKAR, Kotter 8-Step, peta pemangku kepentingan, dan penanganan resistensi.
-triggers: change management, manajemen perubahan, adkar, kotter 8 step, transformasi organisasi, resistensi perubahan, adopsi erp
+description: "Organizational Change Management (ADKAR & Kotter 8-Step)"
 ---
+
+# Organizational Change Management (ADKAR & Kotter 8-Step)
 
 # Organizational Change Management (ADKAR & Kotter 8-Step)
 

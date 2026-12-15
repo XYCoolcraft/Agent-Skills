@@ -1,11 +1,9 @@
 ---
 name: structured-outputs-constrained-decoding
-title: Structured Outputs, Constrained Decoding & Grammar-Guided Generation
-category: ai
-weight: 3
-summary: Menjamin output LLM 100% valid secara sintaksis dan skema: JSON Schema constrained decoding, CFG/GBNF, XGrammar/Outlines, Instructor retry, dan mitigasi distorsi penalaran.
-triggers: structured output, constrained decoding, json schema llm, outlines, xgrammar, instructor pydantic, gbnf grammar
+description: "Structured Outputs, Constrained Decoding & Grammar-Guided Generation"
 ---
+
+# Structured Outputs, Constrained Decoding & Grammar-Guided Generation
 
 # Structured Outputs, Constrained Decoding & Grammar-Guided Generation
 

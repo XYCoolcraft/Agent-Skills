@@ -1,11 +1,9 @@
 ---
 name: oncall-pagerduty-alertmanager
-title: PagerDuty, Alertmanager & On-Call Routing Engineering
-category: ops
-weight: 3
-summary: Desain sistem on-call berkelanjutan: Prometheus Alertmanager routing/inhibition/silences, PagerDuty escalation policy, SLO burn-rate alerts, dan runbook.
-triggers: pagerduty, alertmanager, on-call, escalation policy, burn rate alert, alert fatigue, opsgenie, inhibition rule
+description: "PagerDuty, Alertmanager & On-Call Routing Engineering"
 ---
+
+# PagerDuty, Alertmanager & On-Call Routing Engineering
 
 # PagerDuty, Alertmanager & On-Call Routing Engineering
 

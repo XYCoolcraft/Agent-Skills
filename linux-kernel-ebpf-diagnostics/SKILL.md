@@ -1,11 +1,9 @@
 ---
 name: linux-kernel-ebpf-diagnostics
-title: Deep Linux Systems Troubleshooting & eBPF Diagnostics
-category: ops
-weight: 4
-summary: Diagnosa performa dan insiden server Linux tingkat mendalam: USE Method, perf, strace, bpftrace, OOM killer, cgroups v2, dan I/O bottleneck.
-triggers: ebpf, bpftrace, strace, perf linux, oom killer, load average tinggi, iowait, cgroups, linux troubleshooting
+description: "Deep Linux Systems Troubleshooting & eBPF Diagnostics"
 ---
+
+# Deep Linux Systems Troubleshooting & eBPF Diagnostics
 
 # Deep Linux Systems Troubleshooting & eBPF Diagnostics
 

@@ -1,11 +1,10 @@
 ---
 name: word-docx-builder
-title: Pembuatan Dokumen Word (.docx) Profesional
-category: office
-weight: 3
-summary: python-docx / docx.js, heading styles asli, tabel terformat, header/footer nomor halaman, daftar isi.
-triggers: buat word, bikin word, file docx, .docx, dokumen word, python-docx, microsoft word, proposal word, makalah docx, laporan word
+description: "Pembuatan Dokumen Word (.docx) Profesional"
 ---
+
+# Pembuatan Dokumen Word (.docx) Profesional
+
 # Pembuatan Dokumen Microsoft Word (.docx) Berstandar Publikasi
 
 Bangun berkas `.docx` yang rapi saat dibuka di Microsoft Word, LibreOffice, maupun Google Docs—menggunakan style asli Word agar mudah diedit ulang oleh pengguna.

@@ -1,11 +1,10 @@
 ---
 name: react-hook-form-zod-validation
-title: React Hook Form & Zod Schema-Driven Form Engineering
-category: code
-weight: 3
-summary: Arsitektur form React performa tinggi: uncontrolled inputs, zodResolver, useFieldArray dinamis, validasi lintas-field, server error mapping, dan a11y.
-triggers: react hook form, zodResolver, useForm, useFieldArray, react-hook-form, zod schema form, form validation react, superRefine
+description: "React Hook Form & Zod Schema-Driven Form Engineering"
 ---
+
+# React Hook Form & Zod Schema-Driven Form Engineering
+
 # React Hook Form & Zod Schema-Driven Form Engineering
 
 Bangun form kompleks (checkout, onboarding, invoice multi-item) dengan zero re-render per ketikan tombol, validasi skema tunggal yang bisa dipakai ulang di frontend & backend, dan aksesibilitas penuh.

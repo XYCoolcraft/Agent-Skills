@@ -1,11 +1,9 @@
 ---
 name: bisnis-fnb-kafe-unit-economics
-title: Bisnis F&B & Kafe: Unit Economics, Food Cost & Menu Engineering
-category: business
-weight: 3
-summary: Playbook operasional & profitabilitas restoran/kafe: Prime Cost (Food + Labor), Menu Engineering Matrix (BCG), strategi pricing ojol (GoFood/GrabFood), dan kontrol waste dapur.
-triggers: bisnis kafe, bisnis fnb, food cost, menu engineering, prime cost, gofood grabfood, operasional restoran, hpp makanan
+description: "Bisnis F&B & Kafe: Unit Economics, Food Cost & Menu Engineering"
 ---
+
+# Bisnis F&B & Kafe: Unit Economics, Food Cost & Menu Engineering
 
 # Bisnis F&B & Kafe: Unit Economics, Food Cost & Menu Engineering
 

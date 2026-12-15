@@ -1,11 +1,9 @@
 ---
 name: cassandra-scylladb-wide-column
-title: Apache Cassandra & ScyllaDB Wide-Column Data Modeling
-category: data
-weight: 3
-summary: Pemodelan data query-first untuk Cassandra/ScyllaDB: partition key, clustering key, menghindari hot partition & tombstone, consistency level, dan compaction.
-triggers: cassandra, scylladb, wide column, cql, partition key, tombstone, compaction, quorum cassandra
+description: "Apache Cassandra & ScyllaDB Wide-Column Data Modeling"
 ---
+
+# Apache Cassandra & ScyllaDB Wide-Column Data Modeling
 
 # Apache Cassandra & ScyllaDB Wide-Column Data Modeling
 

@@ -1,11 +1,9 @@
 ---
 name: music-theory-harmony-arrangement
-title: Music Theory, Functional Harmony & Multi-Instrument Arrangement
-category: media
-weight: 3
-summary: Teori musik terapan, harmoni fungsional & modal, voice leading, progresi akor ekspresif, serta aransemen multi-instrumen tanpa bentrok frekuensi.
-triggers: teori musik, progresi akor, aransemen musik, harmoni musik, voice leading, orkestrasi
+description: "Music Theory, Functional Harmony & Multi-Instrument Arrangement"
 ---
+
+# Music Theory, Functional Harmony & Multi-Instrument Arrangement
 
 # Music Theory, Functional Harmony & Multi-Instrument Arrangement
 

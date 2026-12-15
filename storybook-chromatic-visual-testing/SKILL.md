@@ -1,11 +1,10 @@
 ---
 name: storybook-chromatic-visual-testing
-title: Storybook, Interaction Testing & Chromatic Visual Regression
-category: code
-weight: 3
-summary: Setup Storybook 8+ produksi: CSF3 stories, play() interaction tests, addon a11y, MSW mocking, dan Chromatic visual regression di CI.
-triggers: storybook, chromatic, csf3, storybook play function, visual regression testing, storybook a11y, storybook msw, autodocs
+description: "Storybook, Interaction Testing & Chromatic Visual Regression"
 ---
+
+# Storybook, Interaction Testing & Chromatic Visual Regression
+
 # Storybook, Interaction Testing & Chromatic Visual Regression
 
 Jadikan Storybook bukan sekadar katalog komponen statis, melainkan *living specification* dan gerbang kualitas otomatis untuk interaksi, aksesibilitas, dan regresi visual di CI/CD.

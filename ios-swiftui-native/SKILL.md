@@ -1,11 +1,10 @@
 ---
 name: ios-swiftui-native
-title: Aplikasi iOS Native (Swift & SwiftUI)
-category: code
-weight: 3
-summary: SwiftUI, @Observable, Swift Concurrency async/await, SwiftData, Human Interface Guidelines Apple.
-triggers: swiftui, swift, ios app, aplikasi ios, xcode, swiftdata, uikit, apple hig
+description: "Aplikasi iOS Native (Swift & SwiftUI)"
 ---
+
+# Aplikasi iOS Native (Swift & SwiftUI)
+
 # Pengembangan Aplikasi iOS Native dengan Swift & SwiftUI
 
 Bangun aplikasi iOS yang terasa benar-benar native mengikuti Apple Human Interface Guidelines (HIG), aman memori, dan bersih menggunakan Swift modern.

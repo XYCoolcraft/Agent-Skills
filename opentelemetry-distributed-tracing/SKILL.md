@@ -1,11 +1,9 @@
 ---
 name: opentelemetry-distributed-tracing
-title: OpenTelemetry Distributed Tracing & Collector Ops
-category: ops
-weight: 3
-summary: Instrumentasi vendor-neutral OpenTelemetry (OTLP, W3C TraceContext, SDK) dan arsitektur OTel Collector produksi (batch, memory_limiter, tail_sampling).
-triggers: opentelemetry, otel, otel collector, distributed tracing, otlp, traceparent, tail sampling, span
+description: "OpenTelemetry Distributed Tracing & Collector Ops"
 ---
+
+# OpenTelemetry Distributed Tracing & Collector Ops
 
 # OpenTelemetry Distributed Tracing & Collector Ops
 

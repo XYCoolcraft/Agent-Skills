@@ -1,11 +1,9 @@
 ---
 name: disaster-preparedness-emergency-kit
-title: Kesiapsiagaan Bencana, Tas Siaga (Go-Bag) & Rencana Evakuasi Keluarga
-category: general
-weight: 3
-summary: Perencanaan kesiapsiagaan bencana praktis untuk konteks Indonesia (gempa, banjir, kebakaran, gunung api): isi Tas Siaga 72 jam, protokol komunikasi keluarga, dan mitigasi rumah.
-triggers: tas siaga bencana, go bag, kesiapsiagaan gempa, rencana evakuasi keluarga, emergency kit, mitigasi banjir
+description: "Kesiapsiagaan Bencana, Tas Siaga (Go-Bag) & Rencana Evakuasi Keluarga"
 ---
+
+# Kesiapsiagaan Bencana, Tas Siaga (Go-Bag) & Rencana Evakuasi Keluarga
 
 # Kesiapsiagaan Bencana, Tas Siaga (Go-Bag) & Rencana Evakuasi Keluarga
 

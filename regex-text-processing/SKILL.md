@@ -1,11 +1,10 @@
 ---
 name: regex-text-processing
-title: Regex & pemrosesan teks
-category: code
-weight: 1
-summary: Pola regex benar dan aman, parsing teks, ekstraksi, normalisasi Unicode.
-triggers: regex, regular expression, ekspresi reguler, parsing teks, ekstrak teks, scraping teks, parse log, text processing, normalisasi teks, split teks, cari pola
+description: "Regex & pemrosesan teks"
 ---
+
+# Regex & pemrosesan teks
+
 # Regular Expression & Pemrosesan Teks yang Presisi dan Aman
 
 Tulis pola regex dan parser teks yang akurat, mudah dibaca, mendukung Unicode, dan aman dari serangan *ReDoS* (catastrophic backtracking).

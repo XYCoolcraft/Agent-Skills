@@ -1,11 +1,9 @@
 ---
 name: competitive-exam-utbk-cpns-bumn
-title: Strategi Ujian Kompetitif Indonesia (UTBK-SNBT, CPNS & Rekrutmen BUMN)
-category: general
-weight: 3
-summary: Strategi sistematis menaklukkan ujian seleksi nasional (UTBK-SNBT IRT, SKD/SKB CPNS CAT, dan TKD/AKHLAK BUMN): analisis bobot, manajemen detik/soal, dan tryout review.
-triggers: utbk snbt, persiapan cpns, skd twk tiu tkp, tes bumn, akhlak bumn, strategi ujian nasional
+description: "Strategi Ujian Kompetitif Indonesia (UTBK-SNBT, CPNS & Rekrutmen BUMN)"
 ---
+
+# Strategi Ujian Kompetitif Indonesia (UTBK-SNBT, CPNS & Rekrutmen BUMN)
 
 # Strategi Ujian Kompetitif Indonesia (UTBK-SNBT, CPNS & Rekrutmen BUMN)
 

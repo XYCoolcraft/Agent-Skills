@@ -1,11 +1,9 @@
 ---
 name: graph-neural-networks-pyg-dgl
-title: Graph Neural Networks (PyG/DGL) & Relational Deep Learning
-category: ai
-weight: 3
-summary: Pemodelan data graf & relasional dengan PyTorch Geometric: GCN/GraphSAGE/GATv2/HeteroGNN, mini-batch NeighborLoader, link prediction negatif, dan mitigasi over-smoothing & leakage.
-triggers: graph neural network, gnn, pytorch geometric, pyg, dgl, graphsage, gatv2, link prediction, heterognn
+description: "Graph Neural Networks (PyG/DGL) & Relational Deep Learning"
 ---
+
+# Graph Neural Networks (PyG/DGL) & Relational Deep Learning
 
 # Graph Neural Networks (PyG/DGL) & Relational Deep Learning
 

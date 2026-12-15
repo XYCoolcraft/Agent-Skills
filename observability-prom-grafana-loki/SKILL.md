@@ -1,11 +1,9 @@
 ---
 name: observability-prom-grafana-loki
-title: Prometheus, Grafana, Loki & Tempo (LGTM Stack)
-category: ops
-weight: 3
-summary: Desain dan tuning LGTM observability stack: PromQL/recording rules, pengendalian high cardinality, LogQL Loki, Tempo tracing, dan korelasi exemplar.
-triggers: prometheus, grafana, loki, tempo, promql, logql, alertmanager, cardinality, lgtm stack
+description: "Prometheus, Grafana, Loki & Tempo (LGTM Stack)"
 ---
+
+# Prometheus, Grafana, Loki & Tempo (LGTM Stack)
 
 # Prometheus, Grafana, Loki & Tempo (LGTM Stack)
 

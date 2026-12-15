@@ -1,11 +1,10 @@
 ---
 name: workflow-n8n-automation
-title: Otomasi Alur Kerja (n8n, Webhook, Cron & Integrasi API)
-category: office
-weight: 2
-summary: Desain workflow n8n/Make/Zapier, webhook aman, retry/error workflow, deduplikasi, integrasi Sheets/WA/Email.
-triggers: n8n, zapier, make.com, otomasi workflow, workflow automation, otomatisasi bisnis, cron job, integrasi webhook, otomatisasi whatsapp, otomatisasi email
+description: "Otomasi Alur Kerja (n8n, Webhook, Cron & Integrasi API)"
 ---
+
+# Otomasi Alur Kerja (n8n, Webhook, Cron & Integrasi API)
+
 # Otomasi Alur Kerja Bisnis (n8n, Webhook, Cron & API)
 
 Rancang alur otomasi yang benar-benar menghemat jam kerja tim, tahan terhadap kegagalan API pihak ketiga, dan tidak pernah mengirim notifikasi/invoice ganda.

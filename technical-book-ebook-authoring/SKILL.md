@@ -1,11 +1,9 @@
 ---
 name: technical-book-ebook-authoring
-title: Technical Book & Ebook Authoring Pipeline
-category: writing
-weight: 3
-summary: Menulis buku teknis dan ebook komersial end-to-end: arsitektur bab progresif, kode teruji otomatis, diagram jelas, dan pipeline publikasi EPUB/PDF.
-triggers: menulis buku teknis, technical book, bikin ebook, outline buku, authoring ebook, publikasi epub
+description: "Technical Book & Ebook Authoring Pipeline"
 ---
+
+# Technical Book & Ebook Authoring Pipeline
 
 # Technical Book & Ebook Authoring Pipeline
 

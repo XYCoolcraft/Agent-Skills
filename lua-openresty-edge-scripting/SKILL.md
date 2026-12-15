@@ -1,11 +1,9 @@
 ---
 name: lua-openresty-edge-scripting
-title: Lua & OpenResty High-Performance Edge Scripting
-category: code
-weight: 3
-summary: Pengembangan edge proxy, WAF custom, dan dynamic routing di OpenResty/Nginx dengan LuaJIT: cosockets non-blocking, lua_shared_dict, anti-NYI JIT compilation, dan worker cache.
-triggers: openresty, lua nginx, luajit, ngx.shared, cosocket, access_by_lua, content_by_lua, edge scripting
+description: "Lua & OpenResty High-Performance Edge Scripting"
 ---
+
+# Lua & OpenResty High-Performance Edge Scripting
 
 # Lua & OpenResty High-Performance Edge Scripting
 

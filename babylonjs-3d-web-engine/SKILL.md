@@ -1,11 +1,10 @@
 ---
 name: babylonjs-3d-web-engine
-title: Babylon.js 3D Web Engine, PBR & Physics Pipeline
-category: code
-weight: 3
-summary: Engineering aplikasi 3D web dengan Babylon.js: tree-shakeable ES6 imports, PBRMaterial/IBL, glTF/Draco, Havok Physics, Thin Instances, dan WebGPU engine.
-triggers: babylonjs, babylon.js, havok physics, babylon pbr, thin instances babylon, babylon webgpu, babylon scene, babylon gltf
+description: "Babylon.js 3D Web Engine, PBR & Physics Pipeline"
 ---
+
+# Babylon.js 3D Web Engine, PBR & Physics Pipeline
+
 # Babylon.js 3D Web Engine, PBR & Physics Pipeline
 
 Bangun pengalaman 3D web skala produksi (configurator produk, digital twin, simulasi interaktif) dengan Babylon.js menggunakan arsitektur ES6 modular yang hemat bundle dan stabil di desktop maupun mobile.

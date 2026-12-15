@@ -1,11 +1,10 @@
 ---
 name: webgl-glsl-shaders
-title: WebGL & GLSL Fragment/Vertex Shaders
-category: design
-weight: 3
-summary: Pipeline shader GLSL, SDF, raymarching, FBM/Simplex noise, post-processing, optimasi GPU.
-triggers: glsl, fragment shader, vertex shader, raymarching, sdf shader, shadertoy, post processing webgl, custom shader, uniform shader
+description: "WebGL & GLSL Fragment/Vertex Shaders"
 ---
+
+# WebGL & GLSL Fragment/Vertex Shaders
+
 # Pemrograman Shader GLSL & Visual Prosedural GPU
 
 Ciptakan efek visual real-time 60fps langsung di GPU dengan GLSL (WebGL2 / Three.js `ShaderMaterial`) yang bersih secara matematis dan aman di GPU mobile.

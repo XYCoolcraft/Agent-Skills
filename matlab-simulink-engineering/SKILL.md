@@ -1,11 +1,9 @@
 ---
 name: matlab-simulink-engineering
-title: MATLAB & Simulink Engineering Modeling, Control & Codegen
-category: code
-weight: 3
-summary: Rekayasa sistem & simulasi industri di MATLAB/Simulink: vektorisasi matriks, pemilihan solver stiff/fixed-step, Simscape physical modeling, Stateflow, dan Embedded Coder C/C++.
-triggers: matlab, simulink, simscape, stateflow, embedded coder, fixed step solver, matlab script, control system toolbox
+description: "MATLAB & Simulink Engineering Modeling, Control & Codegen"
 ---
+
+# MATLAB & Simulink Engineering Modeling, Control & Codegen
 
 # MATLAB & Simulink Engineering Modeling, Control & Codegen
 

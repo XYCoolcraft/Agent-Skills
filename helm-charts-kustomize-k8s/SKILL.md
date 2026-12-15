@@ -1,11 +1,9 @@
 ---
 name: helm-charts-kustomize-k8s
-title: Helm Charts & Kustomize Kubernetes Packaging
-category: ops
-weight: 3
-summary: Packaging dan templating manifest Kubernetes skala produksi dengan Helm v3 (helpers, schema, hooks, OCI) dan Kustomize (base/overlays, patches, generators).
-triggers: helm chart, helm upgrade, kustomize, values.yaml, kustomization.yaml, helm template, kubernetes manifest
+description: "Helm Charts & Kustomize Kubernetes Packaging"
 ---
+
+# Helm Charts & Kustomize Kubernetes Packaging
 
 # Helm Charts & Kustomize Kubernetes Packaging
 

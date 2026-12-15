@@ -1,11 +1,10 @@
 ---
 name: radix-shadcn-ui-customization
-title: Radix UI Primitives & Shadcn UI Customization
-category: code
-weight: 3
-summary: Kustomisasi produksi Radix UI & Shadcn UI: pola asChild/Slot, CVA variants, data-state styling, portal/focus management, dan tema semantic tokens.
-triggers: radix ui, shadcn ui, shadcn components, cva class-variance-authority, asChild, radix dialog, radix popover, cn tailwind-merge
+description: "Radix UI Primitives & Shadcn UI Customization"
 ---
+
+# Radix UI Primitives & Shadcn UI Customization
+
 # Radix UI Primitives & Shadcn UI Customization
 
 Bangun design system internal di atas primitif headless **Radix UI** dan komponen *copy-paste owned* **Shadcn UI** tanpa kehilangan aksesibilitas WAI-ARIA, keyboard navigation, maupun fleksibilitas komposisi.

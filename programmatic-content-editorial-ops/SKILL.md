@@ -1,11 +1,9 @@
 ---
 name: programmatic-content-editorial-ops
-title: Content Strategy, Topical Authority & Editorial Operations
-category: writing
-weight: 3
-summary: Strategi konten SEO & editorial berkualitas tinggi: topical map pillar-cluster, search intent alignment, E-E-A-T, anti-kanibalisasi, dan content refresh.
-triggers: content strategy, topical map, pillar cluster, eeat seo, kalender editorial, kanibalisasi keyword, content audit
+description: "Content Strategy, Topical Authority & Editorial Operations"
 ---
+
+# Content Strategy, Topical Authority & Editorial Operations
 
 # Content Strategy, Topical Authority & Editorial Operations
 

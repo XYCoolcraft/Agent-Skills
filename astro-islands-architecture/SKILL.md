@@ -1,11 +1,10 @@
 ---
 name: astro-islands-architecture
-title: Astro Islands Architecture & Zero-JS Content Sites
-category: code
-weight: 3
-summary: Arsitektur Astro 5+: Content Layer API, Partial Hydration Islands (client:*), Server Islands, View Transitions, dan optimasi aset statis/hybrid.
-triggers: astro islands, astrojs, astro content collections, client:visible, client:idle, server:defer, astro.config, astro component
+description: "Astro Islands Architecture & Zero-JS Content Sites"
 ---
+
+# Astro Islands Architecture & Zero-JS Content Sites
+
 # Astro Islands Architecture & Zero-JS Content Sites
 
 Bangun situs konten, dokumentasi, e-commerce, dan web app super cepat dengan prinsip *HTML-first, Zero-JS by default*, lalu aktifkan interaktivitas hanya pada pulau (*islands*) komponen yang benar-benar membutuhkannya.

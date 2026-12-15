@@ -1,11 +1,9 @@
 ---
 name: real-estate-properti-analysis-id
-title: Analisis Properti, KPR & Legalitas Pertanahan Indonesia
-category: business
-weight: 3
-summary: Evaluasi rasional pembelian & investasi properti di Indonesia: simulasi KPR fixed vs floating, biaya tersembunyi (BPHTB/AJB/notaris), rental yield, dan cek legalitas.
-triggers: beli rumah kpr, simulasi kpr, analisis properti, rental yield, bphtb ajb, sertifikat shm hgb, investasi properti
+description: "Analisis Properti, KPR & Legalitas Pertanahan Indonesia"
 ---
+
+# Analisis Properti, KPR & Legalitas Pertanahan Indonesia
 
 # Analisis Properti, KPR & Legalitas Pertanahan Indonesia
 

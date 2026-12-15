@@ -1,11 +1,9 @@
 ---
 name: tax-compliance-umkm-id
-title: Administrasi & Perencanaan Pajak Bisnis/UMKM Indonesia
-category: business
-weight: 3
-summary: Panduan edukatif administrasi pajak Indonesia untuk UMKM, freelancer, dan badan usaha: PPh Final 0,5%, PPh 21/23, PPN/PKP, pembukuan vs pencatatan, dan kalender pajak.
-triggers: pajak umkm, pph final, pph 21, pph 23, ppn, pkp, spt tahunan, faktur pajak, coretax
+description: "Administrasi & Perencanaan Pajak Bisnis/UMKM Indonesia"
 ---
+
+# Administrasi & Perencanaan Pajak Bisnis/UMKM Indonesia
 
 # Administrasi & Perencanaan Pajak Bisnis/UMKM Indonesia
 

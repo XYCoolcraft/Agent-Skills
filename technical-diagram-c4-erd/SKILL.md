@@ -1,11 +1,9 @@
 ---
 name: technical-diagram-c4-erd
-title: Technical Architecture Diagrams (C4, ERD, Sequence & ADR)
-category: code
-weight: 3
-summary: Menyusun diagram arsitektur perangkat lunak presisi (C4 Model, Crow's Foot ERD, Sequence/State diagram) dan Architecture Decision Records (ADR).
-triggers: c4 model, c4 diagram, erd, entity relationship, sequence diagram, adr, architecture decision record, state diagram
+description: "Technical Architecture Diagrams (C4, ERD, Sequence & ADR)"
 ---
+
+# Technical Architecture Diagrams (C4, ERD, Sequence & ADR)
 
 # Technical Architecture Diagrams (C4, ERD, Sequence & ADR)
 

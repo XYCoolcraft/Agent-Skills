@@ -1,11 +1,9 @@
 ---
 name: email-marketing-crm-lifecycle-automation
-title: Email Marketing, Segmentasi & CRM Lifecycle Automation
-category: business
-weight: 3
-summary: Playbook CRM & email marketing untuk e-commerce dan SaaS: 6 automated lifecycle flows, segmentasi RFM, copywriting & deliverability hygiene, sunset policy, dan metrik revenue per email.
-triggers: email marketing, crm lifecycle, automated email, abandoned cart email, rfm segmentation, newsletter bisnis, klaviyo hubspot
+description: "Email Marketing, Segmentasi & CRM Lifecycle Automation"
 ---
+
+# Email Marketing, Segmentasi & CRM Lifecycle Automation
 
 # Email Marketing, Segmentasi & CRM Lifecycle Automation
 

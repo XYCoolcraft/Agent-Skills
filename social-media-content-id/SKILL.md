@@ -1,11 +1,10 @@
 ---
 name: social-media-content-id
-title: Strategi Konten Media Sosial Indonesia (TikTok, Reels, LinkedIn, X)
-category: writing
-weight: 2
-summary: Pilar konten, hook 3 detik, struktur carousel/video pendek, kalender konten 30 hari, optimasi engagement.
-triggers: konten media sosial, social media, strategi konten, kalender konten, content calendar, tiktok script, instagram reels, carousel instagram, thread x, linkedin post, konten viral
+description: "Strategi Konten Media Sosial Indonesia (TikTok, Reels, LinkedIn, X)"
 ---
+
+# Strategi Konten Media Sosial Indonesia (TikTok, Reels, LinkedIn, X)
+
 # Strategi & Produksi Konten Media Sosial Indonesia
 
 Rancang strategi dan naskah konten organik yang membangun audiens loyal dan konversi nyata—disesuaikan dengan karakter algoritma tiap platform.

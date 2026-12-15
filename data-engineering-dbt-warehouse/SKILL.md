@@ -1,11 +1,9 @@
 ---
 name: data-engineering-dbt-warehouse
-title: Data Engineering, dbt & Modern Data Warehouse
-category: data
-weight: 3
-summary: Pemodelan data warehouse dengan dbt: Medallion/Star Schema, incremental models, pengujian kualitas data, lineage, dan efisiensi biaya query.
-triggers: dbt, data warehouse, star schema, bigquery modeling, snowflake modeling, medallion architecture, slowly changing dimension
+description: "Data Engineering, dbt & Modern Data Warehouse"
 ---
+
+# Data Engineering, dbt & Modern Data Warehouse
 
 # Data Engineering, dbt & Modern Data Warehouse
 

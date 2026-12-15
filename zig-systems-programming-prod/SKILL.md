@@ -1,11 +1,9 @@
 ---
 name: zig-systems-programming-prod
-title: Zig Systems Programming, Explicit Allocators & C Interop
-category: code
-weight: 3
-summary: Pengembangan perangkat lunak sistem dengan Zig: explicit Allocator (Arena/GPA/FixedBuffer), comptime metaprogramming, error unions, C ABI interop, dan cross-compilation.
-triggers: zig lang, ziglang, zig build, zig allocator, comptime zig, arena allocator zig, zig c interop, systems programming zig
+description: "Zig Systems Programming, Explicit Allocators & C Interop"
 ---
+
+# Zig Systems Programming, Explicit Allocators & C Interop
 
 # Zig Systems Programming, Explicit Allocators & C Interop
 

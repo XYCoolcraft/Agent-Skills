@@ -1,11 +1,10 @@
 ---
 name: bot-telegram-whatsapp-discord
-title: Bot Telegram, Discord & WhatsApp (Arsitektur Produksi)
-category: code
-weight: 3
-summary: grammY/Telegraf, Discord.js slash commands, WhatsApp Cloud API, state percakapan, webhook & anti-spam.
-triggers: telegram bot, discord bot, discord.js, whatsapp bot, whatsapp cloud api, grammy, telegraf, baileys, bot chat, slash command
+description: "Bot Telegram, Discord & WhatsApp (Arsitektur Produksi)"
 ---
+
+# Bot Telegram, Discord & WhatsApp (Arsitektur Produksi)
+
 # Pengembangan Bot Telegram, Discord & WhatsApp Produksi
 
 Bangun bot percakapan yang responsif, aman dari spam/penyalahgunaan, mudah dipelihara, dan tetap mengingat konteks percakapan meski server di-restart.

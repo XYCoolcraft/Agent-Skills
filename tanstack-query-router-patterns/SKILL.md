@@ -1,11 +1,10 @@
 ---
 name: tanstack-query-router-patterns
-title: TanStack Query v5 & TanStack Router Type-Safe Patterns
-category: code
-weight: 3
-summary: Arsitektur data server dan routing 100% type-safe: queryOptions factory, optimistic updates, infinite queries, search params validation, dan route loaders.
-triggers: tanstack query, react query v5, tanstack router, queryOptions, useSuspenseQuery, useInfiniteQuery, useMutation optimistic, validateSearch
+description: "TanStack Query v5 & TanStack Router Type-Safe Patterns"
 ---
+
+# TanStack Query v5 & TanStack Router Type-Safe Patterns
+
 # TanStack Query v5 & TanStack Router Type-Safe Patterns
 
 Pisahkan secara tegas *server state* dari *client state*, hilangkan race condition caching, dan kunci seluruh rute serta query string URL dengan inferensi TypeScript end-to-end.

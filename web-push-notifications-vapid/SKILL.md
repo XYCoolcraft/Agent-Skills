@@ -1,11 +1,10 @@
 ---
 name: web-push-notifications-vapid
-title: Web Push API, VAPID Encryption & Notification UX
-category: code
-weight: 3
-summary: Implementasi Web Push end-to-end: VAPID keypair, PushManager subscription, Service Worker push/notificationclick, iOS PWA requirement, dan opt-in UX.
-triggers: web push, vapid key, PushManager, notificationclick, web-push node, push subscription, browser push notification, applicationServerKey
+description: "Web Push API, VAPID Encryption & Notification UX"
 ---
+
+# Web Push API, VAPID Encryption & Notification UX
+
 # Web Push API, VAPID Encryption & Notification UX
 
 Implementasikan notifikasi push web lintas platform (Chrome, Edge, Firefox, Safari macOS, dan Safari iOS 16.4+ Home Screen PWA) secara aman menggunakan standar RFC 8292 (VAPID) tanpa membakar kepercayaan pengguna.

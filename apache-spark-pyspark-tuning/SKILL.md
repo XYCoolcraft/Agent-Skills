@@ -1,11 +1,9 @@
 ---
 name: apache-spark-pyspark-tuning
-title: Apache Spark, PySpark & Lakehouse (Delta/Iceberg) Tuning
-category: data
-weight: 3
-summary: Optimasi job Spark/PySpark skala terabyte: mitigasi data skew (salting), AQE, broadcast join, eliminasi shuffle spill, dan optimasi Delta/Iceberg.
-triggers: pyspark, apache spark, spark tuning, data skew, delta lake, apache iceberg, shuffle spill, broadcast join
+description: "Apache Spark, PySpark & Lakehouse (Delta/Iceberg) Tuning"
 ---
+
+# Apache Spark, PySpark & Lakehouse (Delta/Iceberg) Tuning
 
 # Apache Spark, PySpark & Lakehouse (Delta/Iceberg) Tuning
 

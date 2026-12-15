@@ -1,11 +1,10 @@
 ---
 name: web-scraping-automation
-title: Web Scraping & Otomasi Browser (Playwright/Cheerio/Scrapy)
-category: code
-weight: 2
-summary: Memilih HTTP vs browser headless, selector tahan perubahan, rate-limiting, retry, parsing bersih, etika.
-triggers: web scraping, scraping, scraper, crawler, playwright, puppeteer, beautifulsoup, scrapy, cheerio, selenium, otomasi browser, ambil data web
+description: "Web Scraping & Otomasi Browser (Playwright/Cheerio/Scrapy)"
 ---
+
+# Web Scraping & Otomasi Browser (Playwright/Cheerio/Scrapy)
+
 # Web Scraping & Otomasi Browser yang Andal dan Etis
 
 Ekstrak data web secara cepat, stabil terhadap perubahan tampilan kecil, dan sopan terhadap server target.

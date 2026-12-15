@@ -1,11 +1,9 @@
 ---
 name: career-transition-upskilling
-title: Career Transition, Skill Gap Mapping & 90-Day Upskilling Roadmap
-category: general
-weight: 3
-summary: Strategi pindah jalur karir (career pivot) tanpa mulai dari nol: pemetaan transferable skills, analisis celah kompetensi dari lowongan nyata, proyek bukti, dan rencana 90 hari.
-triggers: pindah karir, career transition, switch career, roadmap upskilling, ganti profesi, skill gap karir
+description: "Career Transition, Skill Gap Mapping & 90-Day Upskilling Roadmap"
 ---
+
+# Career Transition, Skill Gap Mapping & 90-Day Upskilling Roadmap
 
 # Career Transition, Skill Gap Mapping & 90-Day Upskilling Roadmap
 

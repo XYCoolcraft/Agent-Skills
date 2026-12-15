@@ -1,11 +1,9 @@
 ---
 name: iso-9001-quality-management-ops
-title: Implementasi ISO 9001 Quality Management System & Audit Mutu
-category: business
-weight: 3
-summary: Panduan praktis implementasi ISO 9001:2015 (QMS) tanpa birokrasi berlebih: struktur Klausul 4-10, dokumen wajib vs opsional, Risk-Based Thinking, audit internal, CAPA, dan tinjauan manajemen.
-triggers: iso 9001, quality management system, qms, audit mutu, capa corrective action, tinjauan manajemen, sertifikasi iso
+description: "Implementasi ISO 9001 Quality Management System & Audit Mutu"
 ---
+
+# Implementasi ISO 9001 Quality Management System & Audit Mutu
 
 # Implementasi ISO 9001 Quality Management System & Audit Mutu
 

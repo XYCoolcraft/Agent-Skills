@@ -1,11 +1,9 @@
 ---
 name: ollama-llamacpp-local-inference
-title: Ollama & llama.cpp Local LLM Inference
-category: ai
-weight: 3
-summary: Deployment LLM lokal & air-gapped dengan GGUF, kuantisasi K-quant/IQ, hybrid CPU-GPU offload, flash attention, dan tuning RAM/VRAM di perangkat edge maupun workstation.
-triggers: ollama, llama.cpp, gguf, local llm, k-quant, modelfile, llama-server, kuantisasi lokal
+description: "Ollama & llama.cpp Local LLM Inference"
 ---
+
+# Ollama & llama.cpp Local LLM Inference
 
 # Ollama & llama.cpp Local LLM Inference
 

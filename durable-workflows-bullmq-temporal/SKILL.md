@@ -1,11 +1,9 @@
 ---
 name: durable-workflows-bullmq-temporal
-title: BullMQ & Temporal Durable Execution Workflows
-category: code
-weight: 3
-summary: Orkestrasi job asinkron dan workflow jangka panjang dengan BullMQ (Redis queues, flows, rate limits) dan Temporal (durable execution, saga, determinism, heartbeats).
-triggers: bullmq, temporal.io, temporal workflow, durable execution, saga pattern, background job queue, redis queue, workflow activity
+description: "BullMQ & Temporal Durable Execution Workflows"
 ---
+
+# BullMQ & Temporal Durable Execution Workflows
 
 # BullMQ & Temporal Durable Execution Workflows
 

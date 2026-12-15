@@ -1,11 +1,10 @@
 ---
 name: testing-strategy
-title: Strategi pengujian otomatis
-category: code
-weight: 2
-summary: Piramida tes, unit/integrasi/e2e, mock seperlunya, kasus tepi, tes yang stabil.
-triggers: unit test, unit testing, tes otomatis, testing, test case, jest, vitest, pytest, node:test, playwright test, tdd, coverage, mock, e2e test, uji coba kode
+description: "Strategi pengujian otomatis"
 ---
+
+# Strategi pengujian otomatis
+
 # Strategi Pengujian Otomatis yang Cepat, Stabil & Bermakna
 
 Bangun suite pengujian (Node `node:test`, Vitest/Jest, Pytest, Playwright) yang menangkap bug nyata dengan cepat, tidak rapuh (*non-flaky*), dan memberi rasa aman saat refactoring.

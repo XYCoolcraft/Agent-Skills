@@ -1,11 +1,9 @@
 ---
 name: api-resilience-rate-limiting
-title: API Resilience, Rate Limiting & Fault Tolerance
-category: code
-weight: 3
-summary: Desain ketahanan API produksi: circuit breaker, retry with exponential backoff + jitter, rate limiting, bulkhead, dan graceful degradation.
-triggers: rate limit, circuit breaker, exponential backoff, retry policy, resilience, throttling, token bucket, sliding window, graceful degradation
+description: "API Resilience, Rate Limiting & Fault Tolerance"
 ---
+
+# API Resilience, Rate Limiting & Fault Tolerance
 
 # API Resilience, Rate Limiting & Fault Tolerance
 

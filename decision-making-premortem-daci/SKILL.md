@@ -1,11 +1,9 @@
 ---
 name: decision-making-premortem-daci
-title: Decision Making Frameworks: Pre-Mortem, DACI, RAPID & Expected Value
-category: business
-weight: 3
-summary: Kerangka pengambilan keputusan bisnis berisiko tinggi: One-Way vs Two-Way Door, DACI/RAPID governance, Pre-Mortem Analysis, Decision Tree & Expected Value (EV), serta mitigasi bias kognitif.
-triggers: decision making, pre mortem, daci framework, pengambilan keputusan, one way door, expected value, bias kognitif bisnis, decision matrix
+description: "Decision Making Frameworks: Pre-Mortem, DACI, RAPID & Expected Value"
 ---
+
+# Decision Making Frameworks: Pre-Mortem, DACI, RAPID & Expected Value
 
 # Decision Making Frameworks: Pre-Mortem, DACI, RAPID & Expected Value
 

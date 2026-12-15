@@ -1,11 +1,9 @@
 ---
 name: sound-design-foley-games-film
-title: Sound Design, Foley Recording & Interactive Audio (Wwise/FMOD)
-category: media
-weight: 3
-summary: Perancangan suara film dan game profesional: teknik rekaman foley, layering SFX berdampak, arsitektur audio interaktif Wwise/FMOD, dan manajemen polifoni.
-triggers: sound design, foley audio, efek suara game, wwise fmod, sfx film, audio interaktif
+description: "Sound Design, Foley Recording & Interactive Audio (Wwise/FMOD)"
 ---
+
+# Sound Design, Foley Recording & Interactive Audio (Wwise/FMOD)
 
 # Sound Design, Foley Recording & Interactive Audio (Wwise/FMOD)
 

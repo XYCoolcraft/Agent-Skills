@@ -1,11 +1,9 @@
 ---
 name: hashicorp-vault-secrets-ops
-title: HashiCorp Vault Secrets Management & PKI Operations
-category: security
-weight: 4
-summary: Operasional produksi HashiCorp Vault: Raft HA, Auto-Unseal KMS, dynamic database credentials, PKI internal, Kubernetes Auth, dan rotasi secret otomatis.
-triggers: hashicorp vault, vault secrets, vault pki, dynamic credentials, vault raft, auto unseal, external secrets vault
+description: "HashiCorp Vault Secrets Management & PKI Operations"
 ---
+
+# HashiCorp Vault Secrets Management & PKI Operations
 
 # HashiCorp Vault Secrets Management & PKI Operations
 

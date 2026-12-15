@@ -1,11 +1,10 @@
 ---
 name: fullstack-node-app
-title: Aplikasi full-stack Node.js yang rapi
-category: code
-weight: 3
-summary: Struktur proyek, server Express/Fastify/http, SQLite, auth, validasi, env, deploy ringan.
-triggers: node.js, nodejs, express, fastify, backend, back-end, server api, rest api server, full stack, fullstack, sqlite, aplikasi web lengkap, login register, sistem login, crud, npm project, bot telegram, bot whatsapp, webhook
+description: "Aplikasi full-stack Node.js yang rapi"
 ---
+
+# Aplikasi full-stack Node.js yang rapi
+
 # Arsitektur Aplikasi Full-Stack Node.js Produksi
 
 Bangun aplikasi Node.js yang rapi, aman, mudah diuji, dan langsung jalan tanpa kompleksitas berlebihan.

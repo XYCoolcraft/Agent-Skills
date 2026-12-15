@@ -1,11 +1,9 @@
 ---
 name: linkedin-github-profile-opt
-title: LinkedIn & GitHub Profile Optimization for High-Signal Visibility
-category: writing
-weight: 3
-summary: Optimasi profil LinkedIn dan GitHub agar ditemukan rekruter & hiring manager: SEO headline, About berbasis bukti, kurasi pinned repo, dan README berdampak.
-triggers: optimasi linkedin, profil github, linkedin headline, github readme, personal branding linkedin, profil rekruter
+description: "LinkedIn & GitHub Profile Optimization for High-Signal Visibility"
 ---
+
+# LinkedIn & GitHub Profile Optimization for High-Signal Visibility
 
 # LinkedIn & GitHub Profile Optimization for High-Signal Visibility
 

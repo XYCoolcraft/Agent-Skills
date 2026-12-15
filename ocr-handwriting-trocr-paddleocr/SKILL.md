@@ -1,11 +1,9 @@
 ---
 name: ocr-handwriting-trocr-paddleocr
-title: Dedicated OCR, Handwriting Recognition (HTR) & Layout Engines
-category: ai
-weight: 3
-summary: Pipeline OCR & pengenalan tulisan tangan berpresisi tinggi: PaddleOCR/Surya/TrOCR, dekoding CTC vs Seq2Seq, deskew/dewarping OpenCV, parsing tabel, dan evaluasi CER/WER/NED.
-triggers: paddleocr, trocr, handwriting recognition, htr, ocr pipeline, ctc decoding, deskew ocr, surya ocr
+description: "Dedicated OCR, Handwriting Recognition (HTR) & Layout Engines"
 ---
+
+# Dedicated OCR, Handwriting Recognition (HTR) & Layout Engines
 
 # Dedicated OCR, Handwriting Recognition (HTR) & Layout Engines
 

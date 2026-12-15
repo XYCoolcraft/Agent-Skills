@@ -1,11 +1,9 @@
 ---
 name: recommendation-systems-two-tower
-title: Recommendation Systems: Two-Tower, ALS, Ranking & Cold-Start
-category: ai
-weight: 3
-summary: Arsitektur sistem rekomendasi skala produksi: funnel retrieval-ranking-reranking, Two-Tower neural retrieval, Implicit ALS/BPR, LightGBM/DCN-v2 ranker, dan mitigasi cold-start & popularity bias.
-triggers: recommendation system, two tower, collaborative filtering, als implicit, recsys, cold start, ranking model, ndcg recsys
+description: "Recommendation Systems: Two-Tower, ALS, Ranking & Cold-Start"
 ---
+
+# Recommendation Systems: Two-Tower, ALS, Ranking & Cold-Start
 
 # Recommendation Systems: Two-Tower, ALS, Ranking & Cold-Start
 

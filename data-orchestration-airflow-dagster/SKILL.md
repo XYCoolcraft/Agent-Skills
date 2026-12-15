@@ -1,11 +1,9 @@
 ---
 name: data-orchestration-airflow-dagster
-title: Apache Airflow & Dagster Data Pipeline Orchestration
-category: data
-weight: 3
-summary: Orkestrasi data pipeline produksi dengan Apache Airflow 2/3 (TaskFlow, Dynamic Task Mapping, Deferrable Operators) dan Dagster (Software-Defined Assets, partitions, sensors).
-triggers: apache airflow, airflow dag, dagster, software defined assets, taskflow api, deferrable operator, data orchestration
+description: "Apache Airflow & Dagster Data Pipeline Orchestration"
 ---
+
+# Apache Airflow & Dagster Data Pipeline Orchestration
 
 # Apache Airflow & Dagster Data Pipeline Orchestration
 

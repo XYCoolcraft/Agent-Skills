@@ -1,11 +1,9 @@
 ---
 name: monte-carlo-simulation-risk
-title: Monte Carlo Simulation, Variance Reduction & Quantitative Risk
-category: data
-weight: 3
-summary: Pemodelan risiko stokastik & simulasi Monte Carlo tervektorisasi: pemilihan distribusi, korelasi Cholesky/Copula, variance reduction (antithetic, LHS/Sobol), serta metrik VaR/CVaR/P90.
-triggers: monte carlo, risk simulation, var cvar, latin hypercube, copula, cholesky correlation, stochastic simulation, simulasi risiko
+description: "Monte Carlo Simulation, Variance Reduction & Quantitative Risk"
 ---
+
+# Monte Carlo Simulation, Variance Reduction & Quantitative Risk
 
 # Monte Carlo Simulation, Variance Reduction & Quantitative Risk
 

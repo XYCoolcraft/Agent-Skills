@@ -1,11 +1,10 @@
 ---
 name: multi-agent-orchestration
-title: Orkestrasi banyak agen & pekerjaan paralel
-category: agent
-weight: 3
-summary: Membagi tugas ke sub-agen/peran, kontrak antarmuka, papan tugas, integrasi, tinjauan silang.
-triggers: multi agent, multi-agent, banyak agen, paralel, parallel agent, orkestrasi, orchestration, papan tugas, task board, kanban agen, agen riset, agen admin, agen konten, sub-agent, subagent, workflow agen, bridge agen, city ai
+description: "Orkestrasi banyak agen & pekerjaan paralel"
 ---
+
+# Orkestrasi banyak agen & pekerjaan paralel
+
 # Orkestrasi Multi-Agen & Dekomposisi Tugas Paralel
 
 Rancang sistem multi-agen (baik arsitektur perangkat lunak maupun pembagian kerja sub-agen) yang terukur, deterministik, bebas konflik antar-agen, dan memiliki mekanisme verifikasi hasil yang jelas.

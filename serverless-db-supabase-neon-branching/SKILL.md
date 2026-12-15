@@ -1,11 +1,9 @@
 ---
 name: serverless-db-supabase-neon-branching
-title: Supabase & Neon Serverless Postgres Branching & Pooling
-category: data
-weight: 3
-summary: Operasional produksi Neon dan Supabase Postgres: copy-on-write database branching per PR, PgBouncer/Supavisor transaction pooling, RLS, dan cold-start tuning.
-triggers: neon db, neon postgres, supabase branching, supavisor, pgbouncer transaction mode, serverless postgres, neonctl
+description: "Supabase & Neon Serverless Postgres Branching & Pooling"
 ---
+
+# Supabase & Neon Serverless Postgres Branching & Pooling
 
 # Supabase & Neon Serverless Postgres Branching & Pooling
 

@@ -1,11 +1,10 @@
 ---
 name: dark-mode-color-contrast-engineering
-title: Dark Mode Architecture, OKLCH & APCA Color Contrast
-category: code
-weight: 3
-summary: Engineering sistem warna & dark mode modern: anti-FOUC inline theme script, skala warna OKLCH perseptual, elevasi permukaan dark mode, dan kontras WCAG/APCA.
-triggers: dark mode css, oklch color, color-scheme css, prefers-color-scheme, apca contrast, anti-fouc dark mode, light-dark css, dark theme tokens
+description: "Dark Mode Architecture, OKLCH & APCA Color Contrast"
 ---
+
+# Dark Mode Architecture, OKLCH & APCA Color Contrast
+
 # Dark Mode Architecture, OKLCH & APCA Color Contrast
 
 Bangun sistem tema Light/Dark/High-Contrast yang nyaman di mata berjam-jam, bebas kedipan putih saat halaman dimuat (*anti-FOUC*), dan matematis dalam menjaga keterbacaan kontras teks maupun komponen UI.

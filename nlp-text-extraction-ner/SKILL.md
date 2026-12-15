@@ -1,11 +1,9 @@
 ---
 name: nlp-text-extraction-ner
-title: NLP, Named Entity Recognition & Structured Extraction
-category: ai
-weight: 3
-summary: Ekstraksi informasi teks & NLP multibahasa (ID/EN): NER, klasifikasi teks, normalisasi bahasa informal Indonesia, dan ekstraksi terstruktur.
-triggers: ner, named entity, text classification, klasifikasi teks, sentiment analysis, indobert, ekstraksi teks, nlp
+description: "NLP, Named Entity Recognition & Structured Extraction"
 ---
+
+# NLP, Named Entity Recognition & Structured Extraction
 
 # NLP, Named Entity Recognition & Structured Extraction
 

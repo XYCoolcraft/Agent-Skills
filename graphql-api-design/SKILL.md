@@ -1,11 +1,10 @@
 ---
 name: graphql-api-design
-title: Desain & Implementasi GraphQL API
-category: code
-weight: 2
-summary: Schema-first design, Relay pagination, DataLoader anti-N+1, error union, keamanan depth/complexity.
-triggers: graphql, apollo server, apollo client, schema graphql, resolver, dataloader, relay pagination, graphql mutation, hasura
+description: "Desain & Implementasi GraphQL API"
 ---
+
+# Desain & Implementasi GraphQL API
+
 # Desain & Implementasi GraphQL API Berstandar Produksi
 
 Rancang skema GraphQL yang ekspresif, berevolusi tanpa breaking change, cepat (bebas N+1 query), dan aman dari kueri berbahaya yang terlalu dalam.

@@ -1,11 +1,9 @@
 ---
 name: multimodal-audio-video-understanding
-title: Multimodal Audio & Video Understanding Pipelines
-category: ai
-weight: 3
-summary: Analisis video & audio dengan model multimodal (Gemini, Qwen2.5-VL/Omni, InternVL): adaptive frame sampling, scene detection, audio-visual alignment, dan ekstraksi terstruktur.
-triggers: multimodal video, video understanding, qwen2.5-vl, audio understanding, frame sampling, video analytics ai, temporal grounding
+description: "Multimodal Audio & Video Understanding Pipelines"
 ---
+
+# Multimodal Audio & Video Understanding Pipelines
 
 # Multimodal Audio & Video Understanding Pipelines
 

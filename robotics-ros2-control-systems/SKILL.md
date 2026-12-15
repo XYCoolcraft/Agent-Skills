@@ -1,11 +1,9 @@
 ---
 name: robotics-ros2-control-systems
-title: Robotics Engineering, ROS 2, TF2 & Control Loops
-category: code
-weight: 3
-summary: Pengembangan sistem robotika dengan ROS 2: arsitektur node/topic/action, QoS profile, TF2 coordinate frames, kontrol PID/MPC, Nav2/SLAM, dan keselamatan.
-triggers: ros2, ros 2, robotics, pid control, nav2 slam, gazebo robot, tf2 transform, kinematics robot
+description: "Robotics Engineering, ROS 2, TF2 & Control Loops"
 ---
+
+# Robotics Engineering, ROS 2, TF2 & Control Loops
 
 # Robotics Engineering, ROS 2, TF2 & Control Loops
 

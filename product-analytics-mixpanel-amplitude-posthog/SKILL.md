@@ -1,11 +1,9 @@
 ---
 name: product-analytics-mixpanel-amplitude-posthog
-title: Product Analytics: Tracking Plan, Funnel & Cohort (Mixpanel/Amplitude/PostHog)
-category: business
-weight: 3
-summary: Playbook instrumentasi & analisis produk digital: desain Event Tracking Plan, North Star Metric, analisis Funnel, Retention Cohort, Power User Curve, dan tata kelola data produk.
-triggers: product analytics, mixpanel, amplitude, posthog, tracking plan, retention cohort, north star metric, event tracking
+description: "Product Analytics: Tracking Plan, Funnel & Cohort (Mixpanel/Amplitude/PostHog)"
 ---
+
+# Product Analytics: Tracking Plan, Funnel & Cohort (Mixpanel/Amplitude/PostHog)
 
 # Product Analytics: Tracking Plan, Funnel & Cohort (Mixpanel/Amplitude/PostHog)
 

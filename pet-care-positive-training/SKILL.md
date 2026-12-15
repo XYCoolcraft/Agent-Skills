@@ -1,11 +1,9 @@
 ---
 name: pet-care-positive-training
-title: Perawatan Hewan Peliharaan & Rutinitas Pelatihan Positif
-category: general
-weight: 3
-summary: Panduan perawatan harian dan pelatihan perilaku anjing/kucing berbasis penguatan positif (R+): protokol vaksin/parasit, nutrisi aman, potty training, dan pengayaan lingkungan.
-triggers: perawatan kucing, perawatan anjing, latih anjing, positive reinforcement pet, perilaku kucing, pelihara hewan
+description: "Perawatan Hewan Peliharaan & Rutinitas Pelatihan Positif"
 ---
+
+# Perawatan Hewan Peliharaan & Rutinitas Pelatihan Positif
 
 # Perawatan Hewan Peliharaan & Rutinitas Pelatihan Positif
 

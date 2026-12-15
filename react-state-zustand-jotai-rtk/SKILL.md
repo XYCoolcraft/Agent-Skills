@@ -1,11 +1,10 @@
 ---
 name: react-state-zustand-jotai-rtk
-title: Client State Architecture: Zustand, Jotai & Redux Toolkit
-category: code
-weight: 3
-summary: Pemilihan dan arsitektur client state React produksi: Zustand slices & selectors, Jotai atomic derived state, dan Redux Toolkit (RTK) normalized entities.
-triggers: zustand, jotai, redux toolkit, rtk query, createSlice, createEntityAdapter, useShallow, atomic state
+description: "Client State Architecture: Zustand, Jotai & Redux Toolkit"
 ---
+
+# Client State Architecture: Zustand, Jotai & Redux Toolkit
+
 # Client State Architecture: Zustand, Jotai & Redux Toolkit
 
 Pilih pustaka state management berdasarkan karakteristik masalah — bukan tren — dan hindari menyimpan *server cache* di global client store jika sudah ditangani TanStack Query atau RTK Query.

@@ -1,11 +1,9 @@
 ---
 name: embedding-finetuning-rerankers
-title: Embedding Model Fine-Tuning & Cross-Encoder Rerankers
-category: ai
-weight: 3
-summary: Meningkatkan recall & precision retrieval domain spesifik: contrastive learning (InfoNCE/MNRL), Matryoshka Representation Learning, hard negative mining, dan reranker BGE/Cohere/ColBERT.
-triggers: embedding fine tuning, reranker, cross encoder, matryoshka embedding, hard negative mining, sentence transformers, colbert
+description: "Embedding Model Fine-Tuning & Cross-Encoder Rerankers"
 ---
+
+# Embedding Model Fine-Tuning & Cross-Encoder Rerankers
 
 # Embedding Model Fine-Tuning & Cross-Encoder Rerankers
 

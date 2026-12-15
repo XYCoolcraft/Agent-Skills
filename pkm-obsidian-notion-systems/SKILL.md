@@ -1,11 +1,9 @@
 ---
 name: pkm-obsidian-notion-systems
-title: Personal Knowledge Management (Obsidian, Notion, PARA & Second Brain)
-category: general
-weight: 3
-summary: Merancang sistem Personal Knowledge Management (PKM) anti-overengineering di Obsidian & Notion: struktur PARA, alur CODE, manajemen proyek/tugas, dan rutinitas tinjauan mingguan.
-triggers: personal knowledge management, pkm obsidian, notion second brain, metode para, sistem catatan, obsidian vault
+description: "Personal Knowledge Management (Obsidian, Notion, PARA & Second Brain)"
 ---
+
+# Personal Knowledge Management (Obsidian, Notion, PARA & Second Brain)
 
 # Personal Knowledge Management (Obsidian, Notion, PARA & Second Brain)
 

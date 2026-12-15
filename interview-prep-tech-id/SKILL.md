@@ -1,11 +1,10 @@
 ---
 name: interview-prep-tech-id
-title: Persiapan Wawancara Kerja, Behavioral STAR & System Design
-category: education
-weight: 2
-summary: Latihan wawancara HR/User, kerangka STAR, latihan coding & system design, pertanyaan balik, negosiasi gaji.
-triggers: wawancara kerja, interview kerja, latihan interview, mock interview, pertanyaan hrd, system design interview, coding interview, negosiasi gaji, persiapan interview
+description: "Persiapan Wawancara Kerja, Behavioral STAR & System Design"
 ---
+
+# Persiapan Wawancara Kerja, Behavioral STAR & System Design
+
 # Persiapan Wawancara Kerja & Technical Interview Menyeluruh
 
 Bantu kandidat tampil tenang, terstruktur, dan meyakinkan di tahap HR, User/Hiring Manager, Live Coding, System Design, hingga negosiasi penawaran (*offering*).

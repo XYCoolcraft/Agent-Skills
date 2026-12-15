@@ -1,11 +1,9 @@
 ---
 name: hr-hiring-compensation-rubric
-title: Structured Hiring, Interview Rubrics & Compensation Design
-category: business
-weight: 3
-summary: Membangun proses rekrutmen objektif dan prediktif: Job Scorecard, work-sample test yang adil, rubrik penilaian bebas bias, banding gaji, dan onboarding 30-60-90.
-triggers: rekrutmen tim, hiring rubric, job scorecard, kompensasi gaji, onboarding 30 60 90, wawancara kandidat
+description: "Structured Hiring, Interview Rubrics & Compensation Design"
 ---
+
+# Structured Hiring, Interview Rubrics & Compensation Design
 
 # Structured Hiring, Interview Rubrics & Compensation Design
 

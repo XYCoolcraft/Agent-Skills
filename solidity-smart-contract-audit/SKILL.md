@@ -1,11 +1,9 @@
 ---
 name: solidity-smart-contract-audit
-title: Solidity Smart Contract Engineering & Security Audit
-category: security
-weight: 3
-summary: Pengembangan dan audit keamanan smart contract EVM (Solidity & Foundry): CEI pattern, reentrancy, oracle manipulation, fuzz/invariant testing, dan gas optimization.
-triggers: solidity, smart contract, foundry forge, reentrancy, erc20, erc721, evm audit, web3 contract
+description: "Solidity Smart Contract Engineering & Security Audit"
 ---
+
+# Solidity Smart Contract Engineering & Security Audit
 
 # Solidity Smart Contract Engineering & Security Audit
 

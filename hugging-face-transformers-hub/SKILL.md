@@ -1,11 +1,9 @@
 ---
 name: hugging-face-transformers-hub
-title: Hugging Face Ecosystem (Transformers, Diffusers & Hub)
-category: ai
-weight: 4
-summary: Pengembangan AI open-source dengan Hugging Face: Transformers, Inference Providers/Router, LoRA/PEFT fine-tuning, GGUF/quantization, dan Datasets.
-triggers: hugging face, huggingface, transformers library, peft lora, hf_token, gradio spaces, gguf quantize, diffusers
+description: "Hugging Face Ecosystem (Transformers, Diffusers & Hub)"
 ---
+
+# Hugging Face Ecosystem (Transformers, Diffusers & Hub)
 
 # Hugging Face Ecosystem (Transformers, Diffusers & Hub)
 

@@ -1,11 +1,9 @@
 ---
 name: mixing-mastering-audio-lufs
-title: Mixing & Mastering Engineering (Gain Staging, EQ, Compression & LUFS)
-category: media
-weight: 3
-summary: Teknik mixing & mastering audio profesional di DAW: gain staging bersih, subtractive EQ, kompresi musikal, ruang stereo/reverb, dan standar loudness LUFS streaming.
-triggers: mixing mastering, audio mixing, lufs spotify, gain staging, eq kompresor, mastering lagu
+description: "Mixing & Mastering Engineering (Gain Staging, EQ, Compression & LUFS)"
 ---
+
+# Mixing & Mastering Engineering (Gain Staging, EQ, Compression & LUFS)
 
 # Mixing & Mastering Engineering (Gain Staging, EQ, Compression & LUFS)
 

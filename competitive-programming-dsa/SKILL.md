@@ -1,11 +1,10 @@
 ---
 name: competitive-programming-dsa
-title: Algoritma, Struktur Data & Competitive Programming (DSA)
-category: code
-weight: 2
-summary: Analisis kompleksitas Big-O, DP, Graph/Tree, Binary Search, Two Pointers, Segment Tree, uji kasus batas.
-triggers: algoritma, struktur data, data structure, leetcode, competitive programming, dynamic programming, dijkstra, bfs, dfs, binary search, segment tree, big o, kompleksitas waktu, dsa
+description: "Algoritma, Struktur Data & Competitive Programming (DSA)"
 ---
+
+# Algoritma, Struktur Data & Competitive Programming (DSA)
+
 # Pemecahan Masalah Algoritma & Struktur Data (DSA)
 
 Rancang solusi algoritmik yang optimal, terbukti benar, dan lulus batasan waktu (*Time Limit*) maupun memori (*Memory Limit*).

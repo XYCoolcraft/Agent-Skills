@@ -1,11 +1,9 @@
 ---
 name: urban-gardening-hydroponics
-title: Urban Gardening, Sistem Hidroponik NFT/DFT & Nutrisi AB Mix
-category: general
-weight: 3
-summary: Bercocok tanam di lahan sempit perkotaan: sistem hidroponik Wick/Kratky/DFT/NFT, kontrol pH & PPM nutrisi AB Mix, media tanam pot, dan pengendalian hama terpadu.
-triggers: hidroponik, urban gardening, ab mix, berkebun di rumah, sistem nft dft, ppm ph hidroponik
+description: "Urban Gardening, Sistem Hidroponik NFT/DFT & Nutrisi AB Mix"
 ---
+
+# Urban Gardening, Sistem Hidroponik NFT/DFT & Nutrisi AB Mix
 
 # Urban Gardening, Sistem Hidroponik NFT/DFT & Nutrisi AB Mix
 

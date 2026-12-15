@@ -1,11 +1,9 @@
 ---
 name: ielts-toefl-academic-prep
-title: IELTS & TOEFL iBT Academic Prep Strategy & Rubric Mastery
-category: general
-weight: 3
-summary: Strategi terukur menembus IELTS Band 7.5+ dan TOEFL iBT 100+: bedah rubrik resmi 4 band descriptors, manajemen waktu baca/dengar, struktur esai, dan error log.
-triggers: ielts prep, toefl ibt, persiapan ielts, band 7.5 ielts, writing task 2 ielts, speaking ielts
+description: "IELTS & TOEFL iBT Academic Prep Strategy & Rubric Mastery"
 ---
+
+# IELTS & TOEFL iBT Academic Prep Strategy & Rubric Mastery
 
 # IELTS & TOEFL Academic Prep Strategy & Rubric Mastery
 

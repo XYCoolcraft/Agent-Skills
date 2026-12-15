@@ -1,11 +1,9 @@
 ---
 name: packaging-design-dielines-print
-title: Packaging Design, Structural Dielines & Print-Ready Specs
-category: design
-weight: 3
-summary: Desain kemasan produk siap cetak massal: anatomi dieline (cut/crease/bleed), pemilihan karton & finishing, hierarki informasi BPOM/Halal, dan preflight percetakan.
-triggers: desain kemasan, packaging design, dieline kemasan, pisau pond, cetak box produk, label kemasan
+description: "Packaging Design, Structural Dielines & Print-Ready Specs"
 ---
+
+# Packaging Design, Structural Dielines & Print-Ready Specs
 
 # Packaging Design, Structural Dielines & Print-Ready Specs
 

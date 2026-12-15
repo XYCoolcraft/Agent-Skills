@@ -1,11 +1,9 @@
 ---
 name: education-bimbel-course-monetization
-title: Bisnis Pendidikan, Bimbel, Bootcamp & Online Course Monetization
-category: business
-weight: 3
-summary: Playbook bisnis pendidikan (bimbel, kursus keterampilan, bootcamp, online course): model monetisasi (cohort vs self-paced vs langganan), rasio siswa-pengajar, CAC vs LTV, tingkat kelulusan, dan retensi.
-triggers: bisnis bimbel, online course, bootcamp bisnis, monetisasi kursus, bisnis pendidikan, cohort course, rasio guru murid
+description: "Bisnis Pendidikan, Bimbel, Bootcamp & Online Course Monetization"
 ---
+
+# Bisnis Pendidikan, Bimbel, Bootcamp & Online Course Monetization
 
 # Bisnis Pendidikan, Bimbel, Bootcamp & Online Course Monetization
 

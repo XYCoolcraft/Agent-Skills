@@ -1,11 +1,10 @@
 ---
 name: cloudflare-workers-edge
-title: Cloudflare Workers, D1, R2, KV & Edge Computing
-category: code
-weight: 2
-summary: Workers runtime, Hono, D1 SQLite, R2 object storage, KV, Durable Objects, Wrangler & Pages.
-triggers: cloudflare workers, wrangler, cloudflare d1, cloudflare r2, cloudflare kv, durable objects, cloudflare pages, hono, edge functions, turnstile
+description: "Cloudflare Workers, D1, R2, KV & Edge Computing"
 ---
+
+# Cloudflare Workers, D1, R2, KV & Edge Computing
+
 # Pengembangan Edge App dengan Cloudflare Workers (Hono, D1, R2, KV)
 
 Bangun API dan aplikasi web ultra-cepat di ratusan lokasi edge Cloudflare dengan biaya mendekati nol dan cold-start hampir 0ms.

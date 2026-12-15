@@ -1,11 +1,10 @@
 ---
 name: ecommerce-umkm-id
-title: Optimasi E-Commerce & Operasional UMKM Indonesia
-category: office
-weight: 2
-summary: Optimasi Shopee/Tokopedia/TikTok Shop, judul SEO marketplace, harga & margin, SOP CS & penanganan retur.
-triggers: shopee, tokopedia, tiktok shop, umkm, toko online, jualan online, marketplace, optimasi produk, cs whatsapp, katalog produk, hpp produk
+description: "Optimasi E-Commerce & Operasional UMKM Indonesia"
 ---
+
+# Optimasi E-Commerce & Operasional UMKM Indonesia
+
 # Optimasi Toko Online & Operasional UMKM Indonesia
 
 Bantu pemilik UMKM dan toko online meningkatkan penjualan secara sehat (untung nyata, bukan perang harga rugi) di Shopee, Tokopedia, TikTok Shop, dan WhatsApp.

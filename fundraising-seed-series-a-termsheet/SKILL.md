@@ -1,11 +1,9 @@
 ---
 name: fundraising-seed-series-a-termsheet
-title: Fundraising Seed/Series A: Term Sheet, SAFE & Liquidation Preference
-category: business
-weight: 3
-summary: Panduan strategis penggalangan dana startup (Pre-Seed, Seed, Series A): struktur SAFE vs Priced Round, kalkulasi dilusi & option pool shuffle, klausul Term Sheet krusial, dan proses fundraising.
-triggers: fundraising startup, term sheet, safe note, pre money post money, liquidation preference, dilusi saham, seed funding, series a
+description: "Fundraising Seed/Series A: Term Sheet, SAFE & Liquidation Preference"
 ---
+
+# Fundraising Seed/Series A: Term Sheet, SAFE & Liquidation Preference
 
 # Fundraising Seed/Series A: Term Sheet, SAFE & Liquidation Preference
 

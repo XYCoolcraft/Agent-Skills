@@ -1,11 +1,9 @@
 ---
 name: bi-dashboard-kpi-metrics
-title: BI Metrics Design, KPI Trees & Executive Dashboards
-category: data
-weight: 3
-summary: Merancang arsitektur metrik bisnis dan dashboard BI (Metabase/Looker/PowerBI): North Star Metric, KPI tree, semantic definition, dan anti vanity metrics.
-triggers: kpi dashboard, north star metric, metabase, looker studio, power bi, metric tree, vanity metric
+description: "BI Metrics Design, KPI Trees & Executive Dashboards"
 ---
+
+# BI Metrics Design, KPI Trees & Executive Dashboards
 
 # BI Metrics Design, KPI Trees & Executive Dashboards
 

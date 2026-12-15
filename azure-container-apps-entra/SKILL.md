@@ -1,11 +1,9 @@
 ---
 name: azure-container-apps-entra
-title: Azure Container Apps, Managed Identity & Entra ID
-category: ops
-weight: 3
-summary: Arsitektur Azure Container Apps (KEDA scaling, Dapr, revisions), Managed Identity tanpa secret, dan autentikasi/otorisasi Microsoft Entra ID.
-triggers: azure container apps, entra id, azure ad, managed identity, keda azure, azure key vault, bicep azure
+description: "Azure Container Apps, Managed Identity & Entra ID"
 ---
+
+# Azure Container Apps, Managed Identity & Entra ID
 
 # Azure Container Apps, Managed Identity & Entra ID
 

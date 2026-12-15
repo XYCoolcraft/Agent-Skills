@@ -1,11 +1,10 @@
 ---
 name: virtualized-tables-infinite-lists
-title: Virtualized Data Tables & Infinite Lists (TanStack Virtual/Table)
-category: code
-weight: 3
-summary: Rendering tabel & daftar 100.000+ baris pada 60 FPS: TanStack Table v8, TanStack Virtual dynamic row heights, sticky pinned columns, dan cursor pagination.
-triggers: virtualized table, tanstack table, tanstack virtual, useVirtualizer, infinite list virtualization, 100k rows table, sticky columns table, react-virtuoso
+description: "Virtualized Data Tables & Infinite Lists (TanStack Virtual/Table)"
 ---
+
+# Virtualized Data Tables & Infinite Lists (TanStack Virtual/Table)
+
 # Virtualized Data Tables & Infinite Lists (TanStack Virtual/Table)
 
 Render tabel finansial, log audit, dan katalog berisi puluhan hingga ratusan ribu baris pada **60 FPS konstan** dengan menjaga jumlah node DOM aktif di bawah ~50–100 baris saja.

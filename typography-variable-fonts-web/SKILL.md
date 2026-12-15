@@ -1,11 +1,10 @@
 ---
 name: typography-variable-fonts-web
-title: Web Typography Engineering, Variable Fonts & OpenType
-category: code
-weight: 3
-summary: Engineering tipografi web modern: Variable Fonts (wght/opsz/wdth), subsetting WOFF2, zero-CLS font metric overrides, fluid clamp() type scale, dan OpenType features.
-triggers: variable fonts, font-variation-settings, size-adjust css, font-display swap, opentype features, tabular-nums, fluid typography clamp, woff2 subsetting
+description: "Web Typography Engineering, Variable Fonts & OpenType"
 ---
+
+# Web Typography Engineering, Variable Fonts & OpenType
+
 # Web Typography Engineering, Variable Fonts & OpenType
 
 Kuasai performa dan kualitas optik tipografi web: muat font secepat kilat tanpa pergeseran layout (*0.000 CLS*), manfaatkan sumbu kontinu *Variable Fonts*, dan terapkan detail *micro-typography* kelas editorial.

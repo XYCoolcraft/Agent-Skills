@@ -1,11 +1,10 @@
 ---
 name: webgpu-compute-shaders-wgsl
-title: WebGPU Compute Shaders & WGSL Graphics Pipeline
-category: code
-weight: 3
-summary: Pemrograman GPU modern di browser dengan WebGPU & WGSL: compute shaders, storage buffers, workgroup_size, bind groups, readback staging, dan device lost.
-triggers: webgpu, wgsl, compute shader, navigator.gpu, createComputePipeline, workgroup_size, storage buffer, gpu adapter
+description: "WebGPU Compute Shaders & WGSL Graphics Pipeline"
 ---
+
+# WebGPU Compute Shaders & WGSL Graphics Pipeline
+
 # WebGPU Compute Shaders & WGSL Graphics Pipeline
 
 Manfaatkan komputasi paralel GPU langsung di browser untuk simulasi fisika/partikel jutaan elemen, pemrosesan gambar/audio real-time, maupun inferensi ML klien dengan API WebGPU dan bahasa shader WGSL.

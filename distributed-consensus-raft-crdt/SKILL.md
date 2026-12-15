@@ -1,11 +1,9 @@
 ---
 name: distributed-consensus-raft-crdt
-title: Distributed Consensus (Raft/Paxos), Linearizability & CRDTs
-category: code
-weight: 3
-summary: Arsitektur sistem terdistribusi tahan partisi: protokol konsensus Raft (leader election, log replication, safety), trade-off CAP/PACELC, fencing tokens, dan Strong Eventual Consistency dengan CRDT.
-triggers: raft consensus, paxos, crdt, distributed consensus, linearizability, split brain, fencing token, cap theorem
+description: "Distributed Consensus (Raft/Paxos), Linearizability & CRDTs"
 ---
+
+# Distributed Consensus (Raft/Paxos), Linearizability & CRDTs
 
 # Distributed Consensus (Raft/Paxos), Linearizability & CRDTs
 

@@ -1,11 +1,9 @@
 ---
 name: websockets-scale-redis-uws
-title: High-Scale WebSockets (Redis Pub/Sub, uWebSockets & Backpressure)
-category: code
-weight: 3
-summary: Arsitektur WebSocket skala ratusan ribu koneksi konkuren: uWebSockets/Go, sharded Redis Pub/Sub/Streams, heartbeat, backpressure slow consumers, dan thundering herd reconnect.
-triggers: websockets scale, uwebsockets, redis pubsub websocket, socket.io scale, websocket backpressure, thundering herd reconnect, 100k websockets
+description: "High-Scale WebSockets (Redis Pub/Sub, uWebSockets & Backpressure)"
 ---
+
+# High-Scale WebSockets (Redis Pub/Sub, uWebSockets & Backpressure)
 
 # High-Scale WebSockets (Redis Pub/Sub, uWebSockets & Backpressure)
 

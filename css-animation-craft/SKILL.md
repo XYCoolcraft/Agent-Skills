@@ -1,11 +1,10 @@
 ---
 name: css-animation-craft
-title: Animasi & efek CSS tingkat lanjut
-category: design
-weight: 2
-summary: Teknik CSS modern: scroll-driven, view transitions, @property, mask, clip-path, 3D transform, filter.
-triggers: efek css, css animation, animasi css, glassmorphism, neumorphism, gradient animasi, scroll-driven, view transition, clip-path, mask css, 3d css, parallax, marquee, animasi teks, shimmer, skeleton loading
+description: "Animasi & efek CSS tingkat lanjut"
 ---
+
+# Animasi & efek CSS tingkat lanjut
+
 # Animasi & Efek CSS Modern Tingkat Lanjut
 
 Ciptakan efek visual dan gerak berkelas langsung di CSS modern tanpa membebani main thread JavaScript—dengan fallback anggun untuk browser lama dan kepatuhan ketat pada aksesibilitas gerak.

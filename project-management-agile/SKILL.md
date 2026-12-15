@@ -1,11 +1,10 @@
 ---
 name: project-management-agile
-title: Manajemen Proyek, Agile/Scrum, WBS & Mitigasi Risiko
-category: office
-weight: 2
-summary: Work Breakdown Structure, estimasi jadwal & jalur kritis, sprint planning, RACI, register risiko & status report.
-triggers: manajemen proyek, project management, scrum, agile, sprint planning, wbs, raci, timeline proyek, jadwal proyek, mitigasi risiko, retrospective, kanban board
+description: "Manajemen Proyek, Agile/Scrum, WBS & Mitigasi Risiko"
 ---
+
+# Manajemen Proyek, Agile/Scrum, WBS & Mitigasi Risiko
+
 # Manajemen Proyek Praktis (Agile/Scrum, WBS & Kontrol Risiko)
 
 Susun rencana proyek yang realistis, transparan tanggung jawabnya, dan mudah dipantau progresnya dari kick-off hingga serah-terima.

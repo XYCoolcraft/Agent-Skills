@@ -1,11 +1,10 @@
 ---
 name: debugging-protocol
-title: Protokol debugging sistematis
-category: code
-weight: 4
-summary: Reproduksi, isolasi, hipotesis, bukti, perbaikan akar masalah, tes regresi.
-triggers: debug, debugging, error, eror, bug, galat, tidak jalan, gak jalan, nggak jalan, rusak, crash, exception, stack trace, traceback, kenapa error, fix bug, perbaiki error, tidak berfungsi, not working, undefined is not, cannot read, ModuleNotFound
+description: "Protokol debugging sistematis"
 ---
+
+# Protokol debugging sistematis
+
 # Protokol Debugging Sistematis (Berbasis Bukti, Bukan Tebak-Tebakan)
 
 Saat menangani bug, crash, atau perilaku aneh, ikuti metode ilmiah yang disiplin agar perbaikan menyentuh **akar masalah**, bukan menambal gejala atau merusak bagian lain.

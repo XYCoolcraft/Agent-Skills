@@ -1,11 +1,10 @@
 ---
 name: sql-database-design
-title: Desain basis data & SQL
-category: code
-weight: 2
-summary: Normalisasi, kunci, indeks, migrasi, kueri aman dan cepat, SQLite/PostgreSQL/MySQL.
-triggers: database, basis data, sql, sqlite, postgres, postgresql, mysql, query sql, skema database, schema, normalisasi, migrasi database, join, indeks database, erd
+description: "Desain basis data & SQL"
 ---
+
+# Desain basis data & SQL
+
 # Desain Basis Data Relasional & Optimasi Kueri SQL
 
 Rancang skema database (PostgreSQL, SQLite, MySQL) yang menjaga integritas data secara struktural, cepat saat data membesar, dan aman untuk evolusi jangka panjang.

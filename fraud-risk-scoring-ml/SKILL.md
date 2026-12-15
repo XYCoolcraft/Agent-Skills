@@ -1,11 +1,9 @@
 ---
 name: fraud-risk-scoring-ml
-title: Fraud Detection & Credit Risk Scoring Machine Learning
-category: ai
-weight: 3
-summary: Pemodelan deteksi penipuan transaksi & credit scoring: penanganan extreme class imbalance, velocity/graph features, WoE/IV, kalibrasi probabilitas, dan cost-sensitive thresholding.
-triggers: fraud detection, credit scoring, risk scoring, extreme imbalance, woe iv, ks statistic, velocity features, chargeback ml
+description: "Fraud Detection & Credit Risk Scoring Machine Learning"
 ---
+
+# Fraud Detection & Credit Risk Scoring Machine Learning
 
 # Fraud Detection & Credit Risk Scoring Machine Learning
 

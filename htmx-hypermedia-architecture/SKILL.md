@@ -1,11 +1,10 @@
 ---
 name: htmx-hypermedia-architecture
-title: HTMX & Hypermedia-Driven Web Architecture
-category: code
-weight: 3
-summary: Arsitektur web berbasis HTML-over-the-wire dengan HTMX: hx-swap, out-of-band updates, HX-Trigger, CSRF, validasi form, dan polling/SSE.
-triggers: htmx, hx-get, hx-post, hx-swap, hx-target, hx-swap-oob, hypermedia driven, html over the wire
+description: "HTMX & Hypermedia-Driven Web Architecture"
 ---
+
+# HTMX & Hypermedia-Driven Web Architecture
+
 # HTMX & Hypermedia-Driven Web Architecture
 
 Bangun aplikasi web interaktif cepat dengan kompleksitas frontend minimal menggunakan prinsip HATEOAS: server tetap menjadi sumber kebenaran tunggal yang mengembalikan fragmen HTML siap pakai.

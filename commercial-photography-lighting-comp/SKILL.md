@@ -1,11 +1,9 @@
 ---
 name: commercial-photography-lighting-comp
-title: Commercial Photography Lighting, Framing & Composition
-category: media
-weight: 3
-summary: Fotografi komersial & editorial: hukum invers kuadrat cahaya, setup lighting 1–4 lampu, framing untuk copy space iklan, dan kontrol warna akurat.
-triggers: fotografi komersial, lighting fotografi, komposisi foto, studio foto, strobe lighting, editorial photography
+description: "Commercial Photography Lighting, Framing & Composition"
 ---
+
+# Commercial Photography Lighting, Framing & Composition
 
 # Commercial Photography Lighting, Framing & Composition
 

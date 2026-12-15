@@ -1,11 +1,10 @@
 ---
 name: rust-systems-cli
-title: Pemrograman Rust (Systems, Async Tokio & CLI)
-category: code
-weight: 3
-summary: Ownership/borrowing idiomatis, error handling thiserror/anyhow, serde, Tokio async, CLI clap, cargo test.
-triggers: rust, rustlang, cargo, tokio, clap rust, serde, borrow checker, crate rust, rust cli, axum, actix
+description: "Pemrograman Rust (Systems, Async Tokio & CLI)"
 ---
+
+# Pemrograman Rust (Systems, Async Tokio & CLI)
+
 # Pemrograman Rust Aman, Cepat & Idiomatis
 
 Tulis kode Rust yang memanfaatkan sistem tipe dan ownership untuk keamanan memori tanpa *runtime overhead*, bebas `unwrap()` sembarangan di kode produksi.

@@ -1,11 +1,9 @@
 ---
 name: personal-cyber-hygiene-antiscam
-title: Kebersihan Siber Pribadi, Password Security & Playbook Anti-Scam Indonesia
-category: general
-weight: 3
-summary: Perlindungan keamanan digital pribadi dan keluarga: password manager & MFA tahan phishing, pengamanan akun bank/WhatsApp, deteksi modus scam Indonesia (APK/sniffing), dan respons insiden.
-triggers: cyber hygiene, anti scam, penipuan apk whatsapp, keamanan akun pribadi, password manager, akun dibajak
+description: "Kebersihan Siber Pribadi, Password Security & Playbook Anti-Scam Indonesia"
 ---
+
+# Kebersihan Siber Pribadi, Password Security & Playbook Anti-Scam Indonesia
 
 # Kebersihan Siber Pribadi, Password Security & Playbook Anti-Scam Indonesia
 

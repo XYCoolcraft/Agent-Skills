@@ -1,11 +1,10 @@
 ---
 name: music-webaudio-synth
-title: Musik & suara dengan Web Audio / sintesis
-category: media
-weight: 2
-summary: Osilator, envelope, filter, sequencer, drum sintetis, efek, analyser, ekspor WAV.
-triggers: web audio, audio sintetis, synthesizer, synth, sequencer, drum machine, beat maker, musik generatif, generative music, bikin musik, buat musik, efek suara, sound effect, sfx, nada, piano virtual, metronom, wav export
+description: "Musik & suara dengan Web Audio / sintesis"
 ---
+
+# Musik & suara dengan Web Audio / sintesis
+
 # Sintesis Musik, Sequencer & Efek Suara dengan Web Audio API
 
 Bangun instrumen, drum machine, musik generatif, dan efek suara (SFX) jernih langsung di browser menggunakan Web Audio API tanpa file MP3 eksternal—bebas *click/pop* dan mendukung ekspor WAV.

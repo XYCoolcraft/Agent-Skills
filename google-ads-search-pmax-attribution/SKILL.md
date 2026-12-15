@@ -1,11 +1,9 @@
 ---
 name: google-ads-search-pmax-attribution
-title: Google Ads Search, Performance Max & ROAS Attribution
-category: business
-weight: 3
-summary: Playbook Google Ads berbasis intent tinggi: struktur Search STAG, match types & negative keywords, Performance Max (PMax) asset groups, Quality Score, dan atribusi konversi.
-triggers: google ads, google search ads, performance max, pmax, quality score, negative keywords, cpc google, roas google ads
+description: "Google Ads Search, Performance Max & ROAS Attribution"
 ---
+
+# Google Ads Search, Performance Max & ROAS Attribution
 
 # Google Ads Search, Performance Max & ROAS Attribution
 

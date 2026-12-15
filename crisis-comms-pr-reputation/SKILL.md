@@ -1,11 +1,9 @@
 ---
 name: crisis-comms-pr-reputation
-title: Crisis Communications, PR & Incident Stakeholder Management
-category: business
-weight: 3
-summary: Penanganan krisis komunikasi & reputasi secara tenang dan terstruktur: holding statement cepat, matriks stakeholder, permintaan maaf akuntabel, dan Q&A.
-triggers: krisis komunikasi, crisis comms, press release krisis, klarifikasi publik, public relations, reputasi brand
+description: "Crisis Communications, PR & Incident Stakeholder Management"
 ---
+
+# Crisis Communications, PR & Incident Stakeholder Management
 
 # Crisis Communications, PR & Incident Stakeholder Management
 

@@ -1,11 +1,10 @@
 ---
 name: bundle-size-tree-shaking-audit
-title: Bundle Size Reduction, Tree-Shaking & Code Splitting Audit
-category: code
-weight: 3
-summary: Audit sistematis ukuran JavaScript & CSS produksi: analisis treemap, sideEffects tree-shaking, barrel file elimination, lazy route splitting, dan CI size-limit budget.
-triggers: bundle size audit, tree shaking, size-limit, bundle analyzer, barrel file performance, code splitting audit, sideEffects package.json, javascript bloat
+description: "Bundle Size Reduction, Tree-Shaking & Code Splitting Audit"
 ---
+
+# Bundle Size Reduction, Tree-Shaking & Code Splitting Audit
+
 # Bundle Size Reduction, Tree-Shaking & Code Splitting Audit
 
 Pangkas ukuran JavaScript dan CSS initial load secara sistematis untuk mempercepat waktu download, parse, dan eksekusi di perangkat mobile kelas menengah serta menjaga anggaran performa tetap terkunci di CI.

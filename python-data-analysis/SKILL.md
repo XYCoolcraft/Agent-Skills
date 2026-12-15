@@ -1,11 +1,10 @@
 ---
 name: python-data-analysis
-title: Analisis data dengan Python (pandas, grafik)
-category: code
-weight: 3
-summary: Membersihkan data, EDA, statistik dasar, visualisasi, laporan reproducible.
-triggers: python, pandas, analisis data, data analysis, csv, excel python, matplotlib, numpy, data cleaning, bersihkan data, statistik, regresi, machine learning sederhana, scikit-learn, jupyter, notebook
+description: "Analisis data dengan Python (pandas, grafik)"
 ---
+
+# Analisis data dengan Python (pandas, grafik)
+
 # Analisis Data Reproducible dengan Python (Pandas, NumPy, Matplotlib/Seaborn)
 
 Lakukan analisis data end-to-end yang akurat, bersih, bebas bias, dan mudah direproduksi ulang dari data mentah hingga kesimpulan bisnis.

@@ -1,11 +1,9 @@
 ---
 name: customer-discovery-user-research
-title: Customer Discovery, JTBD & User Research
-category: business
-weight: 3
-summary: Metodologi riset pengguna & validasi masalah: wawancara ala The Mom Test, Jobs-to-be-Done, usability testing, dan sintesis temuan bebas bias.
-triggers: user research, customer discovery, mom test, jobs to be done, jtbd, usability testing, validasi ide produk
+description: "Customer Discovery, JTBD & User Research"
 ---
+
+# Customer Discovery, JTBD & User Research
 
 # Customer Discovery, JTBD & User Research
 

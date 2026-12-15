@@ -1,11 +1,9 @@
 ---
 name: conversion-rate-optimization-cro
-title: Conversion Rate Optimization (CRO) & Funnel Diagnostics
-category: business
-weight: 3
-summary: Audit dan optimasi konversi berbasis bukti: analisis drop-off funnel, eliminasi friksi checkout/signup, social proof, dan prioritisasi eksperimen ICE/PIE.
-triggers: conversion rate, cro audit, optimasi konversi, checkout drop off, funnel konversi, bounce rate tinggi
+description: "Conversion Rate Optimization (CRO) & Funnel Diagnostics"
 ---
+
+# Conversion Rate Optimization (CRO) & Funnel Diagnostics
 
 # Conversion Rate Optimization (CRO) & Funnel Diagnostics
 

@@ -1,11 +1,10 @@
 ---
 name: technical-writing
-title: Penulisan teknis (README, dokumentasi, panduan)
-category: writing
-weight: 3
-summary: README yang bisa dijalankan, tutorial, referensi API, changelog, ADR, gaya jelas.
-triggers: readme, dokumentasi, documentation, dokumentasi teknis, tutorial, panduan penggunaan, user guide, changelog, how-to, sop, runbook, spesifikasi, proposal teknis, buat dokumen teknis
+description: "Penulisan teknis (README, dokumentasi, panduan)"
 ---
+
+# Penulisan teknis (README, dokumentasi, panduan)
+
 # Penulisan Teknis: README, Dokumentasi, Runbook & ADR
 
 Tulis dokumentasi teknis yang akurat, mudah dipindai, langsung dapat dijalankan (*copy-pasteable*), dan benar-benar membantu pembaca menyelesaikan tugasnya dalam hitungan menit.

@@ -1,11 +1,10 @@
 ---
 name: react-native-expo
-title: React Native & Expo Mobile App
-category: code
-weight: 3
-summary: Expo Router, FlatList/FlashList, Reanimated, SecureStore, izin native, EAS Build.
-triggers: react native, expo, expo router, eas build, reanimated, asyncstorage, aplikasi react native
+description: "React Native & Expo Mobile App"
 ---
+
+# React Native & Expo Mobile App
+
 # Pengembangan Aplikasi Mobile dengan React Native & Expo
 
 Bangun aplikasi iOS dan Android yang responsif, terasa native, hemat baterai, dan mudah dirilis lewat alur Expo modern.

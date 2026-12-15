@@ -1,11 +1,9 @@
 ---
 name: data-quality-gx-soda-contracts
-title: Data Quality Engineering: Great Expectations, Soda & Data Contracts
-category: data
-weight: 3
-summary: Menjamin integritas pipeline data & ML: Open Data Contract Standard (ODCS), validasi Great Expectations/SodaCL/dbt tests, circuit breaker Write-Audit-Publish (WAP), dan deteksi anomali volume.
-triggers: data quality, great expectations, soda core, data contracts, write audit publish, data observability, schema drift
+description: "Data Quality Engineering: Great Expectations, Soda & Data Contracts"
 ---
+
+# Data Quality Engineering: Great Expectations, Soda & Data Contracts
 
 # Data Quality Engineering: Great Expectations, Soda & Data Contracts
 

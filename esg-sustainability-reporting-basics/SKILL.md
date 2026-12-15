@@ -1,11 +1,9 @@
 ---
 name: esg-sustainability-reporting-basics
-title: ESG, Emisi Karbon Scope 1-3 & Sustainability Reporting (GRI/OJK)
-category: business
-weight: 3
-summary: Panduan praktis implementasi ESG dan pelaporan keberlanjutan di Indonesia (POJK 51/2017, GRI, IFRS S1/S2): Materiality Assessment, inventarisasi emisi GRK Scope 1-3, dan anti-greenwashing.
-triggers: esg reporting, laporan keberlanjutan, sustainability report, emisi karbon scope 1 2 3, pojk 51, gri standards, jejak karbon bisnis
+description: "ESG, Emisi Karbon Scope 1-3 & Sustainability Reporting (GRI/OJK)"
 ---
+
+# ESG, Emisi Karbon Scope 1-3 & Sustainability Reporting (GRI/OJK)
 
 # ESG, Emisi Karbon Scope 1-3 & Sustainability Reporting (GRI/OJK)
 

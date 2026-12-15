@@ -1,11 +1,9 @@
 ---
 name: color-grading-davinci-luts
-title: Color Grading Workflow (DaVinci Resolve, Scopes & LUTs)
-category: media
-weight: 3
-summary: Alur kerja color correction & grading profesional di DaVinci Resolve: color management (CST/ACES), membaca scopes, node tree terstruktur, skin tone, dan delivery.
-triggers: color grading, davinci resolve, lut, color correction, waveform scopes, rec709
+description: "Color Grading Workflow (DaVinci Resolve, Scopes & LUTs)"
 ---
+
+# Color Grading Workflow (DaVinci Resolve, Scopes & LUTs)
 
 # Color Grading Workflow (DaVinci Resolve, Scopes & LUTs)
 

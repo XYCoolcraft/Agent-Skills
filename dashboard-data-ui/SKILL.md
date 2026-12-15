@@ -1,12 +1,10 @@
 ---
 name: dashboard-data-ui
-title: Dashboard & aplikasi data (tabel, grafik, filter)
-category: design
-weight: 3
-summary: Hierarki KPI, tabel responsif, filter, state kosong/galat, grafik jujur, pola admin panel.
-triggers: dashboard, admin panel, panel admin, backoffice, back office, analytics, analitik, kpi, laporan visual, tabel data, data table, crm, inventori, pos kasir, aplikasi kasir, monitoring, panel kontrol, control panel
-always_with: web
+description: "Dashboard & aplikasi data (tabel, grafik, filter)"
 ---
+
+# Dashboard & aplikasi data (tabel, grafik, filter)
+
 # Desain Dashboard, Admin Panel & Aplikasi Data
 
 Bangun antarmuka operasional yang memudahkan pengguna mengambil keputusan dalam 5 detik pertama: hierarki informasi tajam, kepadatan seimbang, angka presisi, dan alur CRUD/filter yang cepat.

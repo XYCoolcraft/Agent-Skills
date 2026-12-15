@@ -1,11 +1,9 @@
 ---
 name: dropshipping-reseller-margin-risk
-title: Dropshipping, Reseller & White-Label Margin & Risk Control
-category: business
-weight: 3
-summary: Playbook bisnis perdagangan modal ringan (reseller, dropship, maklon/white-label): kalkulasi margin bersih pasca-potongan platform, audit supplier anti-zonk, kontrol retur/COD, dan jalur naik kelas.
-triggers: bisnis dropship, bisnis reseller, white label maklon, margin reseller, kontrol retur cod, audit supplier, jualan tanpa stok
+description: "Dropshipping, Reseller & White-Label Margin & Risk Control"
 ---
+
+# Dropshipping, Reseller & White-Label Margin & Risk Control
 
 # Dropshipping, Reseller & White-Label Margin & Risk Control
 

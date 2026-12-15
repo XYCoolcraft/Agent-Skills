@@ -1,11 +1,9 @@
 ---
 name: jax-flax-scientific-ml
-title: JAX, Flax NNX & Scientific Machine Learning (DiffEq/PINNs)
-category: ai
-weight: 3
-summary: Komputasi ilmiah & ML berkecepatan XLA dengan JAX: transformasi fungsional (jit, vmap, grad, pmap/sharding), Flax NNX, PRNG deterministik, dan differential equations (Diffrax/PINNs).
-triggers: jax, flax nnx, xla jit, vmap grad, optax, diffrax, equinox, scientific ml, pinn
+description: "JAX, Flax NNX & Scientific Machine Learning (DiffEq/PINNs)"
 ---
+
+# JAX, Flax NNX & Scientific Machine Learning (DiffEq/PINNs)
 
 # JAX, Flax NNX & Scientific Machine Learning (DiffEq/PINNs)
 

@@ -1,11 +1,10 @@
 ---
 name: lit-web-components-library
-title: Lit Web Components & Cross-Framework UI Libraries
-category: code
-weight: 3
-summary: Membangun design system library lintas-framework dengan Lit 3: reactive properties, Reactive Controllers, Context, Directives, dan wrapper React/Vue.
-triggers: lit element, lit-html, lit web components, ReactiveController, lit context, lit react wrapper, custom element lit, lit directive
+description: "Lit Web Components & Cross-Framework UI Libraries"
 ---
+
+# Lit Web Components & Cross-Framework UI Libraries
+
 # Lit Web Components & Cross-Framework UI Libraries
 
 Bangun pustaka komponen UI berbasis Lit 3 yang sangat ringan (~5 KB gzip), dapat dipakai langsung di HTML murni, React, Vue, Angular, dan Svelte, dengan performa update DOM berbasis tagged template literal.

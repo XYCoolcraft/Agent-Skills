@@ -1,11 +1,9 @@
 ---
 name: multimodal-vlm-document-ocr
-title: Multimodal VLM Document Intelligence & Structured OCR
-category: ai
-weight: 3
-summary: Ekstraksi dokumen kompleks (invoice, faktur pajak, tabel, scan PDF, grafik) dengan VLM + OCR: DPI optimal, schema grounding, dan verifikasi silang.
-triggers: vlm ocr, document intelligence, ekstraksi invoice, scan pdf ke json, faktur pajak ocr, table extraction pdf, multimodal document
+description: "Multimodal VLM Document Intelligence & Structured OCR"
 ---
+
+# Multimodal VLM Document Intelligence & Structured OCR
 
 # Multimodal VLM Document Intelligence & Structured OCR
 

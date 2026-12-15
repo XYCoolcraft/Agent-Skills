@@ -1,11 +1,9 @@
 ---
 name: blue-green-canary-db-rollouts
-title: Blue-Green, Canary & Zero-Downtime Database Rollouts
-category: ops
-weight: 4
-summary: Strategi deployment tanpa downtime: Argo Rollouts/ALB Canary analisis metrik otomatis, Blue-Green cutover, dan pola Expand-and-Contract untuk migrasi database aman.
-triggers: blue green deployment, canary deployment, zero downtime migration, expand and contract, argo rollouts, online migration, rollback database
+description: "Blue-Green, Canary & Zero-Downtime Database Rollouts"
 ---
+
+# Blue-Green, Canary & Zero-Downtime Database Rollouts
 
 # Blue-Green, Canary & Zero-Downtime Database Rollouts
 

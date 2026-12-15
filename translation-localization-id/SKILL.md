@@ -1,11 +1,10 @@
 ---
 name: translation-localization-id
-title: Terjemahan & lokalisasi Indonesia
-category: writing
-weight: 2
-summary: Menerjemahkan natural, register formal/santai, lokalisasi UI, format tanggal/angka/mata uang.
-triggers: terjemahkan, terjemahan, translate, translation, lokalisasi, localization, i18n, bahasa inggris ke indonesia, indonesia ke inggris, alih bahasa, subtitle, subtitel, bahasa jawa, bahasa sunda
+description: "Terjemahan & lokalisasi Indonesia"
 ---
+
+# Terjemahan & lokalisasi Indonesia
+
 # Terjemahan & Lokalisasi Bahasa Indonesia (Natural, Akurat & Kontekstual)
 
 Hasilkan terjemahan yang terasa ditulis langsung oleh penutur asli—bukan terjemahan harfiah kata-per-kata yang kaku—sambil menjaga ketepatan makna, register, dan konsistensi terminologi.

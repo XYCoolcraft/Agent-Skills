@@ -1,12 +1,10 @@
 ---
 name: data-viz-charts
-title: Visualisasi data & grafik
-category: design
-weight: 3
-summary: Memilih jenis grafik, SVG/Canvas tanpa pustaka, skala, label, animasi, aksesibilitas, grafik jujur.
-triggers: grafik, chart, charts, visualisasi data, data visualization, diagram batang, bar chart, line chart, pie chart, diagram lingkaran, heatmap, scatter plot, histogram, plot data, infografis, infographic, d3, chart.js
-always_with: web
+description: "Visualisasi data & grafik"
 ---
+
+# Visualisasi data & grafik
+
 # Visualisasi Data & Grafik Jujur Berstandar Editorial
 
 Buat grafik yang langsung terbaca maknanya, akurat secara matematis, responsif, dan indah—baik menggunakan SVG/Canvas murni tanpa dependensi eksternal maupun pustaka (Chart.js, ECharts, D3, Matplotlib).

@@ -1,11 +1,9 @@
 ---
 name: release-engineering-semver
-title: Release Engineering, SemVer & Safe Deployment
-category: ops
-weight: 3
-summary: Manajemen rilis perangkat lunak disiplin: Semantic Versioning, Conventional Commits, Changesets, canary/blue-green deploy, dan rollback cepat.
-triggers: semver, semantic versioning, changesets, release engineering, canary deployment, blue green deployment, changelog otomatis
+description: "Release Engineering, SemVer & Safe Deployment"
 ---
+
+# Release Engineering, SemVer & Safe Deployment
 
 # Release Engineering, SemVer & Safe Deployment
 

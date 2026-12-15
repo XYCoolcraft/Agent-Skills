@@ -1,11 +1,10 @@
 ---
 name: product-prd-spec
-title: Product Requirements Document (PRD) & Spesifikasi Fitur
-category: writing
-weight: 2
-summary: Latar masalah, target pengguna, user stories, acceptance criteria Gherkin, non-goals, metrik sukses & rollout.
-triggers: prd, product requirement, spesifikasi produk, product spec, user story, user stories, acceptance criteria, feature spec, roadmap produk, product manager
+description: "Product Requirements Document (PRD) & Spesifikasi Fitur"
 ---
+
+# Product Requirements Document (PRD) & Spesifikasi Fitur
+
 # Penyusunan Product Requirements Document (PRD) yang Tajam & Eksekutabel
 
 Tulis PRD yang menyatukan tim Product, Engineering, Design, dan QA tanpa ambiguitas—fokus pada masalah nyata, batasan ruang lingkup, dan kriteria keberhasilan terukur.

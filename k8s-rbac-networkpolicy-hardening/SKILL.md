@@ -1,11 +1,9 @@
 ---
 name: k8s-rbac-networkpolicy-hardening
-title: Kubernetes RBAC, Pod Security & NetworkPolicy Hardening
-category: security
-weight: 4
-summary: Pengamanan cluster Kubernetes produksi: least-privilege RBAC, menonaktifkan automountServiceAccountToken, default-deny NetworkPolicies, dan Kyverno/OPA admission control.
-triggers: kubernetes rbac, networkpolicy, pod security admission, kyverno, opa gatekeeper, clusterrole, serviceaccount token, k8s hardening
+description: "Kubernetes RBAC, Pod Security & NetworkPolicy Hardening"
 ---
+
+# Kubernetes RBAC, Pod Security & NetworkPolicy Hardening
 
 # Kubernetes RBAC, Pod Security & NetworkPolicy Hardening
 

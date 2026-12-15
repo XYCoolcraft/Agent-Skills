@@ -1,11 +1,9 @@
 ---
 name: concurrency-async-patterns
-title: Concurrency, Parallelism & Async Patterns
-category: code
-weight: 3
-summary: Penanganan race condition, deadlock, lock contention, worker pool, structured concurrency, dan konsistensi data paralel di backend & systems.
-triggers: concurrency, race condition, deadlock, worker pool, mutex, semaphore, async await parallel, thread safety, optimistic lock
+description: "Concurrency, Parallelism & Async Patterns"
 ---
+
+# Concurrency, Parallelism & Async Patterns
 
 # Concurrency, Parallelism & Async Patterns
 

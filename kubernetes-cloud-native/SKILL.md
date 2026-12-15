@@ -1,11 +1,10 @@
 ---
 name: kubernetes-cloud-native
-title: Kubernetes & Orkestrasi Container Cloud-Native
-category: code
-weight: 2
-summary: Deployment, Service, Ingress, ConfigMap/Secret, probes, Resource Requests/Limits, HPA, Helm.
-triggers: kubernetes, k8s, kubectl, helm chart, pod kubernetes, deployment yaml, ingress k8s, statefulset, hpa kubernetes
+description: "Kubernetes & Orkestrasi Container Cloud-Native"
 ---
+
+# Kubernetes & Orkestrasi Container Cloud-Native
+
 # Arsitektur & Manifest Kubernetes Siap Produksi
 
 Tulis manifest Kubernetes / Helm chart yang tangguh, dapat di-autoscale dengan aman, dan mengikuti standar keamanan pod modern.

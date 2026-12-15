@@ -1,11 +1,9 @@
 ---
 name: short-story-literary-fiction-craft
-title: Short Story & Literary Fiction Craft
-category: writing
-weight: 3
-summary: Teknik penulisan cerpen dan fiksi sastra: ekonomi kata, kompresi waktu, motif simbolik, subteks Chekhov, dan akhir yang menggema (resonant ending).
-triggers: cerpen, short story, fiksi sastra, literary fiction, menulis cerpen, prosa sastra
+description: "Short Story & Literary Fiction Craft"
 ---
+
+# Short Story & Literary Fiction Craft
 
 # Short Story & Literary Fiction Craft
 

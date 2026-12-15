@@ -1,11 +1,9 @@
 ---
 name: java-spring-boot-enterprise
-title: Enterprise Java 21+ & Spring Boot 3 Production Engineering
-category: code
-weight: 3
-summary: Pengembangan layanan produksi Java 21 & Spring Boot 3: Virtual Threads, JPA/Hibernate N+1 & HikariCP tuning, transaksi aman, dan observability.
-triggers: spring boot, java 21, virtual threads, hibernate jpa, hikaricp, spring security, spring data
+description: "Enterprise Java 21+ & Spring Boot 3 Production Engineering"
 ---
+
+# Enterprise Java 21+ & Spring Boot 3 Production Engineering
 
 # Enterprise Java 21+ & Spring Boot 3 Production Engineering
 

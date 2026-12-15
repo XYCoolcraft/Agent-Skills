@@ -1,11 +1,10 @@
 ---
 name: prompt-engineering
-title: Rekayasa prompt untuk model AI
-category: writing
-weight: 2
-summary: Menulis prompt/sistem prompt yang jelas: peran, konteks, format, contoh, evaluasi.
-triggers: prompt, prompt engineering, buat prompt, bikin prompt, system prompt, sistem prompt, prompt untuk ai, prompt chatgpt, prompt midjourney, prompt gambar, prompt video, optimalkan prompt, jailbreak prompt
+description: "Rekayasa prompt untuk model AI"
 ---
+
+# Rekayasa prompt untuk model AI
+
 # Rekayasa Prompt (Prompt Engineering) Sistematis & Terukur
 
 Rancang system prompt dan user prompt yang presisi, konsisten antar-eksekusi, hemat token, dan tahan terhadap input rancu maupun *prompt injection*.

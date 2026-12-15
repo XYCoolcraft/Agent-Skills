@@ -1,11 +1,9 @@
 ---
 name: travel-itinerary-budget-logistics
-title: Perencanaan Itinerary Perjalanan, Logistik Transportasi & Anggaran
-category: general
-weight: 3
-summary: Merancang itinerary perjalanan domestik & internasional yang realistis dan bebas lelah: pengelompokan klaster geografis, buffer transit, rincian anggaran, dan dokumen perjalanan.
-triggers: itinerary liburan, rencana perjalanan, budget liburan, trip planner, jadwal wisata, logistik traveling
+description: "Perencanaan Itinerary Perjalanan, Logistik Transportasi & Anggaran"
 ---
+
+# Perencanaan Itinerary Perjalanan, Logistik Transportasi & Anggaran
 
 # Perencanaan Itinerary Perjalanan, Logistik Transportasi & Anggaran
 

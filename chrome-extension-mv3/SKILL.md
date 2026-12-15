@@ -1,11 +1,10 @@
 ---
 name: chrome-extension-mv3
-title: Ekstensi Browser Chrome/Edge (Manifest V3)
-category: code
-weight: 3
-summary: Manifest V3, service worker, content scripts, message passing, chrome.storage, izin minimal.
-triggers: chrome extension, ekstensi chrome, browser extension, manifest v3, manifest.json extension, content script, popup extension, edge extension, firefox addon
+description: "Ekstensi Browser Chrome/Edge (Manifest V3)"
 ---
+
+# Ekstensi Browser Chrome/Edge (Manifest V3)
+
 # Pengembangan Ekstensi Browser Modern (Manifest V3)
 
 Bangun ekstensi Chrome/Edge/Brave (dan kompatibel Firefox WebExtensions) yang patuh kebijakan Manifest V3, hemat memori, dan aman dari celah lintas-konteks.

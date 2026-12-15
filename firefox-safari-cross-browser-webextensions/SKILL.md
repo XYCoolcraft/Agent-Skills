@@ -1,11 +1,10 @@
 ---
 name: firefox-safari-cross-browser-webextensions
-title: Cross-Browser WebExtensions: Firefox Gecko & Safari WebKit
-category: code
-weight: 3
-summary: Porting dan arsitektur WebExtension MV3 lintas Chrome, Firefox (Gecko), dan Safari (macOS/iOS Xcode): webextension-polyfill, manifest diffs, dan signing.
-triggers: firefox webextension, safari webextension, cross-browser extension, webextension-polyfill, browser_specific_settings, safari-web-extension-converter, wxt extension, gecko manifest
+description: "Cross-Browser WebExtensions: Firefox Gecko & Safari WebKit"
 ---
+
+# Cross-Browser WebExtensions: Firefox Gecko & Safari WebKit
+
 # Cross-Browser WebExtensions: Firefox Gecko & Safari WebKit
 
 Bangun satu basis kode ekstensi browser Manifest V3 yang berjalan konsisten di **Chrome/Edge**, **Firefox (Gecko)**, dan **Safari (macOS & iOS)** tanpa terpecah menjadi tiga repo terpisah.

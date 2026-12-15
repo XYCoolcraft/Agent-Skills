@@ -1,11 +1,9 @@
 ---
 name: digital-product-micro-saas-bootstrapping
-title: Digital Product, Infoproduct & Micro-SaaS Bootstrapping
-category: business
-weight: 3
-summary: Playbook membangun & memonetisasi produk digital (template, ebook, toolkit) dan Micro-SaaS tanpa modal VC: validasi masalah sempit, pre-selling, arsitektur MVP ramping, distribusi, dan retensi.
-triggers: micro saas, produk digital, bootstrapping startup, jual template notion, infoproduct, indie hacker, mrr micro saas
+description: "Digital Product, Infoproduct & Micro-SaaS Bootstrapping"
 ---
+
+# Digital Product, Infoproduct & Micro-SaaS Bootstrapping
 
 # Digital Product, Infoproduct & Micro-SaaS Bootstrapping
 

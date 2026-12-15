@@ -1,11 +1,9 @@
 ---
 name: risk-management-bcp-continuity
-title: Enterprise Risk Management (ISO 31000) & Business Continuity Plan (BCP)
-category: business
-weight: 3
-summary: Playbook manajemen risiko perusahaan (ISO 31000) dan Business Continuity Plan (ISO 22301): Risk Register 5x5, Business Impact Analysis (BIA), RTO/RPO, mitigasi 4T, dan simulasi krisis.
-triggers: risk management, manajemen risiko, business continuity plan, bcp, iso 31000, risk register, rto rpo, disaster recovery
+description: "Enterprise Risk Management (ISO 31000) & Business Continuity Plan (BCP)"
 ---
+
+# Enterprise Risk Management (ISO 31000) & Business Continuity Plan (BCP)
 
 # Enterprise Risk Management (ISO 31000) & Business Continuity Plan (BCP)
 

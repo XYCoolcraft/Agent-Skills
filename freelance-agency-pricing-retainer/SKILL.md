@@ -1,11 +1,9 @@
 ---
 name: freelance-agency-pricing-retainer
-title: Freelance & Agency Business: Value Pricing, Retainer & Scope Control
-category: business
-weight: 3
-summary: Playbook profitabilitas freelancer, konsultan, dan agensi kreatif/IT: transisi hourly ke value-based & retainer pricing, utilization rate, pencegahan scope creep, kontrak DP/termin, dan kapasitas tim.
-triggers: harga freelance, pricing agency, retainer klien, scope creep, kontrak freelancer, rate card agensi, proposal agensi, utilization rate
+description: "Freelance & Agency Business: Value Pricing, Retainer & Scope Control"
 ---
+
+# Freelance & Agency Business: Value Pricing, Retainer & Scope Control
 
 # Freelance & Agency Business: Value Pricing, Retainer & Scope Control
 

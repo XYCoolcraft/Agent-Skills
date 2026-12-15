@@ -1,11 +1,9 @@
 ---
 name: sqlite-production-litestream
-title: Production SQLite, WAL Tuning & Litestream Replication
-category: data
-weight: 3
-summary: Menjalankan SQLite secara tangguh di produksi: WAL mode, PRAGMA tuning, pencegahan SQLITE_BUSY, FTS5 full-text search, dan replikasi Litestream/Turso.
-triggers: sqlite production, wal mode, sqlite_busy, litestream, turso libsql, fts5 sqlite, pragma sqlite
+description: "Production SQLite, WAL Tuning & Litestream Replication"
 ---
+
+# Production SQLite, WAL Tuning & Litestream Replication
 
 # Production SQLite, WAL Tuning & Litestream Replication
 

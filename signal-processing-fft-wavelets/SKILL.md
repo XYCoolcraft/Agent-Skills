@@ -1,11 +1,9 @@
 ---
 name: signal-processing-fft-wavelets
-title: Digital Signal Processing (DSP), FFT, Filter Banks & Wavelets
-category: code
-weight: 3
-summary: Analisis & pemrosesan sinyal ilmiah/industri: teorema Nyquist & anti-aliasing, Welch PSD, desain filter IIR/FIR (sosfiltfilt), STFT vs Continuous/Discrete Wavelet Transform (PyWavelets).
-triggers: signal processing, fft, wavelet transform, pywavelets, butterworth filter, stft spectrogram, psd welch, dsp filter
+description: "Digital Signal Processing (DSP), FFT, Filter Banks & Wavelets"
 ---
+
+# Digital Signal Processing (DSP), FFT, Filter Banks & Wavelets
 
 # Digital Signal Processing (DSP), FFT, Filter Banks & Wavelets
 

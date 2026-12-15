@@ -1,11 +1,9 @@
 ---
 name: architecture-interior-space-planning
-title: Architecture & Interior Space Planning (Ergonomics & Flow)
-category: design
-weight: 3
-summary: Perencanaan tata ruang arsitektur & interior: zonasi publik-privat, dimensi antropometri standar, sirkulasi bebas hambatan, pencahayaan berlapis, dan ventilasi tropis.
-triggers: tata ruang interior, space planning, denah rumah, arsitektur interior, ergonomi ruang, zonasi ruang
+description: "Architecture & Interior Space Planning (Ergonomics & Flow)"
 ---
+
+# Architecture & Interior Space Planning (Ergonomics & Flow)
 
 # Architecture & Interior Space Planning (Ergonomics & Flow)
 

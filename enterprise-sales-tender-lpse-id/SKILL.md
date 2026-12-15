@@ -1,11 +1,9 @@
 ---
 name: enterprise-sales-tender-lpse-id
-title: Enterprise Sales, RFP Proposal & Pengadaan/Tender LPSE Indonesia
-category: business
-weight: 3
-summary: Playbook penjualan B2B korporasi & pengadaan pemerintah Indonesia (LPSE/SPSE/e-Katalog LKPP): kualifikasi MEDDPICC, penyusunan dokumen penawaran teknis & harga HPS, dan mitigasi risiko tender.
-triggers: enterprise sales, tender lpse, pengadaan pemerintah, e-katalog lkpp, proposal rfp, hps tender, meddpicc, b2b korporasi
+description: "Enterprise Sales, RFP Proposal & Pengadaan/Tender LPSE Indonesia"
 ---
+
+# Enterprise Sales, RFP Proposal & Pengadaan/Tender LPSE Indonesia
 
 # Enterprise Sales, RFP Proposal & Pengadaan/Tender LPSE Indonesia
 

@@ -1,11 +1,9 @@
 ---
 name: deep-work-productivity-systems
-title: Deep Work, Timeboxing & Personal Knowledge Systems
-category: general
-weight: 3
-summary: Merancang sistem produktivitas pribadi & tim yang berkelanjutan: Timeboxing, Deep Work, PARA/GTD, Weekly Review, dan protokol kerja asinkron.
-triggers: deep work, timeboxing, manajemen waktu, produktivitas pribadi, weekly review, gtd, para method, anti burnout
+description: "Deep Work, Timeboxing & Personal Knowledge Systems"
 ---
+
+# Deep Work, Timeboxing & Personal Knowledge Systems
 
 # Deep Work, Timeboxing & Personal Knowledge Systems
 

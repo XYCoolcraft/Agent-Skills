@@ -1,11 +1,9 @@
 ---
 name: paas-fly-railway-render-ops
-title: Fly.io, Railway & Render Production PaaS Operations
-category: ops
-weight: 3
-summary: Operasional produksi di PaaS modern (Fly.io, Railway, Render): fly.toml multi-region, private networking 6PN, zero-downtime deploy, volume, dan backup.
-triggers: fly.io, flyctl, fly.toml, railway app, render.com, render.yaml, paas deploy, 6pn fly
+description: "Fly.io, Railway & Render Production PaaS Operations"
 ---
+
+# Fly.io, Railway & Render Production PaaS Operations
 
 # Fly.io, Railway & Render Production PaaS Operations
 

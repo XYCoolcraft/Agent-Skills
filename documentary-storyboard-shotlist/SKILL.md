@@ -1,11 +1,9 @@
 ---
 name: documentary-storyboard-shotlist
-title: Documentary Storyboarding, Shot Lists & Field Production
-category: media
-weight: 3
-summary: Perencanaan produksi dokumenter dan film non-fiksi: treatment visual, shot list 5-shot sequence, B-roll bermakna, etika subjek, dan logistik lapangan.
-triggers: dokumenter, storyboard, shot list, produksi film dokumenter, b-roll, call sheet
+description: "Documentary Storyboarding, Shot Lists & Field Production"
 ---
+
+# Documentary Storyboarding, Shot Lists & Field Production
 
 # Documentary Storyboarding, Shot Lists & Field Production
 

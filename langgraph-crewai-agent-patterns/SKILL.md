@@ -1,11 +1,9 @@
 ---
 name: langgraph-crewai-agent-patterns
-title: LangGraph, CrewAI & AutoGen Production Agent Patterns
-category: ai
-weight: 3
-summary: Arsitektur agen AI deterministik & stateful: graf berstatus (LangGraph), checkpointing, human-in-the-loop interrupt, supervisor-worker, budget guard, dan replay debugging.
-triggers: langgraph, crewai, autogen, stateful agent, supervisor agent, human in the loop, agent workflow, checkpointer
+description: "LangGraph, CrewAI & AutoGen Production Agent Patterns"
 ---
+
+# LangGraph, CrewAI & AutoGen Production Agent Patterns
 
 # LangGraph, CrewAI & AutoGen Production Agent Patterns
 

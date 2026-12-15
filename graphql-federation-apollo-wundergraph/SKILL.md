@@ -1,11 +1,9 @@
 ---
 name: graphql-federation-apollo-wundergraph
-title: GraphQL Federation (Apollo Router & WunderGraph Cosmo)
-category: code
-weight: 3
-summary: Arsitektur federated supergraph dengan Apollo Federation v2 dan WunderGraph Cosmo: entities (@key), query planning, DataLoader anti-N+1, persisted queries, dan schema checks.
-triggers: graphql federation, apollo router, apollo federation, supergraph, subgraph, wundergraph, persisted queries, rover cli
+description: "GraphQL Federation (Apollo Router & WunderGraph Cosmo)"
 ---
+
+# GraphQL Federation (Apollo Router & WunderGraph Cosmo)
 
 # GraphQL Federation (Apollo Router & WunderGraph Cosmo)
 

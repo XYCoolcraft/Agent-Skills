@@ -1,11 +1,10 @@
 ---
 name: motion-reel
-title: Motion Reel & Showreel HTML (Kanvas, SVG, GSAP, Audio, Ekspor)
-category: media
-weight: 4
-summary: Playbook lengkap pembuatan motion reel / showreel profesional berbasis HTML5 Canvas/SVG/DOM beserta starter.html dan 11 contoh produksi di folder examples/.
-triggers: showreel, show reel, motion reel, reel motion, sizzle reel, kinetic typography, tipografi kinetik, title sequence, /video[^.!?\n]*?(promo|showreel|reel)/i, /animasi[^.!?\n]*?(reel|showreel|kinetik|tipografi)/i
+description: "Motion Reel & Showreel HTML (Kanvas, SVG, GSAP, Audio, Ekspor)"
 ---
+
+# Motion Reel & Showreel HTML (Kanvas, SVG, GSAP, Audio, Ekspor)
+
 # Motion Reel & Showreel Profesional (HTML5 Canvas / SVG / DOM)
 
 Skill ini memandu pembuatan **motion reel / showreel sinematik** berdurasi 10–30 detik yang mulus di 60fps, memiliki kurva gerak berkelas (spring, anticipation, overshoot, easing kustom), transisi antar-adegan yang presisi, serta dukungan opsional audio Web Audio API dan ekspor video.
@@ -38,3 +37,20 @@ Folder skill ini berisi aset produksi yang WAJIB dipelajari sebelum menulis kode
 1. Baca `playbook.md` dan `index.json` di `reference/motion-reel/` untuk memilih teknik yang paling cocok dengan brief pengguna.
 2. Salin struktur `starter.html` sebagai fondasi, lalu ubah identitas, palet, jumlah adegan, durasi, dan koreografi sesuai permintaan pengguna (jangan menyalin merek/teks dari contoh).
 3. Verifikasi di browser / headless check: pastikan tidak ada `console.error`, canvas merender penuh di rasio 16:9 dan 9:16, dan scrubber bisa melompat ke sembarang waktu `t` tanpa artefak.
+
+## Berkas & Subfolder Pendukung (`reference/motion-reel/`)
+- `examples/01-canvas-scene-functions.html`
+- `examples/02-canvas-compact.html`
+- `examples/03-canvas-design-reel.html`
+- `examples/04-canvas-audio.html`
+- `examples/05-canvas-beatgrid-export.html`
+- `examples/06-canvas-15s-7scenes.html`
+- `examples/07-canvas-8scenes-fx.html`
+- `examples/08-canvas-svg-hybrid.html`
+- `examples/09-gsap-svg-dom.html`
+- `examples/10-dom-seek-springs.html`
+- `examples/11-svg-seek-3d-bars.html`
+- `index.json`
+- `playbook.md`
+- `starter.html`
+

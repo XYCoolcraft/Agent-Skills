@@ -1,11 +1,9 @@
 ---
 name: monorepo-turborepo-pnpm
-title: Monorepo Architecture (Turborepo, pnpm & Nx)
-category: code
-weight: 3
-summary: Setup dan optimasi monorepo JavaScript/TypeScript profesional: pnpm workspaces, Turborepo caching, shared packages, dan CI affected builds.
-triggers: monorepo, turborepo, pnpm workspace, nx monorepo, shared packages, workspace protocol
+description: "Monorepo Architecture (Turborepo, pnpm & Nx)"
 ---
+
+# Monorepo Architecture (Turborepo, pnpm & Nx)
 
 # Monorepo Architecture (Turborepo, pnpm & Nx)
 

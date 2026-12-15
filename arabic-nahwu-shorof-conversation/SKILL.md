@@ -1,11 +1,9 @@
 ---
 name: arabic-nahwu-shorof-conversation
-title: Arabic Nahwu-Shorof, Reading Kitab & Active Conversation Study
-category: general
-weight: 3
-summary: Pembelajaran bahasa Arab komprehensif: sistem akar 3 huruf (Shorof/Wazan), sintaksis i'rab (Nahwu), membaca teks gundul, dan percakapan Fusha (MSA) aktif.
-triggers: bahasa arab, nahwu shorof, baca kitab gundul, belajar bahasa arab, i'rab arab, muhadatsah arab
+description: "Arabic Nahwu-Shorof, Reading Kitab & Active Conversation Study"
 ---
+
+# Arabic Nahwu-Shorof, Reading Kitab & Active Conversation Study
 
 # Arabic Nahwu-Shorof, Reading Kitab & Active Conversation Study
 

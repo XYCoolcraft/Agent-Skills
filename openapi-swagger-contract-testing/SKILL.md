@@ -1,11 +1,9 @@
 ---
 name: openapi-swagger-contract-testing
-title: OpenAPI 3.1 Specification, Codegen & Contract Testing
-category: code
-weight: 3
-summary: Engineering API kontrak-pertama dengan OpenAPI 3.1: linting Spectral, type-safe SDK/server codegen, breaking-change detection (oasdiff), dan contract testing (Pact/Schemathesis).
-triggers: openapi, swagger, contract testing, pact testing, oasdiff, spectral openapi, openapi codegen, schemathesis
+description: "OpenAPI 3.1 Specification, Codegen & Contract Testing"
 ---
+
+# OpenAPI 3.1 Specification, Codegen & Contract Testing
 
 # OpenAPI 3.1 Specification, Codegen & Contract Testing
 

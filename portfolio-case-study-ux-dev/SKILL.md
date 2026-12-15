@@ -1,11 +1,9 @@
 ---
 name: portfolio-case-study-ux-dev
-title: Portfolio & Case Study Engineering for UX Designers & Developers
-category: design
-weight: 3
-summary: Merancang portofolio dan studi kasus berdampak tinggi untuk UX Designer dan Software Engineer: fokus keputusan & trade-off, metrik bisnis, scannability 90 detik, dan anti-showcase dangkal.
-triggers: portofolio ux, case study portfolio, portofolio developer, studi kasus ui ux, bikin portofolio, github portfolio
+description: "Portfolio & Case Study Engineering for UX Designers & Developers"
 ---
+
+# Portfolio & Case Study Engineering for UX Designers & Developers
 
 # Portfolio & Case Study Engineering for UX Designers & Developers
 

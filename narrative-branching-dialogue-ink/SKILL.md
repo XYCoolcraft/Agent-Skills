@@ -1,11 +1,9 @@
 ---
 name: narrative-branching-dialogue-ink
-title: Interactive Narrative & Branching Dialogue Design (Ink/Twine)
-category: writing
-weight: 3
-summary: Merancang cerita interaktif dan dialog bercabang untuk game (Ink/Twine): struktur Branch-and-Bottleneck, state variables, pilihan bermakna, dan bark systems.
-triggers: branching dialogue, narasi game, ink narrative, twine story, cerita bercabang, dialogue tree
+description: "Interactive Narrative & Branching Dialogue Design (Ink/Twine)"
 ---
+
+# Interactive Narrative & Branching Dialogue Design (Ink/Twine)
 
 # Interactive Narrative & Branching Dialogue Design (Ink/Twine)
 

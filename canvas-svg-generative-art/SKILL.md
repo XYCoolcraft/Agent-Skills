@@ -1,11 +1,10 @@
 ---
 name: canvas-svg-generative-art
-title: Canvas 2D & SVG Generative Art Algorithms
-category: code
-weight: 3
-summary: Algoritma seni generatif deterministik di Canvas 2D dan SVG: seeded PRNG, Perlin/Simplex flow fields, Poisson disc sampling, Voronoi, dan ekspor SVG plotter.
-triggers: generative art, flow field, perlin noise canvas, poisson disc sampling, svg generative, creative coding canvas, seeded prng, pen plotter svg
+description: "Canvas 2D & SVG Generative Art Algorithms"
 ---
+
+# Canvas 2D & SVG Generative Art Algorithms
+
 # Canvas 2D & SVG Generative Art Algorithms
 
 Ciptakan karya visual generatif yang deterministik, tajam di layar Retina/HiDPI maupun cetak/pen-plotter, dengan matematika prosedural yang bersih dan performa frame-rate stabil.

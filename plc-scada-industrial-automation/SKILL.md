@@ -1,11 +1,9 @@
 ---
 name: plc-scada-industrial-automation
-title: PLC, SCADA & Industrial Automation Engineering (IEC 61131-3 / OT)
-category: general
-weight: 3
-summary: Otomasi industri produksi yang aman & andal: pemrograman IEC 61131-3 (Structured Text/Ladder), protokol Modbus/OPC-UA/MQTT Sparkplug B, arsitektur SCADA/HMI, dan keamanan OT/ISA-95.
-triggers: plc programming, scada, modbus, opc ua, iec 61131, structured text, ladder logic, industrial automation, hmi
+description: "PLC, SCADA & Industrial Automation Engineering (IEC 61131-3 / OT)"
 ---
+
+# PLC, SCADA & Industrial Automation Engineering (IEC 61131-3 / OT)
 
 # PLC, SCADA & Industrial Automation Engineering (IEC 61131-3 / OT)
 

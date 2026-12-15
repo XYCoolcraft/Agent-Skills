@@ -1,11 +1,9 @@
 ---
 name: intellectual-property-hki-strategy-id
-title: Strategi HKI (Merek, Hak Cipta, Paten & Rahasia Dagang) DJKI Indonesia
-category: business
-weight: 3
-summary: Panduan strategis perlindungan & monetisasi Kekayaan Intelektual di Indonesia (DJKI Kemenkumham): pendaftaran merek kelas Nice, hak cipta, paten vs desain industri, rahasia dagang, dan lisensi.
-triggers: hki djki, daftar merek, hak cipta, paten indonesia, desain industri, rahasia dagang, intellectual property, lisensi merek
+description: "Strategi HKI (Merek, Hak Cipta, Paten & Rahasia Dagang) DJKI Indonesia"
 ---
+
+# Strategi HKI (Merek, Hak Cipta, Paten & Rahasia Dagang) DJKI Indonesia
 
 # Strategi HKI (Merek, Hak Cipta, Paten & Rahasia Dagang) DJKI Indonesia
 

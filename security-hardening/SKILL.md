@@ -1,11 +1,10 @@
 ---
 name: security-hardening
-title: Keamanan aplikasi web & server
-category: code
-weight: 3
-summary: OWASP: injeksi, XSS, CSRF, auth, rahasia, header, SSRF, unggah berkas, dependensi.
-triggers: keamanan, security, hardening, owasp, xss, sql injection, csrf, ssrf, vulnerability, kerentanan, pentest, enkripsi, jwt, cors, helmet, csp, rahasia bocor, api key bocor, aman nggak
+description: "Keamanan aplikasi web & server"
 ---
+
+# Keamanan aplikasi web & server
+
 # Hardening Keamanan Aplikasi Web & Server (OWASP Top 10)
 
 Terapkan pertahanan berlapis (*defense in depth*) pada setiap titik masuk data, autentikasi, penyimpanan, dan konfigurasi server.

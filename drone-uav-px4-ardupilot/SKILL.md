@@ -1,11 +1,9 @@
 ---
 name: drone-uav-px4-ardupilot
-title: Drone / UAV Flight Controller Engineering (PX4, ArduPilot, MAVLink)
-category: general
-weight: 3
-summary: Rekayasa sistem UAV otonom dengan PX4 & ArduPilot: arsitektur EKF2/EKF3 sensor fusion, tuning PID & notch filter getaran, protokol MAVLink/MAVSDK offboard control, SITL Gazebo, dan failsafe keselamatan.
-triggers: px4, ardupilot, mavlink, mavsdk, drone flight controller, uav autonomy, sitl gazebo, ekf2 drone
+description: "Drone / UAV Flight Controller Engineering (PX4, ArduPilot, MAVLink)"
 ---
+
+# Drone / UAV Flight Controller Engineering (PX4, ArduPilot, MAVLink)
 
 # Drone / UAV Flight Controller Engineering (PX4, ArduPilot, MAVLink)
 

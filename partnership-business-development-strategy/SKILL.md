@@ -1,11 +1,9 @@
 ---
 name: partnership-business-development-strategy
-title: Strategic Partnerships, Channel Distribution & Business Development
-category: business
-weight: 3
-summary: Playbook kemitraan strategis & Business Development: tipologi partner (Distribution/Referral/Tech/Co-Marketing), evaluasi Partner Fit, struktur komisi/rev-share, MoU/PKS, dan aktivasi partner.
-triggers: business development, strategic partnership, kemitraan bisnis, rev share, reseller channel, mou pks kerjasama, partner enablement
+description: "Strategic Partnerships, Channel Distribution & Business Development"
 ---
+
+# Strategic Partnerships, Channel Distribution & Business Development
 
 # Strategic Partnerships, Channel Distribution & Business Development
 

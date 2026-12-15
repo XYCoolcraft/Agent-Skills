@@ -1,11 +1,9 @@
 ---
 name: clickhouse-olap-realtime
-title: ClickHouse OLAP & Real-Time Billion-Row Analytics
-category: data
-weight: 3
-summary: Desain skema & optimasi ClickHouse untuk analitik skala miliar baris: MergeTree, ORDER BY primary key, Materialized Views, TTL, dan batching.
-triggers: clickhouse, mergetree, olap realtime, replacingmergetree, materialized view clickhouse, billion row analytics
+description: "ClickHouse OLAP & Real-Time Billion-Row Analytics"
 ---
+
+# ClickHouse OLAP & Real-Time Billion-Row Analytics
 
 # ClickHouse OLAP & Real-Time Billion-Row Analytics
 

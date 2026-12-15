@@ -1,11 +1,10 @@
 ---
 name: spreadsheet-excel
-title: Spreadsheet & Excel (rumus, model, laporan)
-category: office
-weight: 2
-summary: Struktur tabel, rumus aman, tabel pivot, validasi, grafik, model keuangan dasar.
-triggers: excel, spreadsheet, google sheets, xlsx, rumus excel, vlookup, xlookup, pivot, tabel pivot, laporan keuangan, anggaran, budget, rab, invoice, cashflow, arus kas, hitung otomatis, rekap
+description: "Spreadsheet & Excel (rumus, model, laporan)"
 ---
+
+# Spreadsheet & Excel (rumus, model, laporan)
+
 # Pembuatan Spreadsheet & Model Excel / Google Sheets Profesional
 
 Rancang workbook yang bersih, dinamis berbasis rumus (bukan angka hasil ketik manual), bebas error formula, dan siap diaudit oleh tim maupun pimpinan.

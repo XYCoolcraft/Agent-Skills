@@ -1,11 +1,10 @@
 ---
 name: video-audio-ffmpeg
-title: Video, audio & gambar dengan FFmpeg/ImageMagick
-category: media
-weight: 3
-summary: Konversi, potong, gabung, subtitle, kompres, ekstrak frame, normalisasi suara, GIF.
-triggers: ffmpeg, konversi video, convert video, potong video, gabung video, kompres video, compress video, ekstrak audio, extract audio, mp3, wav, gif, subtitle video, watermark video, resize gambar, imagemagick, konversi gambar, video ke gif, thumbnail video, normalisasi audio, ubah format
+description: "Video, audio & gambar dengan FFmpeg/ImageMagick"
 ---
+
+# Video, audio & gambar dengan FFmpeg/ImageMagick
+
 # Pengolahan Video, Audio & Gambar dengan FFmpeg & ImageMagick
 
 Jalankan pipeline media yang tajam, kompatibel di semua pemutar (WhatsApp, TikTok, Safari, Android, Windows), cepat, dan bebas artefak kompresi.

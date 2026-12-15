@@ -1,11 +1,10 @@
 ---
 name: web-components-shadow-dom
-title: Web Components, Custom Elements & Shadow DOM
-category: code
-weight: 3
-summary: Arsitektur native Web Components: Custom Elements v1 lifecycle, Shadow DOM encapsulation, CSS Parts, ElementInternals form-associated, dan SSR DSD.
-triggers: web components, custom elements, shadow dom, attachShadow, connectedCallback, ElementInternals, declarative shadow dom, customElements.define
+description: "Web Components, Custom Elements & Shadow DOM"
 ---
+
+# Web Components, Custom Elements & Shadow DOM
+
 # Web Components, Custom Elements & Shadow DOM
 
 Bangun komponen antarmuka *framework-agnostic* berbasis standar W3C yang terenkapsulasi rapi, aman dari kebocoran CSS, dan kompatibel dengan form HTML native maupun SSR.

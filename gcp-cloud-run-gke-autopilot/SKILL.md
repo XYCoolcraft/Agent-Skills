@@ -1,11 +1,9 @@
 ---
 name: gcp-cloud-run-gke-autopilot
-title: GCP Cloud Run & GKE Autopilot Production Operations
-category: ops
-weight: 3
-summary: Operasional produksi GCP Cloud Run dan GKE Autopilot: Workload Identity, concurrency, VPC Direct Egress, Cloud SQL Auth Proxy, dan optimasi resource.
-triggers: cloud run, gke autopilot, gcp kubernetes, workload identity, cloud sql proxy, artifact registry, gcp cloudbuild
+description: "GCP Cloud Run & GKE Autopilot Production Operations"
 ---
+
+# GCP Cloud Run & GKE Autopilot Production Operations
 
 # GCP Cloud Run & GKE Autopilot Production Operations
 

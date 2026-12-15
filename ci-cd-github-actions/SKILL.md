@@ -1,11 +1,10 @@
 ---
 name: ci-cd-github-actions
-title: CI/CD Pipeline & GitHub Actions Otomatis
-category: code
-weight: 2
-summary: Workflow lint/test/build, dependency caching, matrix, Docker buildx, OIDC deploy aman, concurrency cancel.
-triggers: github actions, ci/cd, pipeline ci, workflow yaml, .github/workflows, automated deploy, continuous integration, continuous delivery, gitlab ci
+description: "CI/CD Pipeline & GitHub Actions Otomatis"
 ---
+
+# CI/CD Pipeline & GitHub Actions Otomatis
+
 # Perancangan Pipeline CI/CD & GitHub Actions yang Cepat dan Aman
 
 Bangun pipeline otomatis yang menangkap regresi sebelum merge, cepat berkat caching, dan men-deploy dengan aman tanpa membocorkan rahasia.

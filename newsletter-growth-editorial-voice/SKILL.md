@@ -1,11 +1,9 @@
 ---
 name: newsletter-growth-editorial-voice
-title: Newsletter Growth, Retention & Editorial Voice
-category: writing
-weight: 3
-summary: Merancang dan menumbuhkan newsletter berdampak tinggi: posisi editorial tajam, struktur edisi scannable, subject line anti-clickbait, retensi, dan monetisasi.
-triggers: newsletter, substack, email newsletter, editorial voice, pertumbuhan newsletter, konten newsletter
+description: "Newsletter Growth, Retention & Editorial Voice"
 ---
+
+# Newsletter Growth, Retention & Editorial Voice
 
 # Newsletter Growth, Retention & Editorial Voice
 

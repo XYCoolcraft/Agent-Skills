@@ -1,11 +1,10 @@
 ---
 name: rich-text-editors-tiptap-lexical
-title: Rich Text Editors: TipTap, ProseMirror & Lexical
-category: code
-weight: 3
-summary: Engineering editor rich-text produksi dengan TipTap/ProseMirror dan Meta Lexical: custom schema/nodes, slash commands, mentions, kolaborasi Yjs, dan sanitasi.
-triggers: tiptap editor, prosemirror, lexical editor, rich text editor, slash command editor, custom node tiptap, contenteditable editor, yjs tiptap
+description: "Rich Text Editors: TipTap, ProseMirror & Lexical"
 ---
+
+# Rich Text Editors: TipTap, ProseMirror & Lexical
+
 # Rich Text Editors: TipTap, ProseMirror & Lexical
 
 Bangun editor dokumen/komentar yang stabil di seluruh browser (termasuk IME bahasa Asia, paste dari Word/Google Docs, dan kolaborasi real-time) tanpa terjebak bug klasik `contenteditable` mentah.

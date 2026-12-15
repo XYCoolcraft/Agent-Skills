@@ -1,11 +1,9 @@
 ---
 name: feature-engineering-selection
-title: Feature Engineering, Encoding & Rigorous Feature Selection
-category: data
-weight: 3
-summary: Rekayasa & seleksi fitur tabular bebas leakage: out-of-fold target encoding, transformasi siklikal & interaksi, Boruta/SHAP/permutation selection, dan deteksi multikolinearitas (VIF).
-triggers: feature engineering, feature selection, target encoding, boruta, permutation importance, vif multicollinearity, data leakage
+description: "Feature Engineering, Encoding & Rigorous Feature Selection"
 ---
+
+# Feature Engineering, Encoding & Rigorous Feature Selection
 
 # Feature Engineering, Encoding & Rigorous Feature Selection
 

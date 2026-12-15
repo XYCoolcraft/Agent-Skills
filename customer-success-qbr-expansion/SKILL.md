@@ -1,11 +1,9 @@
 ---
 name: customer-success-qbr-expansion
-title: Customer Success, Health Score, QBR & Net Revenue Retention (NRR)
-category: business
-weight: 3
-summary: Playbook Customer Success B2B/SaaS: perancangan Customer Health Score, onboarding 90 hari, struktur Quarterly Business Review (QBR), playbook anti-churn, dan ekspansi NRR > 110%.
-triggers: customer success, qbr, net revenue retention, nrr, customer health score, churn prevention, upsell expansion, onboarding klien b2b
+description: "Customer Success, Health Score, QBR & Net Revenue Retention (NRR)"
 ---
+
+# Customer Success, Health Score, QBR & Net Revenue Retention (NRR)
 
 # Customer Success, Health Score, QBR & Net Revenue Retention (NRR)
 

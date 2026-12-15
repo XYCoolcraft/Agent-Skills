@@ -1,11 +1,9 @@
 ---
 name: event-conference-production-ops
-title: Event, Webinar & Tech Conference Production Operations
-category: business
-weight: 3
-summary: Manajemen produksi acara offline/hybrid/webinar tanpa kacau: Run-of-Show menit-ke-menit, failover AV/internet, manajemen pembicara, anggaran, dan kontingensi.
-triggers: event organizer, run of show, rundown acara, produksi webinar, konferensi teknologi, manajemen acara
+description: "Event, Webinar & Tech Conference Production Operations"
 ---
+
+# Event, Webinar & Tech Conference Production Operations
 
 # Event, Webinar & Tech Conference Production Operations
 

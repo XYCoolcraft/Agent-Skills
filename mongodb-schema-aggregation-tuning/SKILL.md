@@ -1,11 +1,9 @@
 ---
 name: mongodb-schema-aggregation-tuning
-title: MongoDB Schema Design, Indexing & Aggregation Tuning
-category: data
-weight: 3
-summary: Desain dokumen MongoDB produksi (embedding vs referencing, bucket pattern), aturan ESR compound index, optimasi Aggregation Pipeline, dan WiredTiger tuning.
-triggers: mongodb, mongoose, aggregation pipeline, esr rule, wiredtiger, mongodb index, explain executionstats, sharding mongodb
+description: "MongoDB Schema Design, Indexing & Aggregation Tuning"
 ---
+
+# MongoDB Schema Design, Indexing & Aggregation Tuning
 
 # MongoDB Schema Design, Indexing & Aggregation Tuning
 

@@ -1,11 +1,10 @@
 ---
 name: canvas-2d-games
-title: Game 2D di Canvas/HTML
-category: design
-weight: 3
-summary: Game loop, fisika sederhana, tabrakan, input sentuh+keyboard, suara, state, penyimpanan skor.
-triggers: game, gim, game 2d, canvas game, platformer, flappy, snake, tetris, puzzle game, game sederhana, arcade, shooter, game html, buat game, bikin game, permainan, tower defense, endless runner
+description: "Game 2D di Canvas/HTML"
 ---
+
+# Game 2D di Canvas/HTML
+
 # Pengembangan Game 2D HTML5 Canvas (Halus, Responsif & Seru Dimainkan)
 
 Bangun game 2D HTML5 Canvas yang langsung asyik dimainkan di desktop maupun HP—dengan *game feel* ("juice") yang terasa hidup, fisika deterministik, kontrol sentuh + keyboard, dan audio sintetis Web Audio tanpa aset eksternal yang rentan rusak.

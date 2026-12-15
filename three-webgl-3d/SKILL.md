@@ -1,11 +1,10 @@
 ---
 name: three-webgl-3d
-title: Three.js & WebGL: adegan 3D web
-category: design
-weight: 3
-summary: Setup renderer, kamera, cahaya, bahan, geometri prosedural, performa, instancing, kontrol.
-triggers: three.js, threejs, webgl, 3d web, adegan 3d, scene 3d, model 3d, render 3d, shader, glsl, babylon, 3d interaktif, objek 3d, kamera 3d, product viewer 3d, galeri 3d
+description: "Three.js & WebGL: adegan 3D web"
 ---
+
+# Three.js & WebGL: adegan 3D web
+
 # Pengembangan Adegan 3D Web dengan Three.js & WebGL
 
 Bangun pengalaman 3D web yang tajam, realistis atau bergaya artistik kuat, ringan di laptop maupun HP, dan bebas kebocoran memori GPU.

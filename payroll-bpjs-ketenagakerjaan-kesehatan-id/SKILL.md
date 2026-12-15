@@ -1,11 +1,9 @@
 ---
 name: payroll-bpjs-ketenagakerjaan-kesehatan-id
-title: Payroll, BPJS Ketenagakerjaan/Kesehatan & PPh 21 TER Indonesia
-category: business
-weight: 3
-summary: Panduan teknis perhitungan gaji karyawan Indonesia: komponen upah, iuran BPJS Kesehatan & Ketenagakerjaan (JKK/JKM/JHT/JP), PPh 21 TER (PP 58/2023), lembur, dan THR.
-triggers: payroll indonesia, hitung gaji, bpjs ketenagakerjaan, bpjs kesehatan, pph 21 ter, slip gaji, upah lembur, thr keagamaan
+description: "Payroll, BPJS Ketenagakerjaan/Kesehatan & PPh 21 TER Indonesia"
 ---
+
+# Payroll, BPJS Ketenagakerjaan/Kesehatan & PPh 21 TER Indonesia
 
 # Payroll, BPJS Ketenagakerjaan/Kesehatan & PPh 21 TER Indonesia
 

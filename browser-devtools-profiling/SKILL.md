@@ -1,11 +1,9 @@
 ---
 name: browser-devtools-profiling
-title: Browser DevTools, Memory Leak & Runtime Profiling
-category: code
-weight: 3
-summary: Diagnosa performa frontend mendalam: Flamechart main thread, heap snapshot memory leak, layout thrashing, paint/composite, dan network waterfall.
-triggers: devtools, memory leak browser, heap snapshot, layout thrashing, long task, flamechart, fps drop, jank
+description: "Browser DevTools, Memory Leak & Runtime Profiling"
 ---
+
+# Browser DevTools, Memory Leak & Runtime Profiling
 
 # Browser DevTools, Memory Leak & Runtime Profiling
 

@@ -1,11 +1,9 @@
 ---
 name: aws-ecs-fargate-lambda
-title: AWS ECS/Fargate & Lambda Serverless Production Ops
-category: ops
-weight: 3
-summary: Arsitektur dan operasional produksi AWS ECS Fargate dan Lambda: task definition, cold start mitigation, concurrency, ALB health check, dan optimasi biaya.
-triggers: aws ecs, fargate, aws lambda, task definition, serverless aws, cold start lambda, provisioned concurrency, ecs service
+description: "AWS ECS/Fargate & Lambda Serverless Production Ops"
 ---
+
+# AWS ECS/Fargate & Lambda Serverless Production Ops
 
 # AWS ECS/Fargate & Lambda Serverless Production Ops
 

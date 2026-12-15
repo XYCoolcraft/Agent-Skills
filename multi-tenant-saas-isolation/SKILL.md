@@ -1,11 +1,9 @@
 ---
 name: multi-tenant-saas-isolation
-title: Multi-Tenant SaaS Isolation, RLS & Noisy-Neighbor Control
-category: code
-weight: 3
-summary: Arsitektur B2B multi-tenant SaaS: silo vs bridge vs pool, PostgreSQL Row-Level Security (RLS), tenant context propagation, isolasi cache/queue, dan kuota noisy neighbor.
-triggers: multi-tenant, multitenant, saas isolation, row level security, rls postgres, tenant_id, noisy neighbor, b2b saas
+description: "Multi-Tenant SaaS Isolation, RLS & Noisy-Neighbor Control"
 ---
+
+# Multi-Tenant SaaS Isolation, RLS & Noisy-Neighbor Control
 
 # Multi-Tenant SaaS Isolation, RLS & Noisy-Neighbor Control
 

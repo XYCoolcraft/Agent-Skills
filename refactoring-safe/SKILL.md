@@ -1,11 +1,10 @@
 ---
 name: refactoring-safe
-title: Refactoring aman tanpa merusak perilaku
-category: code
-weight: 2
-summary: Langkah kecil, jaring pengaman tes, pola ekstrak, hapus duplikasi, migrasi bertahap.
-triggers: refactor, refactoring, rapikan kode, bersihkan kode, clean code, kode berantakan, spaghetti code, pecah file, modularisasi, ubah struktur kode, migrasi ke typescript, upgrade versi
+description: "Refactoring aman tanpa merusak perilaku"
 ---
+
+# Refactoring aman tanpa merusak perilaku
+
 # Protokol Refactoring Aman (Zero-Regression)
 
 Ubah struktur internal kode agar lebih bersih, modular, dan mudah dipelihara **tanpa mengubah perilaku eksternal yang sudah bekerja**.

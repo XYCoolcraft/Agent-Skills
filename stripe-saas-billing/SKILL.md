@@ -1,11 +1,9 @@
 ---
 name: stripe-saas-billing
-title: Stripe & SaaS Subscription Billing Engineering
-category: code
-weight: 3
-summary: Implementasi billing SaaS dengan Stripe: Checkout, Subscriptions, webhook idempotent, proration, dunning, dan entitlement sync.
-triggers: stripe, saas billing, subscription webhook, stripe checkout, customer portal, proration, metered billing
+description: "Stripe & SaaS Subscription Billing Engineering"
 ---
+
+# Stripe & SaaS Subscription Billing Engineering
 
 # Stripe & SaaS Subscription Billing Engineering
 

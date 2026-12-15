@@ -1,11 +1,9 @@
 ---
 name: survival-analysis-reliability
-title: Survival Analysis, Time-to-Event & Reliability Engineering
-category: data
-weight: 3
-summary: Analisis waktu-hingga-kejadian dengan data tersensor: Kaplan-Meier, Cox Proportional Hazards, Weibull/AFT reliability, competing risks, dan evaluasi Concordance Index / Brier Score.
-triggers: survival analysis, kaplan meier, cox proportional hazards, weibull reliability, censored data, lifelines, mtbf, hazard ratio
+description: "Survival Analysis, Time-to-Event & Reliability Engineering"
 ---
+
+# Survival Analysis, Time-to-Event & Reliability Engineering
 
 # Survival Analysis, Time-to-Event & Reliability Engineering
 

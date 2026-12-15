@@ -1,11 +1,9 @@
 ---
 name: strength-training-running-periodization
-title: Strength Training, Running & Hybrid Fitness Periodization
-category: general
-weight: 3
-summary: Pemrograman latihan beban, lari, dan kebugaran hibrida berbasis prinsip fisiologi: progressive overload, zona intensitas lari (80/20), RPE/RIR, deload, dan pencegahan cedera.
-triggers: program gym, latihan beban, jadwal lari, periodisasi latihan, progressive overload, hybrid athlete
+description: "Strength Training, Running & Hybrid Fitness Periodization"
 ---
+
+# Strength Training, Running & Hybrid Fitness Periodization
 
 # Strength Training, Running & Hybrid Fitness Periodization
 

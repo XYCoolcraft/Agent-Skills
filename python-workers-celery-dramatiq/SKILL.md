@@ -1,11 +1,9 @@
 ---
 name: python-workers-celery-dramatiq
-title: Celery & Dramatiq Distributed Python Workers
-category: code
-weight: 3
-summary: Operasional produksi worker Python dengan Celery dan Dramatiq: acks_late, prefetch_multiplier, broker visibility_timeout, routing queues, memory leak recycling, dan Flower.
-triggers: celery, dramatiq, celery worker, celery beat, acks_late, prefetch_multiplier, python task queue, kombu
+description: "Celery & Dramatiq Distributed Python Workers"
 ---
+
+# Celery & Dramatiq Distributed Python Workers
 
 # Celery & Dramatiq Distributed Python Workers
 

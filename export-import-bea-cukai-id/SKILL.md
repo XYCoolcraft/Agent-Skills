@@ -1,11 +1,9 @@
 ---
 name: export-import-bea-cukai-id
-title: Operasional Ekspor-Impor, Incoterms & Kepabeanan Indonesia
-category: business
-weight: 3
-summary: Panduan operasional perdagangan internasional Indonesia: HS Code, Incoterms 2020, dokumen PEB/PIB, SKA/COO, metode bayar L/C vs T/T, dan kalkulasi landed cost.
-triggers: ekspor impor, incoterms, hs code, bea cukai, landed cost, letter of credit, dokumen peb pib, fob cif
+description: "Operasional Ekspor-Impor, Incoterms & Kepabeanan Indonesia"
 ---
+
+# Operasional Ekspor-Impor, Incoterms & Kepabeanan Indonesia
 
 # Operasional Ekspor-Impor, Incoterms & Kepabeanan Indonesia
 

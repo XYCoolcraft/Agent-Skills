@@ -1,11 +1,9 @@
 ---
 name: networking-tcp-dns-http
-title: Computer Networking, DNS, TLS & HTTP Diagnostics
-category: ops
-weight: 3
-summary: Analisis dan troubleshooting jaringan produksi: TCP/TLS handshake, DNS (SPF/DKIM/DMARC/CAA), HTTP/2-3, reverse proxy, dan alat diagnostik CLI.
-triggers: dns, tcp handshake, tls certificate, spf dkim dmarc, nginx reverse proxy, caddy, cors error, 502 bad gateway, 504 gateway timeout
+description: "Computer Networking, DNS, TLS & HTTP Diagnostics"
 ---
+
+# Computer Networking, DNS, TLS & HTTP Diagnostics
 
 # Computer Networking, DNS, TLS & HTTP Diagnostics
 

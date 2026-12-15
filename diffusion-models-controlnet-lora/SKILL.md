@@ -1,11 +1,9 @@
 ---
 name: diffusion-models-controlnet-lora
-title: Diffusion Models, Flux/SDXL, ControlNet & LoRA Fine-Tuning
-category: ai
-weight: 3
-summary: Rekayasa pipeline generatif gambar produksi: arsitektur DiT/Flow Matching (Flux/SD3.5) vs UNet (SDXL), training LoRA (Kohya/Diffusers), ControlNet/IP-Adapter, dan optimasi inferensi.
-triggers: diffusion model, controlnet, lora training, flux sdxl, comfyui pipeline, ip adapter, flow matching, diffusers
+description: "Diffusion Models, Flux/SDXL, ControlNet & LoRA Fine-Tuning"
 ---
+
+# Diffusion Models, Flux/SDXL, ControlNet & LoRA Fine-Tuning
 
 # Diffusion Models, Flux/SDXL, ControlNet & LoRA Fine-Tuning
 

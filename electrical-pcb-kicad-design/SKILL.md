@@ -1,11 +1,9 @@
 ---
 name: electrical-pcb-kicad-design
-title: Hardware Electronics & KiCad PCB Design for Manufacturing
-category: code
-weight: 3
-summary: Desain skematik dan layout PCB profesional di KiCad: decoupling kapasitor, ground plane utuh, lebar jalur arus IPC-2221, proteksi ESD, dan DRC/DFM pabrikasi.
-triggers: kicad, desain pcb, pcb layout, schematic elektronik, jlcpcb, decoupling capacitor, ground plane pcb
+description: "Hardware Electronics & KiCad PCB Design for Manufacturing"
 ---
+
+# Hardware Electronics & KiCad PCB Design for Manufacturing
 
 # Hardware Electronics & KiCad PCB Design for Manufacturing
 

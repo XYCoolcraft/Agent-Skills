@@ -1,11 +1,10 @@
 ---
 name: auth-oauth-jwt-security
-title: Autentikasi, OAuth2, JWT, Sesi & RBAC
-category: code
-weight: 3
-summary: Hashing password Argon2/scrypt, sesi cookie vs JWT refresh rotation, OAuth2 PKCE, RBAC/ABAC, MFA.
-triggers: autentikasi, authentication, oauth, oauth2, oidc, refresh token, access token, rbac, abac, passkey, webauthn, mfa, 2fa, otp login, session auth
+description: "Autentikasi, OAuth2, JWT, Sesi & RBAC"
 ---
+
+# Autentikasi, OAuth2, JWT, Sesi & RBAC
+
 # Arsitektur Autentikasi & Otorisasi Modern yang Anti-Bobol
 
 Implementasikan login, sesi, OAuth2, JWT, dan kontrol akses peran (RBAC) dengan praktik kriptografi modern tanpa jebakan keamanan klasik.

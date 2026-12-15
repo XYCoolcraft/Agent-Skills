@@ -1,11 +1,9 @@
 ---
 name: automotive-workshop-bengkel-sop-ops
-title: Bisnis Bengkel Otomotif: SOP Service Bay, Sparepart & Mechanic Utilization
-category: business
-weight: 3
-summary: Playbook operasional bengkel mobil/motor modern: produktivitas mekanik & service bay, struktur margin jasa vs sparepart, alur Service Advisor (SA), kontrol stok suku cadang, dan retensi servis berkala.
-triggers: bisnis bengkel, manajemen bengkel, service advisor, stok sparepart, produktivitas mekanik, bengkel mobil motor, sop bengkel
+description: "Bisnis Bengkel Otomotif: SOP Service Bay, Sparepart & Mechanic Utilization"
 ---
+
+# Bisnis Bengkel Otomotif: SOP Service Bay, Sparepart & Mechanic Utilization
 
 # Bisnis Bengkel Otomotif: SOP Service Bay, Sparepart & Mechanic Utilization
 

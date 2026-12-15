@@ -1,11 +1,9 @@
 ---
 name: distributed-training-fsdp-deepspeed
-title: Distributed Training: DDP, PyTorch FSDP2, DeepSpeed ZeRO & 3D Parallelism
-category: ai
-weight: 3
-summary: Pelatihan model besar multi-GPU & multi-node: kalkulasi memori ZeRO-1/2/3 & FSDP2, activation checkpointing, 3D parallelism (DP/TP/PP), NCCL tuning, dan MFU benchmarking.
-triggers: distributed training, fsdp, deepspeed zero, multi gpu training, 3d parallelism, tensor parallel, nccl, activation checkpointing
+description: "Distributed Training: DDP, PyTorch FSDP2, DeepSpeed ZeRO & 3D Parallelism"
 ---
+
+# Distributed Training: DDP, PyTorch FSDP2, DeepSpeed ZeRO & 3D Parallelism
 
 # Distributed Training: DDP, PyTorch FSDP2, DeepSpeed ZeRO & 3D Parallelism
 

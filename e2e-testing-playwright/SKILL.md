@@ -1,11 +1,9 @@
 ---
 name: e2e-testing-playwright
-title: E2E Testing & Anti-Flake Engineering (Playwright)
-category: code
-weight: 3
-summary: Pengujian End-to-End deterministik dengan Playwright: user-facing locators, auth state reuse, network mocking, trace debugging, dan CI sharding.
-triggers: playwright, e2e test, end to end test, flaky test, cypress, browser automation test
+description: "E2E Testing & Anti-Flake Engineering (Playwright)"
 ---
+
+# E2E Testing & Anti-Flake Engineering (Playwright)
 
 # E2E Testing & Anti-Flake Engineering (Playwright)
 

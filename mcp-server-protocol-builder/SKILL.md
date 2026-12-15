@@ -1,11 +1,9 @@
 ---
 name: mcp-server-protocol-builder
-title: Model Context Protocol (MCP) Server & Client Engineering
-category: code
-weight: 3
-summary: Perancangan server & client MCP produksi (TypeScript/Python SDK): Tools, Resources, Prompts, stdio vs Streamable HTTP, autentikasi OAuth 2.1, dan mitigasi keamanan.
-triggers: mcp server, model context protocol, fastmcp, mcp sdk, mcp tools resources, stdio mcp, streamable http mcp
+description: "Model Context Protocol (MCP) Server & Client Engineering"
 ---
+
+# Model Context Protocol (MCP) Server & Client Engineering
 
 # Model Context Protocol (MCP) Server & Client Engineering
 

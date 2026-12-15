@@ -1,11 +1,9 @@
 ---
 name: linux-shell-scripting-pro
-title: Production Linux Shell Scripting (Bash/POSIX)
-category: ops
-weight: 3
-summary: Penulisan skrip Bash dan POSIX shell kelas produksi: strict mode, trap cleanup, quoting aman, argumen CLI, dan pipeline awk/sed/jq.
-triggers: bash script, shell script, .sh, shellcheck, awk sed, cron script, automasi bash
+description: "Production Linux Shell Scripting (Bash/POSIX)"
 ---
+
+# Production Linux Shell Scripting (Bash/POSIX)
 
 # Production Linux Shell Scripting (Bash/POSIX)
 

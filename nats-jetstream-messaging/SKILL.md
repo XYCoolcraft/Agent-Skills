@@ -1,11 +1,9 @@
 ---
 name: nats-jetstream-messaging
-title: NATS Core & JetStream High-Throughput Messaging
-category: code
-weight: 3
-summary: Arsitektur messaging ultra-ringan dengan NATS dan JetStream: subject hierarchy, streams/consumers, WorkQueue, Key-Value/Object store, Raft clustering, dan ack policy.
-triggers: nats, jetstream, nats.io, nats server, nats kv, workqueue nats, nats subject, nats cluster
+description: "NATS Core & JetStream High-Throughput Messaging"
 ---
+
+# NATS Core & JetStream High-Throughput Messaging
 
 # NATS Core & JetStream High-Throughput Messaging
 

@@ -1,11 +1,9 @@
 ---
 name: postgres-ha-replication-backup
-title: PostgreSQL High Availability, Replication & PITR Backup
-category: data
-weight: 4
-summary: Arsitektur PostgreSQL High Availability produksi: streaming replication, Patroni/etcd failover, WAL archiving, PITR (pgBackRest), dan disaster recovery.
-triggers: postgres replication, patroni, pgbackrest, pitr backup, wal archiving, postgres failover, high availability database
+description: "PostgreSQL High Availability, Replication & PITR Backup"
 ---
+
+# PostgreSQL High Availability, Replication & PITR Backup
 
 # PostgreSQL High Availability, Replication & PITR Backup
 

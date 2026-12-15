@@ -1,11 +1,9 @@
 ---
 name: email-html-responsive-deliverability
-title: Responsive HTML Email & Deliverability Engineering
-category: design
-weight: 3
-summary: Membuat email HTML responsif lintas klien (Gmail, Outlook Desktop, Apple Mail) + optimasi deliverability (SPF/DKIM/DMARC, dark mode, plain-text).
-triggers: email html, mjml, template email, newsletter html, outlook email, email deliverability, transactional email
+description: "Responsive HTML Email & Deliverability Engineering"
 ---
+
+# Responsive HTML Email & Deliverability Engineering
 
 # Responsive HTML Email & Deliverability Engineering
 

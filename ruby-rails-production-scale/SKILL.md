@@ -1,11 +1,9 @@
 ---
 name: ruby-rails-production-scale
-title: Production Ruby on Rails, ActiveRecord & Sidekiq Engineering
-category: code
-weight: 3
-summary: Rekayasa produksi Ruby on Rails: ActiveRecord anti-N+1, Strong Migrations, Sidekiq idempotency, Hotwire/Turbo, caching, dan keamanan Brakeman.
-triggers: ruby on rails, activerecord, sidekiq, hotwire turbo, rspec rails, strong migrations
+description: "Production Ruby on Rails, ActiveRecord & Sidekiq Engineering"
 ---
+
+# Production Ruby on Rails, ActiveRecord & Sidekiq Engineering
 
 # Production Ruby on Rails, ActiveRecord & Sidekiq Engineering
 

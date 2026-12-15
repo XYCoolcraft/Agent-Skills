@@ -1,11 +1,9 @@
 ---
 name: bisnis-properti-kos-kontrakan-ops
-title: Bisnis Properti Kos, Kontrakan & Co-Living Management Indonesia
-category: business
-weight: 3
-summary: Playbook investasi & operasional bisnis kos/kontrakan di Indonesia: perhitungan Cap Rate & Cash-on-Cash Yield, desain kamar optimal, kontrol listrik/air, perjanjian sewa, dan retensi penghuni.
-triggers: bisnis kos, kost eksklusif, manajemen kontrakan, co-living indonesia, cap rate kos, perjanjian sewa kos, okupansi kos
+description: "Bisnis Properti Kos, Kontrakan & Co-Living Management Indonesia"
 ---
+
+# Bisnis Properti Kos, Kontrakan & Co-Living Management Indonesia
 
 # Bisnis Properti Kos, Kontrakan & Co-Living Management Indonesia
 
